@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,11 +7,19 @@ name = "dualres-ossm"
 version = "0.2.0"
 description = "Aligned dual-resolution spectral tokens with oscillatory selective state-space memory"
 readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "torch>=2.2", "scipy>=1.10", "scikit-learn>=1.3"]
 
 [project.optional-dependencies]
 test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://dualres.github.io/"
+Repository = "https://github.com/dualres/DualRes"
+Issues = "https://github.com/dualres/DualRes/issues"
+Paper = "https://arxiv.org/abs/2609.27411"
 
 [project.scripts]
 dualres-train = "dualres_ossm.train:main"

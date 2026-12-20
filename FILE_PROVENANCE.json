@@ -187,7 +187,8 @@
     "path_redaction": false,
     "paper_scope_edit": false,
     "modified_since_initial_package": true,
-    "delivered_sha256": "e4cc13c7f8380b54e00148cf26927558922ea1b901978d226d259e70b8dc36fb"
+    "delivered_sha256": "83062a34fa3c2cac8a65b92e43502ca2bfe0938725529bd0bb94b5e17ffcc46c",
+    "public_release_note": "Added Apache-2.0 license metadata, project links and a compatible minimum setuptools version."
   },
   {
     "file": "docs/ARCHITECTURE.md",
@@ -521,11 +522,11 @@
   {
     "file": "README.md",
     "source": "portable review export",
-    "delivered_sha256": "3cb83efc4fdd0216b7e56e3c128e96a2d23fe473c8f6cb253f1e8a804f1980fd",
+    "delivered_sha256": "27d9cb8e089ddab927d6d01f0d106b0a2f3f953c8b729bb933b5521135bb1b17",
     "modified_since_initial_package": true,
     "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations",
     "duration_pilot_release": "Original source roles, windows and checkpoint selection",
-    "public_release_note": "Added installation, CPU example, benchmark instructions and citation."
+    "public_release_note": "Added project resources, architecture and results from the paper, instructions, credits, license and citation."
   },
   {
     "file": "requirements-comparators.txt",
@@ -880,5 +881,40 @@
     "file": ".gitignore",
     "source": "Public GitHub release",
     "delivered_sha256": "3d48210e124607f6133afc65c4983a55609008c60ca9433b268072872da67bd6"
+  },
+  {
+    "file": "LICENSE",
+    "source": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "delivered_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "file": "pic/model.png",
+    "source": "DualRes, ICLR 2027, Figure 1 (p. 3)",
+    "delivered_sha256": "3adc0b3c35cb179b916fad113dd9092384dacec8ffba8b969e4848b881d7555c"
+  },
+  {
+    "file": "pic/table1.png",
+    "source": "DualRes, ICLR 2027, Table 1 (p. 6)",
+    "delivered_sha256": "ab5aa72ec6acaa36ec2198c42fa98f68405ec564f9e662b64ec2dead3c74c5b4"
+  },
+  {
+    "file": "pic/table2.png",
+    "source": "DualRes, ICLR 2027, Table 2 (p. 7)",
+    "delivered_sha256": "d6d0c552fcfd673e51f44604cece4018f721d471a240817e03e7d2ee895d97fe"
+  },
+  {
+    "file": "pic/label_budget.png",
+    "source": "DualRes, ICLR 2027, Figure 4 (p. 8)",
+    "delivered_sha256": "68f220d393e251cf21b56364abcc143fa11520450f2b3d2c627e186bc2a2e007"
+  },
+  {
+    "file": "pic/efficiency.png",
+    "source": "DualRes, ICLR 2027, Figure 6 (p. 10)",
+    "delivered_sha256": "5ac20de20069caeeb1436f91736ec706ca9979deb34f9c41132714b95d099c38"
+  },
+  {
+    "file": "pic/bearings.png",
+    "source": "DualRes, ICLR 2027, Figure 9 (p. 22)",
+    "delivered_sha256": "b30a69c13e1b7a5fb47c029cf78f8c2f12909fcd30f4e0efd8e30c5d8197abf5"
   }
 ]
