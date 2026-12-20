@@ -1,0 +1,628 @@
+{
+  "scope": "Figure 7 configuration alignment with the paper",
+  "configuration_basis": "Five-seed comparison specified in the paper",
+  "benchmark_methods": 12,
+  "mcc5_budgets": 7,
+  "repeated_methods": 11,
+  "seeds": [
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "deterministic_method": "spectral_svm",
+  "deterministic_seed": 41,
+  "folds": [
+    "M1",
+    "M2"
+  ],
+  "aggregation": "Average both folds within each seed, then average across seeds",
+  "previous_unique_jobs": 788,
+  "unique_jobs": 938,
+  "added_job_definitions": 150,
+  "figure7_job_definitions": 392,
+  "coverage": {
+    "r1_w4": {
+      "seconds_per_class": 2.048,
+      "methods": {
+        "dualres": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mambasl": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tscmamba": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "medformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "moderntcn": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "patchtst": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "itransformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "crossformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mscresnet": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tfn_sttf": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "minirocket": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "spectral_svm": [
+          41
+        ]
+      }
+    },
+    "r2_w4": {
+      "seconds_per_class": 4.096,
+      "methods": {
+        "dualres": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mambasl": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tscmamba": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "medformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "moderntcn": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "patchtst": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "itransformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "crossformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mscresnet": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tfn_sttf": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "minirocket": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "spectral_svm": [
+          41
+        ]
+      }
+    },
+    "r3_w4": {
+      "seconds_per_class": 6.144,
+      "methods": {
+        "dualres": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mambasl": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tscmamba": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "medformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "moderntcn": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "patchtst": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "itransformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "crossformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mscresnet": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tfn_sttf": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "minirocket": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "spectral_svm": [
+          41
+        ]
+      }
+    },
+    "r4_w4": {
+      "seconds_per_class": 8.192,
+      "methods": {
+        "dualres": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mambasl": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tscmamba": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "medformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "moderntcn": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "patchtst": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "itransformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "crossformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mscresnet": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tfn_sttf": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "minirocket": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "spectral_svm": [
+          41
+        ]
+      }
+    },
+    "r6_w4": {
+      "seconds_per_class": 12.288,
+      "methods": {
+        "dualres": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mambasl": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tscmamba": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "medformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "moderntcn": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "patchtst": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "itransformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "crossformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mscresnet": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tfn_sttf": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "minirocket": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "spectral_svm": [
+          41
+        ]
+      }
+    },
+    "r6_w8": {
+      "seconds_per_class": 24.576,
+      "methods": {
+        "dualres": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mambasl": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tscmamba": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "medformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "moderntcn": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "patchtst": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "itransformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "crossformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mscresnet": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tfn_sttf": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "minirocket": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "spectral_svm": [
+          41
+        ]
+      }
+    },
+    "r6_w12": {
+      "seconds_per_class": 36.864000000000004,
+      "methods": {
+        "dualres": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mambasl": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tscmamba": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "medformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "moderntcn": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "patchtst": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "itransformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "crossformer": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "mscresnet": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tfn_sttf": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "minirocket": [
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "spectral_svm": [
+          41
+        ]
+      }
+    }
+  },
+  "cpu_unit_tests_passed": 22,
+  "missing_seed_combinations_before_fix": 40,
+  "duplicate_jobs": 0,
+  "all_manifest_paths_exist": true,
+  "optimizer_updates": 0,
+  "target_evaluations": 0
+}

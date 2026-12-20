@@ -1,0 +1,484 @@
+{
+  "check": "Recording preparation across all supported manifest roles",
+  "roles": [
+    "support",
+    "evaluation",
+    "validation",
+    "within",
+    "cross"
+  ],
+  "manifests_checked": 22,
+  "coverage": {
+    "configs/manifests/cwru.json": {
+      "required_recordings": 32,
+      "previously_selected_recordings": 32,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "A": {
+          "support": 4,
+          "evaluation": 14
+        },
+        "B": {
+          "support": 4,
+          "evaluation": 14
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/hust.json": {
+      "required_recordings": 85,
+      "previously_selected_recordings": 85,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "H1": {
+          "support": 7,
+          "evaluation": 42
+        },
+        "H2": {
+          "support": 7,
+          "evaluation": 42
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/kaist.json": {
+      "required_recordings": 35,
+      "previously_selected_recordings": 35,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "A": {
+          "support": 5,
+          "evaluation": 15
+        },
+        "B": {
+          "support": 5,
+          "evaluation": 15
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/mcc5_r1_w4.json": {
+      "required_recordings": 240,
+      "previously_selected_recordings": 240,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 8,
+          "evaluation": 120
+        },
+        "M2": {
+          "support": 8,
+          "evaluation": 120
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/mcc5_r2_w4.json": {
+      "required_recordings": 240,
+      "previously_selected_recordings": 240,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 16,
+          "evaluation": 120
+        },
+        "M2": {
+          "support": 16,
+          "evaluation": 120
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/mcc5_r3_w4.json": {
+      "required_recordings": 240,
+      "previously_selected_recordings": 240,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 24,
+          "evaluation": 120
+        },
+        "M2": {
+          "support": 24,
+          "evaluation": 120
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/mcc5_r4_w4.json": {
+      "required_recordings": 240,
+      "previously_selected_recordings": 240,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 32,
+          "evaluation": 120
+        },
+        "M2": {
+          "support": 32,
+          "evaluation": 120
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/mcc5_r6_w12.json": {
+      "required_recordings": 240,
+      "previously_selected_recordings": 240,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 48,
+          "evaluation": 120
+        },
+        "M2": {
+          "support": 48,
+          "evaluation": 120
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/mcc5_r6_w4.json": {
+      "required_recordings": 240,
+      "previously_selected_recordings": 240,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 48,
+          "evaluation": 120
+        },
+        "M2": {
+          "support": 48,
+          "evaluation": 120
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/mcc5_r6_w8.json": {
+      "required_recordings": 240,
+      "previously_selected_recordings": 240,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 48,
+          "evaluation": 120
+        },
+        "M2": {
+          "support": 48,
+          "evaluation": 120
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/ottawa.json": {
+      "required_recordings": 60,
+      "previously_selected_recordings": 60,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "O1": {
+          "support": 5,
+          "evaluation": 30
+        },
+        "O2": {
+          "support": 5,
+          "evaluation": 30
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/paderborn.json": {
+      "required_recordings": 801,
+      "previously_selected_recordings": 801,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "A": {
+          "support": 3,
+          "evaluation": 400
+        },
+        "B": {
+          "support": 3,
+          "evaluation": 400
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/phm2009.json": {
+      "required_recordings": 280,
+      "previously_selected_recordings": 280,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "P1": {
+          "support": 42,
+          "evaluation": 140
+        },
+        "P2": {
+          "support": 42,
+          "evaluation": 140
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/manifests/uored.json": {
+      "required_recordings": 18,
+      "previously_selected_recordings": 18,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "U1": {
+          "support": 3,
+          "evaluation": 8
+        },
+        "U2": {
+          "support": 3,
+          "evaluation": 8
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/allocations/mcc5_r1_w12.json": {
+      "required_recordings": 240,
+      "previously_selected_recordings": 240,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 8,
+          "evaluation": 120
+        },
+        "M2": {
+          "support": 8,
+          "evaluation": 120
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/allocations/mcc5_r6_w2.json": {
+      "required_recordings": 240,
+      "previously_selected_recordings": 240,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 48,
+          "evaluation": 120
+        },
+        "M2": {
+          "support": 48,
+          "evaluation": 120
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/diagnostics/duration_pilot.json": {
+      "required_recordings": 96,
+      "previously_selected_recordings": 96,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 40,
+          "evaluation": 8,
+          "validation": 8
+        },
+        "M2": {
+          "support": 40,
+          "evaluation": 8,
+          "validation": 8
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/diagnostics/motion_largest.json": {
+      "required_recordings": 132,
+      "previously_selected_recordings": 96,
+      "added_recordings": [
+        "gear_pitting_H_speed_circulation_10Nm-3000rpm",
+        "gear_pitting_H_speed_circulation_20Nm-1000rpm",
+        "gear_pitting_H_speed_circulation_20Nm-2000rpm",
+        "gear_pitting_L_torque_circulation_1000rpm_20Nm",
+        "gear_pitting_L_torque_circulation_2000rpm_20Nm",
+        "gear_pitting_L_torque_circulation_3000rpm_10Nm",
+        "gear_wear_H_speed_circulation_10Nm-3000rpm",
+        "gear_wear_H_speed_circulation_20Nm-1000rpm",
+        "gear_wear_H_speed_circulation_20Nm-2000rpm",
+        "gear_wear_L_torque_circulation_1000rpm_20Nm",
+        "gear_wear_L_torque_circulation_2000rpm_20Nm",
+        "gear_wear_L_torque_circulation_3000rpm_10Nm",
+        "teeth_break_H_speed_circulation_10Nm-3000rpm",
+        "teeth_break_H_speed_circulation_20Nm-1000rpm",
+        "teeth_break_H_speed_circulation_20Nm-2000rpm",
+        "teeth_break_L_torque_circulation_1000rpm_20Nm",
+        "teeth_break_L_torque_circulation_2000rpm_20Nm",
+        "teeth_break_L_torque_circulation_3000rpm_10Nm",
+        "teeth_break_and_bearing_inner_H_speed_circulation_10Nm-3000rpm",
+        "teeth_break_and_bearing_inner_H_speed_circulation_20Nm-1000rpm",
+        "teeth_break_and_bearing_inner_H_speed_circulation_20Nm-2000rpm",
+        "teeth_break_and_bearing_inner_L_torque_circulation_1000rpm_20Nm",
+        "teeth_break_and_bearing_inner_L_torque_circulation_2000rpm_20Nm",
+        "teeth_break_and_bearing_inner_L_torque_circulation_3000rpm_10Nm",
+        "teeth_break_and_bearing_outer_H_speed_circulation_10Nm-3000rpm",
+        "teeth_break_and_bearing_outer_H_speed_circulation_20Nm-1000rpm",
+        "teeth_break_and_bearing_outer_H_speed_circulation_20Nm-2000rpm",
+        "teeth_break_and_bearing_outer_L_torque_circulation_1000rpm_20Nm",
+        "teeth_break_and_bearing_outer_L_torque_circulation_2000rpm_20Nm",
+        "teeth_break_and_bearing_outer_L_torque_circulation_3000rpm_10Nm",
+        "teeth_crack_H_speed_circulation_10Nm-3000rpm",
+        "teeth_crack_H_speed_circulation_20Nm-1000rpm",
+        "teeth_crack_H_speed_circulation_20Nm-2000rpm",
+        "teeth_crack_L_torque_circulation_1000rpm_20Nm",
+        "teeth_crack_L_torque_circulation_2000rpm_20Nm",
+        "teeth_crack_L_torque_circulation_3000rpm_10Nm"
+      ],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 24,
+          "within": 24,
+          "cross": 24,
+          "evaluation": 24
+        },
+        "M2": {
+          "support": 24,
+          "within": 24,
+          "cross": 24,
+          "evaluation": 24
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/diagnostics/motion_primary.json": {
+      "required_recordings": 132,
+      "previously_selected_recordings": 96,
+      "added_recordings": [
+        "gear_pitting_H_speed_circulation_10Nm-3000rpm",
+        "gear_pitting_H_speed_circulation_20Nm-1000rpm",
+        "gear_pitting_H_speed_circulation_20Nm-2000rpm",
+        "gear_pitting_L_torque_circulation_1000rpm_20Nm",
+        "gear_pitting_L_torque_circulation_2000rpm_20Nm",
+        "gear_pitting_L_torque_circulation_3000rpm_10Nm",
+        "gear_wear_H_speed_circulation_10Nm-3000rpm",
+        "gear_wear_H_speed_circulation_20Nm-1000rpm",
+        "gear_wear_H_speed_circulation_20Nm-2000rpm",
+        "gear_wear_L_torque_circulation_1000rpm_20Nm",
+        "gear_wear_L_torque_circulation_2000rpm_20Nm",
+        "gear_wear_L_torque_circulation_3000rpm_10Nm",
+        "teeth_break_H_speed_circulation_10Nm-3000rpm",
+        "teeth_break_H_speed_circulation_20Nm-1000rpm",
+        "teeth_break_H_speed_circulation_20Nm-2000rpm",
+        "teeth_break_L_torque_circulation_1000rpm_20Nm",
+        "teeth_break_L_torque_circulation_2000rpm_20Nm",
+        "teeth_break_L_torque_circulation_3000rpm_10Nm",
+        "teeth_break_and_bearing_inner_H_speed_circulation_10Nm-3000rpm",
+        "teeth_break_and_bearing_inner_H_speed_circulation_20Nm-1000rpm",
+        "teeth_break_and_bearing_inner_H_speed_circulation_20Nm-2000rpm",
+        "teeth_break_and_bearing_inner_L_torque_circulation_1000rpm_20Nm",
+        "teeth_break_and_bearing_inner_L_torque_circulation_2000rpm_20Nm",
+        "teeth_break_and_bearing_inner_L_torque_circulation_3000rpm_10Nm",
+        "teeth_break_and_bearing_outer_H_speed_circulation_10Nm-3000rpm",
+        "teeth_break_and_bearing_outer_H_speed_circulation_20Nm-1000rpm",
+        "teeth_break_and_bearing_outer_H_speed_circulation_20Nm-2000rpm",
+        "teeth_break_and_bearing_outer_L_torque_circulation_1000rpm_20Nm",
+        "teeth_break_and_bearing_outer_L_torque_circulation_2000rpm_20Nm",
+        "teeth_break_and_bearing_outer_L_torque_circulation_3000rpm_10Nm",
+        "teeth_crack_H_speed_circulation_10Nm-3000rpm",
+        "teeth_crack_H_speed_circulation_20Nm-1000rpm",
+        "teeth_crack_H_speed_circulation_20Nm-2000rpm",
+        "teeth_crack_L_torque_circulation_1000rpm_20Nm",
+        "teeth_crack_L_torque_circulation_2000rpm_20Nm",
+        "teeth_crack_L_torque_circulation_3000rpm_10Nm"
+      ],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 24,
+          "within": 24,
+          "cross": 24,
+          "evaluation": 24
+        },
+        "M2": {
+          "support": 24,
+          "within": 24,
+          "cross": 24,
+          "evaluation": 24
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/diagnostics/tuning_full.json": {
+      "required_recordings": 240,
+      "previously_selected_recordings": 240,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 48,
+          "evaluation": 120
+        },
+        "M2": {
+          "support": 48,
+          "evaluation": 120
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/diagnostics/tuning_largest.json": {
+      "required_recordings": 240,
+      "previously_selected_recordings": 240,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 40,
+          "validation": 8,
+          "evaluation": 120
+        },
+        "M2": {
+          "support": 40,
+          "validation": 8,
+          "evaluation": 120
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    },
+    "configs/diagnostics/tuning_primary.json": {
+      "required_recordings": 240,
+      "previously_selected_recordings": 240,
+      "added_recordings": [],
+      "fold_role_recordings": {
+        "M1": {
+          "support": 24,
+          "validation": 24,
+          "evaluation": 120
+        },
+        "M2": {
+          "support": 24,
+          "validation": 24,
+          "evaluation": 120
+        }
+      },
+      "raw_map_complete": true,
+      "all_window_ends_covered": true
+    }
+  },
+  "cpu_unit_tests_passed": 21,
+  "preparation_unit_tests_passed": 6,
+  "prepare_cli_help_passed": true,
+  "synthetic_mat_entry_point_checks_passed": true,
+  "new_and_reused_recording_length_checks_passed": true,
+  "existing_file_hash_rejection_passed": true,
+  "optimizer_updates": 0,
+  "target_evaluations": 0,
+  "raw_benchmark_conversion_run": false
+}

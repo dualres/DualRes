@@ -1,0 +1,515 @@
+{
+  "dataset": "hust",
+  "records": {
+    "B500": {
+      "source_file": "B500.mat",
+      "channel": "data",
+      "source_sha256": "e99ae8829facb214a775f4979ffa84d3480b0a4cea09945430814ffe5d328c60",
+      "native_fs": 51200
+    },
+    "B502": {
+      "source_file": "B502.mat",
+      "channel": "data",
+      "source_sha256": "e0fb2716f50ed7709de010e142e127ed92103ba24ceadacc92428dc6284ae0ea",
+      "native_fs": 51200
+    },
+    "B504": {
+      "source_file": "B504.mat",
+      "channel": "data",
+      "source_sha256": "a461cad6e8eaf5280a2592846537d028b041333e2bfe507d2e85396815ce75de",
+      "native_fs": 51200
+    },
+    "B600": {
+      "source_file": "B600.mat",
+      "channel": "data",
+      "source_sha256": "db9e0eb8a8759a8963482c90e9d5038a738df0042aeb6482b170c14a6b3db7c1",
+      "native_fs": 51200
+    },
+    "B602": {
+      "source_file": "B602.mat",
+      "channel": "data",
+      "source_sha256": "a11144e15a2ceefca7bc4b5bd43781e8549f3582a35e865167afc2faaa19629c",
+      "native_fs": 51200
+    },
+    "B604": {
+      "source_file": "B604.mat",
+      "channel": "data",
+      "source_sha256": "d4071b76556a41b461901ce46773498dc7ea059787f4c14ed1d965d36d1ccda2",
+      "native_fs": 51200
+    },
+    "B700": {
+      "source_file": "B700.mat",
+      "channel": "data",
+      "source_sha256": "4f8a69f96f7c840fee56ce5fe92a605ea0ea35a438e3cd5dd0da4f616c69824e",
+      "native_fs": 51200
+    },
+    "B702": {
+      "source_file": "B702.mat",
+      "channel": "data",
+      "source_sha256": "567d3c3cdd5a48b26dc0a94f668e15e18d537be562c7f275e0706e94c1a55a98",
+      "native_fs": 51200
+    },
+    "B704": {
+      "source_file": "B704.mat",
+      "channel": "data",
+      "source_sha256": "d239d5f5443d9ee51f6ca80c8672904ae0a48c23af19d300860b0ef3ac47865c",
+      "native_fs": 51200
+    },
+    "B800": {
+      "source_file": "B800.mat",
+      "channel": "data",
+      "source_sha256": "f45fe04689b0d82ae17dba384e7e999696160d39987b0426b6874491725d6c6b",
+      "native_fs": 51200
+    },
+    "B802": {
+      "source_file": "B802.mat",
+      "channel": "data",
+      "source_sha256": "5b2c56e3f33e966a49374dfa18977ae451374f233c76b5085a031856e81f1be3",
+      "native_fs": 51200
+    },
+    "B804": {
+      "source_file": "B804.mat",
+      "channel": "data",
+      "source_sha256": "9cb22e43f7dfb3c27d4a5f979f05bac6e3cd0c951427984b3e9b6015ff89da07",
+      "native_fs": 51200
+    },
+    "I500": {
+      "source_file": "I500.mat",
+      "channel": "data",
+      "source_sha256": "8662c57cc5fc830830f20941c28b317f8367dee10963d95a28c0de9159467dd9",
+      "native_fs": 51200
+    },
+    "I502": {
+      "source_file": "I502.mat",
+      "channel": "data",
+      "source_sha256": "21fda74c0005a35892feedb87cbfba0277ae7202efd00435d3fb31dd00edee65",
+      "native_fs": 51200
+    },
+    "I504": {
+      "source_file": "I504.mat",
+      "channel": "data",
+      "source_sha256": "3fbb31bfb819ba149e0b2ade72a10ad4ce8e95f24397108b9190b2fa55d9023a",
+      "native_fs": 51200
+    },
+    "I600": {
+      "source_file": "I600.mat",
+      "channel": "data",
+      "source_sha256": "50bee541f0ddcc0651194ca854294d1456abb3bfdba2dc633b5b0ba2d8ebd13b",
+      "native_fs": 51200
+    },
+    "I602": {
+      "source_file": "I602.mat",
+      "channel": "data",
+      "source_sha256": "09ceaec5101f552849a6b7f735981dd9e90912a0220c7a7f260fb7657a3bfd12",
+      "native_fs": 51200
+    },
+    "I604": {
+      "source_file": "I604.mat",
+      "channel": "data",
+      "source_sha256": "b049712ccb14d63ae96a9f81f1529621be4df1ec145272454cab144ff0d71b83",
+      "native_fs": 51200
+    },
+    "I700": {
+      "source_file": "I700.mat",
+      "channel": "data",
+      "source_sha256": "49fbd1bb0038016eb4370cb1b9f80549749b0d4325e9472c3026d2424c5c888f",
+      "native_fs": 51200
+    },
+    "I702": {
+      "source_file": "I702.mat",
+      "channel": "data",
+      "source_sha256": "bb9fab5a4b7d2d9a2c15938ebb6ba3639c9154fdaf8a6087ecea493af57e1829",
+      "native_fs": 51200
+    },
+    "I704": {
+      "source_file": "I704.mat",
+      "channel": "data",
+      "source_sha256": "a1451dcef7e6ba82c59e2f3de39cf685f5f3b90216129455b0ec0979cecf2e96",
+      "native_fs": 51200
+    },
+    "I800": {
+      "source_file": "I800.mat",
+      "channel": "data",
+      "source_sha256": "dadd18bea4b3db2e0a8622d30774f9f718f86f478219d258354211ee6150ddaa",
+      "native_fs": 51200
+    },
+    "I802": {
+      "source_file": "I802.mat",
+      "channel": "data",
+      "source_sha256": "37be7afd49227630b5032f03af5aa15fade14d187840ef3fa0eacef6aea4b49e",
+      "native_fs": 51200
+    },
+    "I804": {
+      "source_file": "I804.mat",
+      "channel": "data",
+      "source_sha256": "27e2cdc379aeec4be9f09ba66bcc00bea55f8ffb469c8fb57d5ff4bae77ee085",
+      "native_fs": 51200
+    },
+    "IB500": {
+      "source_file": "IB500.mat",
+      "channel": "data",
+      "source_sha256": "8dc9c6db43883017bf24abcd223f7b19323fc4b5da6d2bdfb16eb972b653d9b5",
+      "native_fs": 51200
+    },
+    "IB502": {
+      "source_file": "IB502.mat",
+      "channel": "data",
+      "source_sha256": "59902e2ce1124fcb2a5607223631054e2446ad4d1f84e91d0959d7f2c22466b4",
+      "native_fs": 51200
+    },
+    "IB504": {
+      "source_file": "IB504.mat",
+      "channel": "data",
+      "source_sha256": "fbb32233bd044c2e0343e56085905cabff336cbad389682980b7ed86d2a25d04",
+      "native_fs": 51200
+    },
+    "IB600": {
+      "source_file": "IB600.mat",
+      "channel": "data",
+      "source_sha256": "3523b1ab55d94489eb703b30a938eb8be017283e5caeced598013bca0651a006",
+      "native_fs": 51200
+    },
+    "IB602": {
+      "source_file": "IB602.mat",
+      "channel": "data",
+      "source_sha256": "5eaceb5f1984917de30c53d67af78d6b8098b8f6bffa73dc2677ed9daa4bb2cd",
+      "native_fs": 51200
+    },
+    "IB604": {
+      "source_file": "IB604.mat",
+      "channel": "data",
+      "source_sha256": "08c1da8172378eb1d3c3f41c2deac76a5719a3f79678156e0fe7af911434779d",
+      "native_fs": 51200
+    },
+    "IB700": {
+      "source_file": "IB700.mat",
+      "channel": "data",
+      "source_sha256": "409afe523d1f9344031578ad11d21ccf42d3d20e6e34dfb2e4a4a25c209032b9",
+      "native_fs": 51200
+    },
+    "IB702": {
+      "source_file": "IB702.mat",
+      "channel": "data",
+      "source_sha256": "061c47374e4af69e870172139e2c7fb615dc9fbd9a878942385665a787f6ed14",
+      "native_fs": 51200
+    },
+    "IB704": {
+      "source_file": "IB704.mat",
+      "channel": "data",
+      "source_sha256": "ad6e586ffbbd21dd26de011192a94bda1f1694efa9756dccb8ba646df4b20d12",
+      "native_fs": 51200
+    },
+    "IB800": {
+      "source_file": "IB800.mat",
+      "channel": "data",
+      "source_sha256": "9ad6ebc3939d715144ebb919173e60454cc644d7d4f32be172cddf0ca477265a",
+      "native_fs": 51200
+    },
+    "IB802": {
+      "source_file": "IB802.mat",
+      "channel": "data",
+      "source_sha256": "e3ca746f31f79cfb81f541a11ee40aaf4c2d6bd1373e0800779f092de4b1d5b6",
+      "native_fs": 51200
+    },
+    "IB804": {
+      "source_file": "IB804.mat",
+      "channel": "data",
+      "source_sha256": "74f883a75f2c27c12186071a9af23107dd6de4061bed2120f6e2a039681af296",
+      "native_fs": 51200
+    },
+    "IO500": {
+      "source_file": "IO500.mat",
+      "channel": "data",
+      "source_sha256": "f51f98aa21fca6081e9b0d8201b60c8bb6d2751d793f246e231e24097e789469",
+      "native_fs": 51200
+    },
+    "IO502": {
+      "source_file": "IO502.mat",
+      "channel": "data",
+      "source_sha256": "b7fb23ad37e3427f06fc163d025ce2d101f6665947eb4b1ac1b46ee3dbb04917",
+      "native_fs": 51200
+    },
+    "IO504": {
+      "source_file": "IO504.mat",
+      "channel": "data",
+      "source_sha256": "e40c5f03fd43cc8001224eb665c9f1b9703f3935caa6b2bdae6febef6dc7e5e5",
+      "native_fs": 51200
+    },
+    "IO600": {
+      "source_file": "IO600.mat",
+      "channel": "data",
+      "source_sha256": "76ba86631f274651862f808d6136e0de188abd44391f39f21ebfa071cbc17acb",
+      "native_fs": 51200
+    },
+    "IO602": {
+      "source_file": "IO602.mat",
+      "channel": "data",
+      "source_sha256": "622d865df6c80fc9c24e581cc409b082c16012966a3fdda58fa087b313dcef6e",
+      "native_fs": 51200
+    },
+    "IO604": {
+      "source_file": "IO604.mat",
+      "channel": "data",
+      "source_sha256": "688f1ea9d57870eaa8496bfdd06ece42c76ce703fe84056089dcc6e504d25125",
+      "native_fs": 51200
+    },
+    "IO700": {
+      "source_file": "IO700.mat",
+      "channel": "data",
+      "source_sha256": "869a2fbcd5b0d32ecfa5be167c2e078cdd1c756e7f10d59a2a89af90156f5903",
+      "native_fs": 51200
+    },
+    "IO702": {
+      "source_file": "IO702.mat",
+      "channel": "data",
+      "source_sha256": "dac5f7e27552107148ff446b72f373394418f92f3b0eda72ca222ffb6a379f89",
+      "native_fs": 51200
+    },
+    "IO704": {
+      "source_file": "IO704.mat",
+      "channel": "data",
+      "source_sha256": "f80bcad4bfc0d100839db92185cda7e20c907fbf5e897706b19e68add977d099",
+      "native_fs": 51200
+    },
+    "IO800": {
+      "source_file": "IO800.mat",
+      "channel": "data",
+      "source_sha256": "358d47fcbc4f12d79a1f07d55ac68bfa584114bf10e120f1c30d3246635aba03",
+      "native_fs": 51200
+    },
+    "IO802": {
+      "source_file": "IO802.mat",
+      "channel": "data",
+      "source_sha256": "f4ee972182e1731f5c8a97ed260c9d78e04f7c375fcfbdbe7eaecace6b98f4bc",
+      "native_fs": 51200
+    },
+    "IO804": {
+      "source_file": "IO804.mat",
+      "channel": "data",
+      "source_sha256": "0ffce6be9d6d79b8571fd8e6f62cf197bdb8d53f7985121aeb22e63889cb925d",
+      "native_fs": 51200
+    },
+    "N500": {
+      "source_file": "N500.mat",
+      "channel": "data",
+      "source_sha256": "6c7bc695b1287c7c20e229de8befb5026e20cdacf3b39266df171b1d64f0978a",
+      "native_fs": 51200
+    },
+    "N502": {
+      "source_file": "N502.mat",
+      "channel": "data",
+      "source_sha256": "9b79af8fb8d1e99aad54fb483488a68f7ee372e148fdf83595a7a6a78342f295",
+      "native_fs": 51200
+    },
+    "N504": {
+      "source_file": "N504.mat",
+      "channel": "data",
+      "source_sha256": "2665eeafdabc4e457c5a8c0bab913cd38f08987d672cccacef7ff6f46c27cfdb",
+      "native_fs": 51200
+    },
+    "N600": {
+      "source_file": "N600.mat",
+      "channel": "data",
+      "source_sha256": "de58343faa59c3268746f42536eedd3c3debe95e2ca7a699580cf691e1dc34b3",
+      "native_fs": 51200
+    },
+    "N602": {
+      "source_file": "N602.mat",
+      "channel": "data",
+      "source_sha256": "aee4a27bb59dc2e7df1e7672e676cd00e447073b1733124281f1759380d4a8f8",
+      "native_fs": 51200
+    },
+    "N604": {
+      "source_file": "N604.mat",
+      "channel": "data",
+      "source_sha256": "84ad9ef3007a8c1d56f27373d9c605b9b7fa1f2dbd9bd7a03a5e27ce130501f3",
+      "native_fs": 51200
+    },
+    "N700": {
+      "source_file": "N700.mat",
+      "channel": "data",
+      "source_sha256": "1845c1dff6f8ecdb05bfe23ecfb7edcb96c2b7b8800e4d929548984215bef16e",
+      "native_fs": 51200
+    },
+    "N702": {
+      "source_file": "N702.mat",
+      "channel": "data",
+      "source_sha256": "83900e01e9546b95e49ad704632d326565dbc78caaba2aab6be53c006a1133c4",
+      "native_fs": 51200
+    },
+    "N704": {
+      "source_file": "N704.mat",
+      "channel": "data",
+      "source_sha256": "60da4a9b49c618dcfac6ade825e4b8074afbfbae58ad294a263a4b2764eea5f5",
+      "native_fs": 51200
+    },
+    "N800": {
+      "source_file": "N800.mat",
+      "channel": "data",
+      "source_sha256": "afe164f73ffd7266a52427cd02ba89c24b9d07e73fae02193918b7bb35f22f12",
+      "native_fs": 51200
+    },
+    "N802": {
+      "source_file": "N802.mat",
+      "channel": "data",
+      "source_sha256": "38363c440935f905d96d74d1b1e56176449d5d601974ea046056d79b07f7a07d",
+      "native_fs": 51200
+    },
+    "N804": {
+      "source_file": "N804.mat",
+      "channel": "data",
+      "source_sha256": "a02ebb2103210e3985b530e744f7f011ce259fd9ded28f74daeee5e747942a9f",
+      "native_fs": 51200
+    },
+    "O500": {
+      "source_file": "O500.mat",
+      "channel": "data",
+      "source_sha256": "61ad505a0bec7a4fb0fb78f390836410e295e29e25043906969899bd0913d272",
+      "native_fs": 51200
+    },
+    "O502": {
+      "source_file": "O502.mat",
+      "channel": "data",
+      "source_sha256": "cd986f335e34b5313643cc119f521f58c8c6e5e29c9b217ca1a3da8bbcaac8c3",
+      "native_fs": 51200
+    },
+    "O504": {
+      "source_file": "O504.mat",
+      "channel": "data",
+      "source_sha256": "548b34c60b0a781d745431f611497cb704db637122dda190d09f5a3ffddf2260",
+      "native_fs": 51200
+    },
+    "O600": {
+      "source_file": "O600.mat",
+      "channel": "data",
+      "source_sha256": "7968e29a65db91680b628d39db0b836ba9d6b164d8fcc8f0ede8d20f7b2c93e5",
+      "native_fs": 51200
+    },
+    "O602": {
+      "source_file": "O602.mat",
+      "channel": "data",
+      "source_sha256": "3fad0789f7a7311e797803de60fa3f4ef9472b957b711c88c05914da832c4601",
+      "native_fs": 51200
+    },
+    "O604": {
+      "source_file": "O604.mat",
+      "channel": "data",
+      "source_sha256": "79197ea8e0e9fe2c11de009b6cd8304149f172f17b0e6cfa69db733dab41dc13",
+      "native_fs": 51200
+    },
+    "O700": {
+      "source_file": "O700.mat",
+      "channel": "data",
+      "source_sha256": "c3826330f2a1654639e4819584588bcb34713462f2ccdb5173681a3e68e5b589",
+      "native_fs": 51200
+    },
+    "O702": {
+      "source_file": "O702.mat",
+      "channel": "data",
+      "source_sha256": "a0df39d2b41fe5e820970ce460e413ac3e7c511a61ad18926e31975cde9ab21a",
+      "native_fs": 51200
+    },
+    "O704": {
+      "source_file": "O704.mat",
+      "channel": "data",
+      "source_sha256": "df0c74813ced49d01c252ea9d2b5c2f434d96995b77d403cb959431e20e2c4ce",
+      "native_fs": 51200
+    },
+    "O800": {
+      "source_file": "O800.mat",
+      "channel": "data",
+      "source_sha256": "cc60f0d1456f6fbbb48ea0144e804a5cafafd53ac03cf38a2480b33e6adc9655",
+      "native_fs": 51200
+    },
+    "O802": {
+      "source_file": "O802.mat",
+      "channel": "data",
+      "source_sha256": "2bc32defd59b05ea9edeec77d2716eb08d3e30c75bfda6cbdb513275fc15b7e9",
+      "native_fs": 51200
+    },
+    "O804": {
+      "source_file": "O804.mat",
+      "channel": "data",
+      "source_sha256": "91363a7c2194873dc916cefb55d40caf8917df3511ef9a2f51fdf0ebba265652",
+      "native_fs": 51200
+    },
+    "OB404": {
+      "source_file": "OB404.mat",
+      "channel": "data",
+      "source_sha256": "57bf25b4b5764f72063904fb8bf7086292a0dd9e49ee88ea3ec2a3af64c42a63",
+      "native_fs": 51200
+    },
+    "OB500": {
+      "source_file": "OB500.mat",
+      "channel": "data",
+      "source_sha256": "882df84c91ca753f9505d2c364d66d4b3cc68cc8151496de01c134d76fc82d4d",
+      "native_fs": 51200
+    },
+    "OB502": {
+      "source_file": "OB502.mat",
+      "channel": "data",
+      "source_sha256": "86d37cd24ff1515dcf3c8c0aba67a0abe40e50b1c5074b2c63cf438773ddb403",
+      "native_fs": 51200
+    },
+    "OB504": {
+      "source_file": "OB504.mat",
+      "channel": "data",
+      "source_sha256": "e3196dd95dc21cd0d4d6b4d82dea8959e3a0199a742b9d1e7708091c3dfeee64",
+      "native_fs": 51200
+    },
+    "OB600": {
+      "source_file": "OB600.mat",
+      "channel": "data",
+      "source_sha256": "96023a5aecc53af707ce450ccf22ab010a1e05e38466d2be26ad41a91efae466",
+      "native_fs": 51200
+    },
+    "OB602": {
+      "source_file": "OB602.mat",
+      "channel": "data",
+      "source_sha256": "0f5be76adf42cf1d292781c95ade6eb684c9f5961cd0689acc3e7cbe3ce33ff1",
+      "native_fs": 51200
+    },
+    "OB604": {
+      "source_file": "OB604.mat",
+      "channel": "data",
+      "source_sha256": "0f2256891b9ad68da46683e877a6559ba60db043f7aa1408c939717988e1323e",
+      "native_fs": 51200
+    },
+    "OB700": {
+      "source_file": "OB700.mat",
+      "channel": "data",
+      "source_sha256": "41d753b7a9818297947618ba9a8d2068b6422322953f183af400b9f3828cc313",
+      "native_fs": 51200
+    },
+    "OB702": {
+      "source_file": "OB702.mat",
+      "channel": "data",
+      "source_sha256": "bb3fa4e6f4c384abaafc2c281e15e6caf8372664dcca356d3ccc316fda8eb4f4",
+      "native_fs": 51200
+    },
+    "OB704": {
+      "source_file": "OB704.mat",
+      "channel": "data",
+      "source_sha256": "e10bae9e2b8b3dd926af52f3a5dc113e750f934113ea5b977866254207780e83",
+      "native_fs": 51200
+    },
+    "OB800": {
+      "source_file": "OB800.mat",
+      "channel": "data",
+      "source_sha256": "31fa2a66de969b343d2389c2b88054b0a03e60462459b80c91b3696042bbf6c2",
+      "native_fs": 51200
+    },
+    "OB802": {
+      "source_file": "OB802.mat",
+      "channel": "data",
+      "source_sha256": "8801677bc5ac1fc5c49d6c46f3bcf2d7f4f3a3b34e83bf7ca22dac4b22a99795",
+      "native_fs": 51200
+    },
+    "OB804": {
+      "source_file": "OB804.mat",
+      "channel": "data",
+      "source_sha256": "f1e221122fb5847e5072a7d01bd1bb4139a26e7fae770f0f121dcca3a383b55d",
+      "native_fs": 51200
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "rows": [
+    {
+      "method": "dualres",
+      "source_record": "N09_M07_F10_K003_5",
+      "finite_forward": true,
+      "reload_exact": true,
+      "registered_parameters": 39723,
+      "optimizer_steps": 0
+    },
+    {
+      "method": "mambasl",
+      "source_record": "N09_M07_F10_K003_5",
+      "finite_forward": true,
+      "reload_exact": true,
+      "registered_parameters": 15432,
+      "optimizer_steps": 0
+    },
+    {
+      "method": "patchtst",
+      "source_record": "N09_M07_F10_K003_5",
+      "finite_forward": true,
+      "reload_exact": true,
+      "registered_parameters": 94083,
+      "optimizer_steps": 0
+    },
+    {
+      "method": "itransformer",
+      "source_record": "N09_M07_F10_K003_5",
+      "finite_forward": true,
+      "reload_exact": true,
+      "registered_parameters": 1065859,
+      "optimizer_steps": 0
+    },
+    {
+      "method": "crossformer",
+      "source_record": "N09_M07_F10_K003_5",
+      "finite_forward": true,
+      "reload_exact": true,
+      "registered_parameters": 184451,
+      "optimizer_steps": 0
+    },
+    {
+      "method": "medformer",
+      "source_record": "N09_M07_F10_K003_5",
+      "finite_forward": true,
+      "reload_exact": true,
+      "registered_parameters": 2272259,
+      "optimizer_steps": 0
+    },
+    {
+      "method": "moderntcn",
+      "source_record": "N09_M07_F10_K003_5",
+      "finite_forward": true,
+      "reload_exact": true,
+      "registered_parameters": 267427,
+      "optimizer_steps": 0
+    },
+    {
+      "method": "tscmamba",
+      "source_record": "N09_M07_F10_K003_5",
+      "finite_forward": true,
+      "reload_exact": true,
+      "registered_parameters": 2501981,
+      "optimizer_steps": 0
+    },
+    {
+      "method": "minirocket",
+      "import_check": true,
+      "fit_run": false
+    }
+  ],
+  "versions": {
+    "torch": "2.5.1+cu118",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "einops": "0.8.2",
+    "numba": "0.61.2",
+    "pandas": "2.2.3",
+    "PyWavelets": "1.6.0",
+    "scikit-image": "0.24.0",
+    "mamba-ssm": "2.3.1"
+  },
+  "training_launched": false
+}

@@ -1,0 +1,1685 @@
+{
+  "dataset": "mcc5",
+  "records": {
+    "gear_pitting_H_speed_circulation_10Nm-1000rpm": {
+      "source_file": "gear_pitting_H_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_H_speed_circulation_10Nm-2000rpm": {
+      "source_file": "gear_pitting_H_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_H_speed_circulation_10Nm-3000rpm": {
+      "source_file": "gear_pitting_H_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_H_speed_circulation_20Nm-1000rpm": {
+      "source_file": "gear_pitting_H_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_H_speed_circulation_20Nm-2000rpm": {
+      "source_file": "gear_pitting_H_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_H_speed_circulation_20Nm-3000rpm": {
+      "source_file": "gear_pitting_H_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_H_torque_circulation_1000rpm_10Nm": {
+      "source_file": "gear_pitting_H_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_H_torque_circulation_1000rpm_20Nm": {
+      "source_file": "gear_pitting_H_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_H_torque_circulation_2000rpm_10Nm": {
+      "source_file": "gear_pitting_H_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_H_torque_circulation_2000rpm_20Nm": {
+      "source_file": "gear_pitting_H_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_H_torque_circulation_3000rpm_10Nm": {
+      "source_file": "gear_pitting_H_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_H_torque_circulation_3000rpm_20Nm": {
+      "source_file": "gear_pitting_H_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_L_speed_circulation_10Nm-1000rpm": {
+      "source_file": "gear_pitting_L_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_L_speed_circulation_10Nm-2000rpm": {
+      "source_file": "gear_pitting_L_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_L_speed_circulation_10Nm-3000rpm": {
+      "source_file": "gear_pitting_L_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_L_speed_circulation_20Nm-1000rpm": {
+      "source_file": "gear_pitting_L_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_L_speed_circulation_20Nm-2000rpm": {
+      "source_file": "gear_pitting_L_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_L_speed_circulation_20Nm-3000rpm": {
+      "source_file": "gear_pitting_L_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_L_torque_circulation_1000rpm_10Nm": {
+      "source_file": "gear_pitting_L_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_L_torque_circulation_1000rpm_20Nm": {
+      "source_file": "gear_pitting_L_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_L_torque_circulation_2000rpm_10Nm": {
+      "source_file": "gear_pitting_L_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_L_torque_circulation_2000rpm_20Nm": {
+      "source_file": "gear_pitting_L_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_L_torque_circulation_3000rpm_10Nm": {
+      "source_file": "gear_pitting_L_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_L_torque_circulation_3000rpm_20Nm": {
+      "source_file": "gear_pitting_L_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_M_speed_circulation_10Nm-1000rpm": {
+      "source_file": "gear_pitting_M_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_M_speed_circulation_10Nm-2000rpm": {
+      "source_file": "gear_pitting_M_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_M_speed_circulation_10Nm-3000rpm": {
+      "source_file": "gear_pitting_M_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_M_speed_circulation_20Nm-1000rpm": {
+      "source_file": "gear_pitting_M_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_M_speed_circulation_20Nm-2000rpm": {
+      "source_file": "gear_pitting_M_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_M_speed_circulation_20Nm-3000rpm": {
+      "source_file": "gear_pitting_M_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_M_torque_circulation_1000rpm_10Nm": {
+      "source_file": "gear_pitting_M_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_M_torque_circulation_1000rpm_20Nm": {
+      "source_file": "gear_pitting_M_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_M_torque_circulation_2000rpm_10Nm": {
+      "source_file": "gear_pitting_M_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_M_torque_circulation_2000rpm_20Nm": {
+      "source_file": "gear_pitting_M_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_M_torque_circulation_3000rpm_10Nm": {
+      "source_file": "gear_pitting_M_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_pitting_M_torque_circulation_3000rpm_20Nm": {
+      "source_file": "gear_pitting_M_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_H_speed_circulation_10Nm-1000rpm": {
+      "source_file": "gear_wear_H_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_H_speed_circulation_10Nm-2000rpm": {
+      "source_file": "gear_wear_H_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_H_speed_circulation_10Nm-3000rpm": {
+      "source_file": "gear_wear_H_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_H_speed_circulation_20Nm-1000rpm": {
+      "source_file": "gear_wear_H_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_H_speed_circulation_20Nm-2000rpm": {
+      "source_file": "gear_wear_H_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_H_speed_circulation_20Nm-3000rpm": {
+      "source_file": "gear_wear_H_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_H_torque_circulation_1000rpm_10Nm": {
+      "source_file": "gear_wear_H_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_H_torque_circulation_1000rpm_20Nm": {
+      "source_file": "gear_wear_H_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_H_torque_circulation_2000rpm_10Nm": {
+      "source_file": "gear_wear_H_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_H_torque_circulation_2000rpm_20Nm": {
+      "source_file": "gear_wear_H_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_H_torque_circulation_3000rpm_10Nm": {
+      "source_file": "gear_wear_H_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_H_torque_circulation_3000rpm_20Nm": {
+      "source_file": "gear_wear_H_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_L_speed_circulation_10Nm-1000rpm": {
+      "source_file": "gear_wear_L_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_L_speed_circulation_10Nm-2000rpm": {
+      "source_file": "gear_wear_L_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_L_speed_circulation_10Nm-3000rpm": {
+      "source_file": "gear_wear_L_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_L_speed_circulation_20Nm-1000rpm": {
+      "source_file": "gear_wear_L_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_L_speed_circulation_20Nm-2000rpm": {
+      "source_file": "gear_wear_L_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_L_speed_circulation_20Nm-3000rpm": {
+      "source_file": "gear_wear_L_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_L_torque_circulation_1000rpm_10Nm": {
+      "source_file": "gear_wear_L_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_L_torque_circulation_1000rpm_20Nm": {
+      "source_file": "gear_wear_L_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_L_torque_circulation_2000rpm_10Nm": {
+      "source_file": "gear_wear_L_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_L_torque_circulation_2000rpm_20Nm": {
+      "source_file": "gear_wear_L_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_L_torque_circulation_3000rpm_10Nm": {
+      "source_file": "gear_wear_L_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_L_torque_circulation_3000rpm_20Nm": {
+      "source_file": "gear_wear_L_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_M_speed_circulation_10Nm-1000rpm": {
+      "source_file": "gear_wear_M_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_M_speed_circulation_10Nm-2000rpm": {
+      "source_file": "gear_wear_M_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_M_speed_circulation_10Nm-3000rpm": {
+      "source_file": "gear_wear_M_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_M_speed_circulation_20Nm-1000rpm": {
+      "source_file": "gear_wear_M_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_M_speed_circulation_20Nm-2000rpm": {
+      "source_file": "gear_wear_M_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_M_speed_circulation_20Nm-3000rpm": {
+      "source_file": "gear_wear_M_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_M_torque_circulation_1000rpm_10Nm": {
+      "source_file": "gear_wear_M_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_M_torque_circulation_1000rpm_20Nm": {
+      "source_file": "gear_wear_M_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_M_torque_circulation_2000rpm_10Nm": {
+      "source_file": "gear_wear_M_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_M_torque_circulation_2000rpm_20Nm": {
+      "source_file": "gear_wear_M_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_M_torque_circulation_3000rpm_10Nm": {
+      "source_file": "gear_wear_M_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "gear_wear_M_torque_circulation_3000rpm_20Nm": {
+      "source_file": "gear_wear_M_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "health_speed_circulation_10Nm-1000rpm": {
+      "source_file": "health_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "health_speed_circulation_10Nm-2000rpm": {
+      "source_file": "health_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "health_speed_circulation_10Nm-3000rpm": {
+      "source_file": "health_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "health_speed_circulation_20Nm-1000rpm": {
+      "source_file": "health_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "health_speed_circulation_20Nm-2000rpm": {
+      "source_file": "health_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "health_speed_circulation_20Nm-3000rpm": {
+      "source_file": "health_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "health_torque_circulation_1000rpm_10Nm": {
+      "source_file": "health_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "health_torque_circulation_1000rpm_20Nm": {
+      "source_file": "health_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "health_torque_circulation_2000rpm_10Nm": {
+      "source_file": "health_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "health_torque_circulation_2000rpm_20Nm": {
+      "source_file": "health_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "health_torque_circulation_3000rpm_10Nm": {
+      "source_file": "health_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "health_torque_circulation_3000rpm_20Nm": {
+      "source_file": "health_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "miss_teeth_speed_circulation_10Nm-1000rpm": {
+      "source_file": "miss_teeth_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "miss_teeth_speed_circulation_10Nm-2000rpm": {
+      "source_file": "miss_teeth_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "miss_teeth_speed_circulation_10Nm-3000rpm": {
+      "source_file": "miss_teeth_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "miss_teeth_speed_circulation_20Nm-1000rpm": {
+      "source_file": "miss_teeth_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "miss_teeth_speed_circulation_20Nm-2000rpm": {
+      "source_file": "miss_teeth_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "miss_teeth_speed_circulation_20Nm-3000rpm": {
+      "source_file": "miss_teeth_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "miss_teeth_torque_circulation_1000rpm_10Nm": {
+      "source_file": "miss_teeth_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "miss_teeth_torque_circulation_1000rpm_20Nm": {
+      "source_file": "miss_teeth_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "miss_teeth_torque_circulation_2000rpm_10Nm": {
+      "source_file": "miss_teeth_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "miss_teeth_torque_circulation_2000rpm_20Nm": {
+      "source_file": "miss_teeth_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "miss_teeth_torque_circulation_3000rpm_10Nm": {
+      "source_file": "miss_teeth_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "miss_teeth_torque_circulation_3000rpm_20Nm": {
+      "source_file": "miss_teeth_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_H_speed_circulation_10Nm-1000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_H_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_H_speed_circulation_10Nm-2000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_H_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_H_speed_circulation_10Nm-3000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_H_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_H_speed_circulation_20Nm-1000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_H_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_H_speed_circulation_20Nm-2000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_H_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_H_speed_circulation_20Nm-3000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_H_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_H_torque_circulation_1000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_inner_H_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_H_torque_circulation_1000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_inner_H_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_H_torque_circulation_2000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_inner_H_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_H_torque_circulation_2000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_inner_H_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_H_torque_circulation_3000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_inner_H_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_H_torque_circulation_3000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_inner_H_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_L_speed_circulation_10Nm-1000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_L_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_L_speed_circulation_10Nm-2000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_L_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_L_speed_circulation_10Nm-3000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_L_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_L_speed_circulation_20Nm-1000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_L_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_L_speed_circulation_20Nm-2000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_L_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_L_speed_circulation_20Nm-3000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_L_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_L_torque_circulation_1000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_inner_L_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_L_torque_circulation_1000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_inner_L_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_L_torque_circulation_2000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_inner_L_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_L_torque_circulation_2000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_inner_L_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_L_torque_circulation_3000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_inner_L_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_L_torque_circulation_3000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_inner_L_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_M_speed_circulation_10Nm-1000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_M_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_M_speed_circulation_10Nm-2000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_M_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_M_speed_circulation_10Nm-3000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_M_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_M_speed_circulation_20Nm-1000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_M_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_M_speed_circulation_20Nm-2000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_M_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_M_speed_circulation_20Nm-3000rpm": {
+      "source_file": "teeth_break_and_bearing_inner_M_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_M_torque_circulation_1000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_inner_M_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_M_torque_circulation_1000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_inner_M_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_M_torque_circulation_2000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_inner_M_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_M_torque_circulation_2000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_inner_M_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_M_torque_circulation_3000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_inner_M_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_inner_M_torque_circulation_3000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_inner_M_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_H_speed_circulation_10Nm-1000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_H_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_H_speed_circulation_10Nm-2000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_H_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_H_speed_circulation_10Nm-3000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_H_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_H_speed_circulation_20Nm-1000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_H_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_H_speed_circulation_20Nm-2000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_H_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_H_speed_circulation_20Nm-3000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_H_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_H_torque_circulation_1000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_outer_H_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_H_torque_circulation_1000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_outer_H_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_H_torque_circulation_2000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_outer_H_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_H_torque_circulation_2000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_outer_H_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_H_torque_circulation_3000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_outer_H_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_H_torque_circulation_3000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_outer_H_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_L_speed_circulation_10Nm-1000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_L_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_L_speed_circulation_10Nm-2000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_L_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_L_speed_circulation_10Nm-3000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_L_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_L_speed_circulation_20Nm-1000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_L_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_L_speed_circulation_20Nm-2000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_L_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_L_speed_circulation_20Nm-3000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_L_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_L_torque_circulation_1000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_outer_L_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_L_torque_circulation_1000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_outer_L_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_L_torque_circulation_2000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_outer_L_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_L_torque_circulation_2000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_outer_L_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_L_torque_circulation_3000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_outer_L_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_L_torque_circulation_3000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_outer_L_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_M_speed_circulation_10Nm-1000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_M_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_M_speed_circulation_10Nm-2000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_M_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_M_speed_circulation_10Nm-3000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_M_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_M_speed_circulation_20Nm-1000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_M_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_M_speed_circulation_20Nm-2000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_M_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_M_speed_circulation_20Nm-3000rpm": {
+      "source_file": "teeth_break_and_bearing_outer_M_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_M_torque_circulation_1000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_outer_M_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_M_torque_circulation_1000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_outer_M_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_M_torque_circulation_2000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_outer_M_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_M_torque_circulation_2000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_outer_M_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_M_torque_circulation_3000rpm_10Nm": {
+      "source_file": "teeth_break_and_bearing_outer_M_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_and_bearing_outer_M_torque_circulation_3000rpm_20Nm": {
+      "source_file": "teeth_break_and_bearing_outer_M_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_H_speed_circulation_10Nm-1000rpm": {
+      "source_file": "teeth_break_H_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_H_speed_circulation_10Nm-2000rpm": {
+      "source_file": "teeth_break_H_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_H_speed_circulation_10Nm-3000rpm": {
+      "source_file": "teeth_break_H_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_H_speed_circulation_20Nm-1000rpm": {
+      "source_file": "teeth_break_H_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_H_speed_circulation_20Nm-2000rpm": {
+      "source_file": "teeth_break_H_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_H_speed_circulation_20Nm-3000rpm": {
+      "source_file": "teeth_break_H_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_H_torque_circulation_1000rpm_10Nm": {
+      "source_file": "teeth_break_H_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_H_torque_circulation_1000rpm_20Nm": {
+      "source_file": "teeth_break_H_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_H_torque_circulation_2000rpm_10Nm": {
+      "source_file": "teeth_break_H_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_H_torque_circulation_2000rpm_20Nm": {
+      "source_file": "teeth_break_H_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_H_torque_circulation_3000rpm_10Nm": {
+      "source_file": "teeth_break_H_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_H_torque_circulation_3000rpm_20Nm": {
+      "source_file": "teeth_break_H_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_L_speed_circulation_10Nm-1000rpm": {
+      "source_file": "teeth_break_L_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_L_speed_circulation_10Nm-2000rpm": {
+      "source_file": "teeth_break_L_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_L_speed_circulation_10Nm-3000rpm": {
+      "source_file": "teeth_break_L_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_L_speed_circulation_20Nm-1000rpm": {
+      "source_file": "teeth_break_L_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_L_speed_circulation_20Nm-2000rpm": {
+      "source_file": "teeth_break_L_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_L_speed_circulation_20Nm-3000rpm": {
+      "source_file": "teeth_break_L_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_L_torque_circulation_1000rpm_10Nm": {
+      "source_file": "teeth_break_L_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_L_torque_circulation_1000rpm_20Nm": {
+      "source_file": "teeth_break_L_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_L_torque_circulation_2000rpm_10Nm": {
+      "source_file": "teeth_break_L_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_L_torque_circulation_2000rpm_20Nm": {
+      "source_file": "teeth_break_L_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_L_torque_circulation_3000rpm_10Nm": {
+      "source_file": "teeth_break_L_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_L_torque_circulation_3000rpm_20Nm": {
+      "source_file": "teeth_break_L_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_M_speed_circulation_10Nm-1000rpm": {
+      "source_file": "teeth_break_M_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_M_speed_circulation_10Nm-2000rpm": {
+      "source_file": "teeth_break_M_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_M_speed_circulation_10Nm-3000rpm": {
+      "source_file": "teeth_break_M_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_M_speed_circulation_20Nm-1000rpm": {
+      "source_file": "teeth_break_M_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_M_speed_circulation_20Nm-2000rpm": {
+      "source_file": "teeth_break_M_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_M_speed_circulation_20Nm-3000rpm": {
+      "source_file": "teeth_break_M_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_M_torque_circulation_1000rpm_10Nm": {
+      "source_file": "teeth_break_M_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_M_torque_circulation_1000rpm_20Nm": {
+      "source_file": "teeth_break_M_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_M_torque_circulation_2000rpm_10Nm": {
+      "source_file": "teeth_break_M_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_M_torque_circulation_2000rpm_20Nm": {
+      "source_file": "teeth_break_M_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_M_torque_circulation_3000rpm_10Nm": {
+      "source_file": "teeth_break_M_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_break_M_torque_circulation_3000rpm_20Nm": {
+      "source_file": "teeth_break_M_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_H_speed_circulation_10Nm-1000rpm": {
+      "source_file": "teeth_crack_H_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_H_speed_circulation_10Nm-2000rpm": {
+      "source_file": "teeth_crack_H_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_H_speed_circulation_10Nm-3000rpm": {
+      "source_file": "teeth_crack_H_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_H_speed_circulation_20Nm-1000rpm": {
+      "source_file": "teeth_crack_H_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_H_speed_circulation_20Nm-2000rpm": {
+      "source_file": "teeth_crack_H_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_H_speed_circulation_20Nm-3000rpm": {
+      "source_file": "teeth_crack_H_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_H_torque_circulation_1000rpm_10Nm": {
+      "source_file": "teeth_crack_H_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_H_torque_circulation_1000rpm_20Nm": {
+      "source_file": "teeth_crack_H_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_H_torque_circulation_2000rpm_10Nm": {
+      "source_file": "teeth_crack_H_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_H_torque_circulation_2000rpm_20Nm": {
+      "source_file": "teeth_crack_H_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_H_torque_circulation_3000rpm_10Nm": {
+      "source_file": "teeth_crack_H_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_H_torque_circulation_3000rpm_20Nm": {
+      "source_file": "teeth_crack_H_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_L_speed_circulation_10Nm-1000rpm": {
+      "source_file": "teeth_crack_L_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_L_speed_circulation_10Nm-2000rpm": {
+      "source_file": "teeth_crack_L_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_L_speed_circulation_10Nm-3000rpm": {
+      "source_file": "teeth_crack_L_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_L_speed_circulation_20Nm-1000rpm": {
+      "source_file": "teeth_crack_L_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_L_speed_circulation_20Nm-2000rpm": {
+      "source_file": "teeth_crack_L_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_L_speed_circulation_20Nm-3000rpm": {
+      "source_file": "teeth_crack_L_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_L_torque_circulation_1000rpm_10Nm": {
+      "source_file": "teeth_crack_L_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_L_torque_circulation_1000rpm_20Nm": {
+      "source_file": "teeth_crack_L_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_L_torque_circulation_2000rpm_10Nm": {
+      "source_file": "teeth_crack_L_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_L_torque_circulation_2000rpm_20Nm": {
+      "source_file": "teeth_crack_L_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_L_torque_circulation_3000rpm_10Nm": {
+      "source_file": "teeth_crack_L_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_L_torque_circulation_3000rpm_20Nm": {
+      "source_file": "teeth_crack_L_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_M_speed_circulation_10Nm-1000rpm": {
+      "source_file": "teeth_crack_M_speed_circulation_10Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_M_speed_circulation_10Nm-2000rpm": {
+      "source_file": "teeth_crack_M_speed_circulation_10Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_M_speed_circulation_10Nm-3000rpm": {
+      "source_file": "teeth_crack_M_speed_circulation_10Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_M_speed_circulation_20Nm-1000rpm": {
+      "source_file": "teeth_crack_M_speed_circulation_20Nm-1000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_M_speed_circulation_20Nm-2000rpm": {
+      "source_file": "teeth_crack_M_speed_circulation_20Nm-2000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_M_speed_circulation_20Nm-3000rpm": {
+      "source_file": "teeth_crack_M_speed_circulation_20Nm-3000rpm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_M_torque_circulation_1000rpm_10Nm": {
+      "source_file": "teeth_crack_M_torque_circulation_1000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_M_torque_circulation_1000rpm_20Nm": {
+      "source_file": "teeth_crack_M_torque_circulation_1000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_M_torque_circulation_2000rpm_10Nm": {
+      "source_file": "teeth_crack_M_torque_circulation_2000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_M_torque_circulation_2000rpm_20Nm": {
+      "source_file": "teeth_crack_M_torque_circulation_2000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_M_torque_circulation_3000rpm_10Nm": {
+      "source_file": "teeth_crack_M_torque_circulation_3000rpm_10Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    },
+    "teeth_crack_M_torque_circulation_3000rpm_20Nm": {
+      "source_file": "teeth_crack_M_torque_circulation_3000rpm_20Nm.csv",
+      "native_fs": 12800,
+      "up": 5,
+      "down": 1,
+      "channel": "gearbox_vibration_x"
+    }
+  }
+}

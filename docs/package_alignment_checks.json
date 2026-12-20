@@ -1,0 +1,21 @@
+{
+  "scope": "Paper-protocol packaging correction; no training or target evaluation",
+  "diagnostic_seed": 41,
+  "shuffle_seed": 1041,
+  "unique_jobs": 788,
+  "added_job_definitions": 110,
+  "base_manifests": 14,
+  "allocation_manifests": 2,
+  "diagnostic_manifests": 5,
+  "cpu_unit_tests_passed": 11,
+  "protocol_tests_passed": 4,
+  "stale_diagnostic_seed_rejected": true,
+  "balanced_supports": true,
+  "split_record_ids_disjoint": true,
+  "source_recording_order_verified": true,
+  "allocation_start_samples": 960000,
+  "allocation_window_stride": 32768,
+  "allocation_seconds_per_class": 6.144,
+  "optimizer_updates": 0,
+  "target_evaluations": 0
+}

@@ -1,0 +1,45 @@
+{
+  "study": "Appendix G.2 source-validation duration pilot",
+  "seed": 41,
+  "shuffle_seed": 1041,
+  "methods": [
+    "dualres",
+    "mambasl"
+  ],
+  "checkpoint_updates": [
+    50,
+    100,
+    200,
+    300
+  ],
+  "folds": {
+    "M1": {
+      "training_recordings": 40,
+      "validation_recordings": 8,
+      "training_windows": 120,
+      "training_seconds_per_class": 5.12,
+      "held_condition": "2000rpm_20Nm",
+      "original_recording_order_matches": true,
+      "all_original_window_starts_match": true
+    },
+    "M2": {
+      "training_recordings": 40,
+      "validation_recordings": 8,
+      "training_windows": 120,
+      "training_seconds_per_class": 5.12,
+      "held_condition": "20Nm-2000rpm",
+      "original_recording_order_matches": true,
+      "all_original_window_starts_match": true
+    }
+  },
+  "selection": "highest mean validation macro-F1 over both methods and both folds",
+  "tie_breakers": [
+    "lower mean validation NLL",
+    "fewer updates"
+  ],
+  "cpu_unit_tests_passed": 15,
+  "duration_pilot_unit_tests_passed": 4,
+  "optimizer_updates": 0,
+  "target_evaluations": 0,
+  "config_matches_original_implementation": true
+}

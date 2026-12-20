@@ -1,0 +1,72 @@
+[
+  {
+    "file": "cwru.json",
+    "recordings": 32,
+    "unique_labelled_seconds_per_class": 1.024
+  },
+  {
+    "file": "hust.json",
+    "recordings": 85,
+    "unique_labelled_seconds_per_class": 1.024
+  },
+  {
+    "file": "kaist.json",
+    "recordings": 35,
+    "unique_labelled_seconds_per_class": 1.024
+  },
+  {
+    "file": "mcc5_r1_w4.json",
+    "recordings": 240,
+    "unique_labelled_seconds_per_class": 2.048
+  },
+  {
+    "file": "mcc5_r2_w4.json",
+    "recordings": 240,
+    "unique_labelled_seconds_per_class": 4.096
+  },
+  {
+    "file": "mcc5_r3_w4.json",
+    "recordings": 240,
+    "unique_labelled_seconds_per_class": 6.144
+  },
+  {
+    "file": "mcc5_r4_w4.json",
+    "recordings": 240,
+    "unique_labelled_seconds_per_class": 8.192
+  },
+  {
+    "file": "mcc5_r6_w12.json",
+    "recordings": 240,
+    "unique_labelled_seconds_per_class": 36.864000000000004
+  },
+  {
+    "file": "mcc5_r6_w4.json",
+    "recordings": 240,
+    "unique_labelled_seconds_per_class": 12.288
+  },
+  {
+    "file": "mcc5_r6_w8.json",
+    "recordings": 240,
+    "unique_labelled_seconds_per_class": 24.576
+  },
+  {
+    "file": "ottawa.json",
+    "recordings": 60,
+    "unique_labelled_seconds_per_class": 1.024
+  },
+  {
+    "file": "paderborn.json",
+    "recordings": 801,
+    "unique_labelled_seconds_per_class": 1.024
+  },
+  {
+    "file": "phm2009.json",
+    "recordings": 280,
+    "unique_labelled_seconds_per_class": 6.144
+  },
+  {
+    "file": "uored.json",
+    "recordings": 18,
+    "unique_labelled_seconds_per_class": 1.024
+  }
+]

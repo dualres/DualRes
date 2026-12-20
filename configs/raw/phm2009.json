@@ -1,0 +1,2525 @@
+{
+  "dataset": "phm2009",
+  "records": {
+    "helical 1_30hz_High_1": {
+      "source_file": "helical 1_30hz_High_1.zip",
+      "member": "helical 1_30hz_High_1.txt",
+      "crc": 1942529713,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_30hz_High_2": {
+      "source_file": "helical 1_30hz_High_2.zip",
+      "member": "helical 1_30hz_High_2.txt",
+      "crc": 1191093175,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_30hz_Low_1": {
+      "source_file": "helical 1_30hz_Low_1.zip",
+      "member": "helical 1_30hz_Low_1.txt",
+      "crc": 147670435,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_30hz_Low_2": {
+      "source_file": "helical 1_30hz_Low_2.zip",
+      "member": "helical 1_30hz_Low_2.txt",
+      "crc": 3880358319,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_35hz_High_1": {
+      "source_file": "helical 1_35hz_High_1.zip",
+      "member": "helical 1_35hz_High_1.txt",
+      "crc": 2323790599,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_35hz_High_2": {
+      "source_file": "helical 1_35hz_High_2.zip",
+      "member": "helical 1_35hz_High_2.txt",
+      "crc": 1383482257,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_35hz_Low_1": {
+      "source_file": "helical 1_35hz_Low_1.zip",
+      "member": "helical 1_35hz_Low_1.txt",
+      "crc": 1708130427,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_35hz_Low_2": {
+      "source_file": "helical 1_35hz_Low_2.zip",
+      "member": "helical 1_35hz_Low_2.txt",
+      "crc": 2843221971,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_40hz_High_1": {
+      "source_file": "helical 1_40hz_High_1.zip",
+      "member": "helical 1_40hz_High_1.txt",
+      "crc": 1851865400,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_40hz_High_2": {
+      "source_file": "helical 1_40hz_High_2.zip",
+      "member": "helical 1_40hz_High_2.txt",
+      "crc": 1756960331,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_40hz_Low_1": {
+      "source_file": "helical 1_40hz_Low_1.zip",
+      "member": "helical 1_40hz_Low_1.txt",
+      "crc": 1702373145,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_40hz_Low_2": {
+      "source_file": "helical 1_40hz_Low_2.zip",
+      "member": "helical 1_40hz_Low_2.txt",
+      "crc": 3234396026,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_45hz_High_1": {
+      "source_file": "helical 1_45hz_High_1.zip",
+      "member": "helical 1_45hz_High_1.txt",
+      "crc": 3819159182,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_45hz_High_2": {
+      "source_file": "helical 1_45hz_High_2.zip",
+      "member": "helical 1_45hz_High_2.txt",
+      "crc": 2719515326,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_45hz_Low_1": {
+      "source_file": "helical 1_45hz_Low_1.zip",
+      "member": "helical 1_45hz_Low_1.txt",
+      "crc": 1874944266,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_45hz_Low_2": {
+      "source_file": "helical 1_45hz_Low_2.zip",
+      "member": "helical 1_45hz_Low_2.txt",
+      "crc": 3461583376,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_50hz_High_1": {
+      "source_file": "helical 1_50hz_High_1.zip",
+      "member": "helical 1_50hz_High_1.txt",
+      "crc": 2427370764,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_50hz_High_2": {
+      "source_file": "helical 1_50hz_High_2.zip",
+      "member": "helical 1_50hz_High_2.txt",
+      "crc": 722089687,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_50hz_Low_1": {
+      "source_file": "helical 1_50hz_Low_1.zip",
+      "member": "helical 1_50hz_Low_1.txt",
+      "crc": 3834916859,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 1_50hz_Low_2": {
+      "source_file": "helical 1_50hz_Low_2.zip",
+      "member": "helical 1_50hz_Low_2.txt",
+      "crc": 3297629919,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_30hz_High_1": {
+      "source_file": "helical 2_30hz_High_1.zip",
+      "member": "helical 2_30hz_High_1.txt",
+      "crc": 2439028962,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_30hz_High_2": {
+      "source_file": "helical 2_30hz_High_2.zip",
+      "member": "helical 2_30hz_High_2.txt",
+      "crc": 3861161289,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_30hz_Low_1": {
+      "source_file": "helical 2_30hz_Low_1.zip",
+      "member": "helical 2_30hz_Low_1.txt",
+      "crc": 2098125966,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_30hz_Low_2": {
+      "source_file": "helical 2_30hz_Low_2.zip",
+      "member": "helical 2_30hz_Low_2.txt",
+      "crc": 658471515,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_35hz_High_1": {
+      "source_file": "helical 2_35hz_High_1.zip",
+      "member": "helical 2_35hz_High_1.txt",
+      "crc": 3383494722,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_35hz_High_2": {
+      "source_file": "helical 2_35hz_High_2.zip",
+      "member": "helical 2_35hz_High_2.txt",
+      "crc": 1188773851,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_35hz_Low_1": {
+      "source_file": "helical 2_35hz_Low_1.zip",
+      "member": "helical 2_35hz_Low_1.txt",
+      "crc": 624307205,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_35hz_Low_2": {
+      "source_file": "helical 2_35hz_Low_2.zip",
+      "member": "helical 2_35hz_Low_2.txt",
+      "crc": 4182149449,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_40hz_High_1": {
+      "source_file": "helical 2_40hz_High_1.zip",
+      "member": "helical 2_40hz_High_1.txt",
+      "crc": 3752688160,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_40hz_High_2": {
+      "source_file": "helical 2_40hz_High_2.zip",
+      "member": "helical 2_40hz_High_2.txt",
+      "crc": 2894860578,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_40hz_Low_1": {
+      "source_file": "helical 2_40hz_Low_1.zip",
+      "member": "helical 2_40hz_Low_1.txt",
+      "crc": 1935377934,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_40hz_Low_2": {
+      "source_file": "helical 2_40hz_Low_2.zip",
+      "member": "helical 2_40hz_Low_2.txt",
+      "crc": 4193476864,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_45hz_High_1": {
+      "source_file": "helical 2_45hz_High_1.zip",
+      "member": "helical 2_45hz_High_1.txt",
+      "crc": 2304290338,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_45hz_High_2": {
+      "source_file": "helical 2_45hz_High_2.zip",
+      "member": "helical 2_45hz_High_2.txt",
+      "crc": 874236890,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_45hz_Low_1": {
+      "source_file": "helical 2_45hz_Low_1.zip",
+      "member": "helical 2_45hz_Low_1.txt",
+      "crc": 3023132143,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_45hz_Low_2": {
+      "source_file": "helical 2_45hz_Low_2.zip",
+      "member": "helical 2_45hz_Low_2.txt",
+      "crc": 4162842285,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_50hz_High_1": {
+      "source_file": "helical 2_50hz_High_1.zip",
+      "member": "helical 2_50hz_High_1.txt",
+      "crc": 81772655,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_50hz_High_2": {
+      "source_file": "helical 2_50hz_High_2.zip",
+      "member": "helical 2_50hz_High_2.txt",
+      "crc": 694044218,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_50hz_Low_1": {
+      "source_file": "helical 2_50hz_Low_1.zip",
+      "member": "helical 2_50hz_Low_1.txt",
+      "crc": 3974941513,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 2_50hz_Low_2": {
+      "source_file": "helical 2_50hz_Low_2.zip",
+      "member": "helical 2_50hz_Low_2.txt",
+      "crc": 2459530782,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_30hz_High_1": {
+      "source_file": "helical 3_30hz_High_1.zip",
+      "member": "helical 3_30hz_High_1.txt",
+      "crc": 300594416,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_30hz_High_2": {
+      "source_file": "helical 3_30hz_High_2.zip",
+      "member": "helical 3_30hz_High_2.txt",
+      "crc": 1097758942,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_30hz_Low_1": {
+      "source_file": "helical 3_30hz_Low_1.zip",
+      "member": "helical 3_30hz_Low_1.txt",
+      "crc": 2105615374,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_30hz_Low_2": {
+      "source_file": "helical 3_30hz_Low_2.zip",
+      "member": "helical 3_30hz_Low_2.txt",
+      "crc": 1051868392,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_35hz_High_1": {
+      "source_file": "helical 3_35hz_High_1.zip",
+      "member": "helical 3_35hz_High_1.txt",
+      "crc": 3887788314,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_35hz_High_2": {
+      "source_file": "helical 3_35hz_High_2.zip",
+      "member": "helical 3_35hz_High_2.txt",
+      "crc": 3920408044,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_35hz_Low_1": {
+      "source_file": "helical 3_35hz_Low_1.zip",
+      "member": "helical 3_35hz_Low_1.txt",
+      "crc": 769330346,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_35hz_Low_2": {
+      "source_file": "helical 3_35hz_Low_2.zip",
+      "member": "helical 3_35hz_Low_2.txt",
+      "crc": 1553213911,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_40hz_High_1": {
+      "source_file": "helical 3_40hz_High_1.zip",
+      "member": "helical 3_40hz_High_1.txt",
+      "crc": 253159582,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_40hz_High_2": {
+      "source_file": "helical 3_40hz_High_2.zip",
+      "member": "helical 3_40hz_High_2.txt",
+      "crc": 3678122622,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_40hz_Low_1": {
+      "source_file": "helical 3_40hz_Low_1.zip",
+      "member": "helical 3_40hz_Low_1.txt",
+      "crc": 2702738964,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_40hz_Low_2": {
+      "source_file": "helical 3_40hz_Low_2.zip",
+      "member": "helical 3_40hz_Low_2.txt",
+      "crc": 3257174572,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_45hz_High_1": {
+      "source_file": "helical 3_45hz_High_1.zip",
+      "member": "helical 3_45hz_High_1.txt",
+      "crc": 1015004407,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_45hz_High_2": {
+      "source_file": "helical 3_45hz_High_2.zip",
+      "member": "helical 3_45hz_High_2.txt",
+      "crc": 2857993265,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_45hz_Low_1": {
+      "source_file": "helical 3_45hz_Low_1.zip",
+      "member": "helical 3_45hz_Low_1.txt",
+      "crc": 4110055759,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_45hz_Low_2": {
+      "source_file": "helical 3_45hz_Low_2.zip",
+      "member": "helical 3_45hz_Low_2.txt",
+      "crc": 958195048,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_50hz_High_1": {
+      "source_file": "helical 3_50hz_High_1.zip",
+      "member": "helical 3_50hz_High_1.txt",
+      "crc": 3662887760,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_50hz_High_2": {
+      "source_file": "helical 3_50hz_High_2.zip",
+      "member": "helical 3_50hz_High_2.txt",
+      "crc": 632557632,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_50hz_Low_1": {
+      "source_file": "helical 3_50hz_Low_1.zip",
+      "member": "helical 3_50hz_Low_1.txt",
+      "crc": 2944734319,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 3_50hz_Low_2": {
+      "source_file": "helical 3_50hz_Low_2.zip",
+      "member": "helical 3_50hz_Low_2.txt",
+      "crc": 829757951,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_30hz_High_1": {
+      "source_file": "helical 4_30hz_High_1.zip",
+      "member": "helical 4_30hz_High_1.txt",
+      "crc": 3508624813,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_30hz_High_2": {
+      "source_file": "helical 4_30hz_High_2.zip",
+      "member": "helical 4_30hz_High_2.txt",
+      "crc": 1072008980,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_30hz_Low_1": {
+      "source_file": "helical 4_30hz_Low_1.zip",
+      "member": "helical 4_30hz_Low_1.txt",
+      "crc": 4261058271,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_30hz_Low_2": {
+      "source_file": "helical 4_30hz_Low_2.zip",
+      "member": "helical 4_30hz_Low_2.txt",
+      "crc": 196675094,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_35hz_High_1": {
+      "source_file": "helical 4_35hz_High_1.zip",
+      "member": "helical 4_35hz_High_1.txt",
+      "crc": 361837298,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_35hz_High_2": {
+      "source_file": "helical 4_35hz_High_2.zip",
+      "member": "helical 4_35hz_High_2.txt",
+      "crc": 2618686053,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_35hz_Low_1": {
+      "source_file": "helical 4_35hz_Low_1.zip",
+      "member": "helical 4_35hz_Low_1.txt",
+      "crc": 1466273431,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_35hz_Low_2": {
+      "source_file": "helical 4_35hz_Low_2.zip",
+      "member": "helical 4_35hz_Low_2.txt",
+      "crc": 3699442652,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_40hz_High_1": {
+      "source_file": "helical 4_40hz_High_1.zip",
+      "member": "helical 4_40hz_High_1.txt",
+      "crc": 1419220760,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_40hz_High_2": {
+      "source_file": "helical 4_40hz_High_2.zip",
+      "member": "helical 4_40hz_High_2.txt",
+      "crc": 1601122904,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_40hz_Low_1": {
+      "source_file": "helical 4_40hz_Low_1.zip",
+      "member": "helical 4_40hz_Low_1.txt",
+      "crc": 3046797199,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_40hz_Low_2": {
+      "source_file": "helical 4_40hz_Low_2.zip",
+      "member": "helical 4_40hz_Low_2.txt",
+      "crc": 972416094,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_45hz_High_1": {
+      "source_file": "helical 4_45hz_High_1.zip",
+      "member": "helical 4_45hz_High_1.txt",
+      "crc": 3254064087,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_45hz_High_2": {
+      "source_file": "helical 4_45hz_High_2.zip",
+      "member": "helical 4_45hz_High_2.txt",
+      "crc": 3258981780,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_45hz_Low_1": {
+      "source_file": "helical 4_45hz_Low_1.zip",
+      "member": "helical 4_45hz_Low_1.txt",
+      "crc": 3594218404,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_45hz_Low_2": {
+      "source_file": "helical 4_45hz_Low_2.zip",
+      "member": "helical 4_45hz_Low_2.txt",
+      "crc": 2222841508,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_50hz_High_1": {
+      "source_file": "helical 4_50hz_High_1.zip",
+      "member": "helical 4_50hz_High_1.txt",
+      "crc": 3733615002,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_50hz_High_2": {
+      "source_file": "helical 4_50hz_High_2.zip",
+      "member": "helical 4_50hz_High_2.txt",
+      "crc": 3276151365,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_50hz_Low_1": {
+      "source_file": "helical 4_50hz_Low_1.zip",
+      "member": "helical 4_50hz_Low_1.txt",
+      "crc": 673450782,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 4_50hz_Low_2": {
+      "source_file": "helical 4_50hz_Low_2.zip",
+      "member": "helical 4_50hz_Low_2.txt",
+      "crc": 2236046367,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_30hz_High_1": {
+      "source_file": "helical 5_30hz_High_1.zip",
+      "member": "helical 5_30hz_High_1.txt",
+      "crc": 3501830555,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_30hz_High_2": {
+      "source_file": "helical 5_30hz_High_2.zip",
+      "member": "helical 5_30hz_High_2.txt",
+      "crc": 795804826,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_30hz_Low_1": {
+      "source_file": "helical 5_30hz_Low_1.zip",
+      "member": "helical 5_30hz_Low_1.txt",
+      "crc": 1151920618,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_30hz_Low_2": {
+      "source_file": "helical 5_30hz_Low_2.zip",
+      "member": "helical 5_30hz_Low_2.txt",
+      "crc": 1456682669,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_35hz_High_1": {
+      "source_file": "helical 5_35hz_High_1.zip",
+      "member": "helical 5_35hz_High_1.txt",
+      "crc": 3448710050,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_35hz_High_2": {
+      "source_file": "helical 5_35hz_High_2.zip",
+      "member": "helical 5_35hz_High_2.txt",
+      "crc": 4240738017,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_35hz_Low_1": {
+      "source_file": "helical 5_35hz_Low_1.zip",
+      "member": "helical 5_35hz_Low_1.txt",
+      "crc": 385319743,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_35hz_Low_2": {
+      "source_file": "helical 5_35hz_Low_2.zip",
+      "member": "helical 5_35hz_Low_2.txt",
+      "crc": 1044221997,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_40hz_High_1": {
+      "source_file": "helical 5_40hz_High_1.zip",
+      "member": "helical 5_40hz_High_1.txt",
+      "crc": 2813192446,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_40hz_High_2": {
+      "source_file": "helical 5_40hz_High_2.zip",
+      "member": "helical 5_40hz_High_2.txt",
+      "crc": 558380639,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_40hz_Low_1": {
+      "source_file": "helical 5_40hz_Low_1.zip",
+      "member": "helical 5_40hz_Low_1.txt",
+      "crc": 3040087231,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_40hz_Low_2": {
+      "source_file": "helical 5_40hz_Low_2.zip",
+      "member": "helical 5_40hz_Low_2.txt",
+      "crc": 1654703383,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_45hz_High_1": {
+      "source_file": "helical 5_45hz_High_1.zip",
+      "member": "helical 5_45hz_High_1.txt",
+      "crc": 3945940182,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_45hz_High_2": {
+      "source_file": "helical 5_45hz_High_2.zip",
+      "member": "helical 5_45hz_High_2.txt",
+      "crc": 3303182440,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_45hz_Low_1": {
+      "source_file": "helical 5_45hz_Low_1.zip",
+      "member": "helical 5_45hz_Low_1.txt",
+      "crc": 2269390664,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_45hz_Low_2": {
+      "source_file": "helical 5_45hz_Low_2.zip",
+      "member": "helical 5_45hz_Low_2.txt",
+      "crc": 3733816054,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_50hz_High_1": {
+      "source_file": "helical 5_50hz_High_1.zip",
+      "member": "helical 5_50hz_High_1.txt",
+      "crc": 2486813000,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_50hz_High_2": {
+      "source_file": "helical 5_50hz_High_2.zip",
+      "member": "helical 5_50hz_High_2.txt",
+      "crc": 1076924900,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_50hz_Low_1": {
+      "source_file": "helical 5_50hz_Low_1.zip",
+      "member": "helical 5_50hz_Low_1.txt",
+      "crc": 1426602254,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 5_50hz_Low_2": {
+      "source_file": "helical 5_50hz_Low_2.zip",
+      "member": "helical 5_50hz_Low_2.txt",
+      "crc": 3168503241,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_30hz_High_1": {
+      "source_file": "helical 6_30hz_High_1.zip",
+      "member": "helical 6_30hz_High_1.txt",
+      "crc": 1762632254,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_30hz_High_2": {
+      "source_file": "helical 6_30hz_High_2.zip",
+      "member": "helical 6_30hz_High_2.txt",
+      "crc": 2642114220,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_30hz_Low_1": {
+      "source_file": "helical 6_30hz_Low_1.zip",
+      "member": "helical 6_30hz_Low_1.txt",
+      "crc": 1006256664,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_30hz_Low_2": {
+      "source_file": "helical 6_30hz_Low_2.zip",
+      "member": "helical 6_30hz_Low_2.txt",
+      "crc": 768419210,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_35hz_High_1": {
+      "source_file": "helical 6_35hz_High_1.zip",
+      "member": "helical 6_35hz_High_1.txt",
+      "crc": 3592453528,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_35hz_High_2": {
+      "source_file": "helical 6_35hz_High_2.zip",
+      "member": "helical 6_35hz_High_2.txt",
+      "crc": 2694451350,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_35hz_Low_1": {
+      "source_file": "helical 6_35hz_Low_1.zip",
+      "member": "helical 6_35hz_Low_1.txt",
+      "crc": 3305367045,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_35hz_Low_2": {
+      "source_file": "helical 6_35hz_Low_2.zip",
+      "member": "helical 6_35hz_Low_2.txt",
+      "crc": 1324502156,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_40hz_High_1": {
+      "source_file": "helical 6_40hz_High_1.zip",
+      "member": "helical 6_40hz_High_1.txt",
+      "crc": 4006864130,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_40hz_High_2": {
+      "source_file": "helical 6_40hz_High_2.zip",
+      "member": "helical 6_40hz_High_2.txt",
+      "crc": 3110327896,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_40hz_Low_1": {
+      "source_file": "helical 6_40hz_Low_1.zip",
+      "member": "helical 6_40hz_Low_1.txt",
+      "crc": 3546551038,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_40hz_Low_2": {
+      "source_file": "helical 6_40hz_Low_2.zip",
+      "member": "helical 6_40hz_Low_2.txt",
+      "crc": 4017432711,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_45hz_High_1": {
+      "source_file": "helical 6_45hz_High_1.zip",
+      "member": "helical 6_45hz_High_1.txt",
+      "crc": 2693982090,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_45hz_High_2": {
+      "source_file": "helical 6_45hz_High_2.zip",
+      "member": "helical 6_45hz_High_2.txt",
+      "crc": 2714002771,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_45hz_Low_1": {
+      "source_file": "helical 6_45hz_Low_1.zip",
+      "member": "helical 6_45hz_Low_1.txt",
+      "crc": 1518702212,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_45hz_Low_2": {
+      "source_file": "helical 6_45hz_Low_2.zip",
+      "member": "helical 6_45hz_Low_2.txt",
+      "crc": 428745927,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_50hz_High_1": {
+      "source_file": "helical 6_50hz_High_1.zip",
+      "member": "helical 6_50hz_High_1.txt",
+      "crc": 3880851797,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_50hz_High_2": {
+      "source_file": "helical 6_50hz_High_2.zip",
+      "member": "helical 6_50hz_High_2.txt",
+      "crc": 622604136,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_50hz_Low_1": {
+      "source_file": "helical 6_50hz_Low_1.zip",
+      "member": "helical 6_50hz_Low_1.txt",
+      "crc": 2218714391,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "helical 6_50hz_Low_2": {
+      "source_file": "helical 6_50hz_Low_2.zip",
+      "member": "helical 6_50hz_Low_2.txt",
+      "crc": 3378092010,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_30hz_High_1": {
+      "source_file": "spur 1_30hz_High_1.zip",
+      "member": "spur 1_30hz_High_1.txt",
+      "crc": 2446021738,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_30hz_High_2": {
+      "source_file": "spur 1_30hz_High_2.zip",
+      "member": "spur 1_30hz_High_2.txt",
+      "crc": 2158309925,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_30hz_Low_1": {
+      "source_file": "spur 1_30hz_Low_1.zip",
+      "member": "spur 1_30hz_Low_1.txt",
+      "crc": 1953382287,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_30hz_Low_2": {
+      "source_file": "spur 1_30hz_Low_2.zip",
+      "member": "spur 1_30hz_Low_2.txt",
+      "crc": 659662414,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_35hz_High_1": {
+      "source_file": "spur 1_35hz_High_1.zip",
+      "member": "spur 1_35hz_High_1.txt",
+      "crc": 792858839,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_35hz_High_2": {
+      "source_file": "spur 1_35hz_High_2.zip",
+      "member": "spur 1_35hz_High_2.txt",
+      "crc": 2144191760,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_35hz_Low_1": {
+      "source_file": "spur 1_35hz_Low_1.zip",
+      "member": "spur 1_35hz_Low_1.txt",
+      "crc": 2175119569,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_35hz_Low_2": {
+      "source_file": "spur 1_35hz_Low_2.zip",
+      "member": "spur 1_35hz_Low_2.txt",
+      "crc": 132966661,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_40hz_High_1": {
+      "source_file": "spur 1_40hz_High_1.zip",
+      "member": "spur 1_40hz_High_1.txt",
+      "crc": 1009219103,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_40hz_High_2": {
+      "source_file": "spur 1_40hz_High_2.zip",
+      "member": "spur 1_40hz_High_2.txt",
+      "crc": 2514194407,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_40hz_Low_1": {
+      "source_file": "spur 1_40hz_Low_1.zip",
+      "member": "spur 1_40hz_Low_1.txt",
+      "crc": 3563497344,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_40hz_Low_2": {
+      "source_file": "spur 1_40hz_Low_2.zip",
+      "member": "spur 1_40hz_Low_2.txt",
+      "crc": 1651672205,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_45hz_High_1": {
+      "source_file": "spur 1_45hz_High_1.zip",
+      "member": "spur 1_45hz_High_1.txt",
+      "crc": 3329074062,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_45hz_High_2": {
+      "source_file": "spur 1_45hz_High_2.zip",
+      "member": "spur 1_45hz_High_2.txt",
+      "crc": 2131695175,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_45hz_Low_1": {
+      "source_file": "spur 1_45hz_Low_1.zip",
+      "member": "spur 1_45hz_Low_1.txt",
+      "crc": 1525589764,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_45hz_Low_2": {
+      "source_file": "spur 1_45hz_Low_2.zip",
+      "member": "spur 1_45hz_Low_2.txt",
+      "crc": 3650962440,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_50hz_High_1": {
+      "source_file": "spur 1_50hz_High_1.zip",
+      "member": "spur 1_50hz_High_1.txt",
+      "crc": 2498465336,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_50hz_High_2": {
+      "source_file": "spur 1_50hz_High_2.zip",
+      "member": "spur 1_50hz_High_2.txt",
+      "crc": 3685242972,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_50hz_Low_1": {
+      "source_file": "spur 1_50hz_Low_1.zip",
+      "member": "spur 1_50hz_Low_1.txt",
+      "crc": 813435626,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 1_50hz_Low_2": {
+      "source_file": "spur 1_50hz_Low_2.zip",
+      "member": "spur 1_50hz_Low_2.txt",
+      "crc": 1739048584,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_30hz_High_1": {
+      "source_file": "spur 2_30hz_High_1.zip",
+      "member": "spur 2_30hz_High_1.txt",
+      "crc": 183862666,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_30hz_High_2": {
+      "source_file": "spur 2_30hz_High_2.zip",
+      "member": "spur 2_30hz_High_2.txt",
+      "crc": 3893100128,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_30hz_Low_1": {
+      "source_file": "spur 2_30hz_Low_1.zip",
+      "member": "spur 2_30hz_Low_1.txt",
+      "crc": 2817657587,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_30hz_Low_2": {
+      "source_file": "spur 2_30hz_Low_2.zip",
+      "member": "spur 2_30hz_Low_2.txt",
+      "crc": 945115267,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_35hz_High_1": {
+      "source_file": "spur 2_35hz_High_1.zip",
+      "member": "spur 2_35hz_High_1.txt",
+      "crc": 1139366350,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_35hz_High_2": {
+      "source_file": "spur 2_35hz_High_2.zip",
+      "member": "spur 2_35hz_High_2.txt",
+      "crc": 3220279324,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_35hz_Low_1": {
+      "source_file": "spur 2_35hz_Low_1.zip",
+      "member": "spur 2_35hz_Low_1.txt",
+      "crc": 4192449842,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_35hz_Low_2": {
+      "source_file": "spur 2_35hz_Low_2.zip",
+      "member": "spur 2_35hz_Low_2.txt",
+      "crc": 3689120916,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_40hz_High_1": {
+      "source_file": "spur 2_40hz_High_1.zip",
+      "member": "spur 2_40hz_High_1.txt",
+      "crc": 2160515229,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_40hz_High_2": {
+      "source_file": "spur 2_40hz_High_2.zip",
+      "member": "spur 2_40hz_High_2.txt",
+      "crc": 2116359384,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_40hz_Low_1": {
+      "source_file": "spur 2_40hz_Low_1.zip",
+      "member": "spur 2_40hz_Low_1.txt",
+      "crc": 4246165073,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_40hz_Low_2": {
+      "source_file": "spur 2_40hz_Low_2.zip",
+      "member": "spur 2_40hz_Low_2.txt",
+      "crc": 3556322816,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_45hz_High_1": {
+      "source_file": "spur 2_45hz_High_1.zip",
+      "member": "spur 2_45hz_High_1.txt",
+      "crc": 845391732,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_45hz_High_2": {
+      "source_file": "spur 2_45hz_High_2.zip",
+      "member": "spur 2_45hz_High_2.txt",
+      "crc": 1304077847,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_45hz_Low_1": {
+      "source_file": "spur 2_45hz_Low_1.zip",
+      "member": "spur 2_45hz_Low_1.txt",
+      "crc": 3597675840,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_45hz_Low_2": {
+      "source_file": "spur 2_45hz_Low_2.zip",
+      "member": "spur 2_45hz_Low_2.txt",
+      "crc": 1600530106,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_50hz_High_1": {
+      "source_file": "spur 2_50hz_High_1.zip",
+      "member": "spur 2_50hz_High_1.txt",
+      "crc": 3692185493,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_50hz_High_2": {
+      "source_file": "spur 2_50hz_High_2.zip",
+      "member": "spur 2_50hz_High_2.txt",
+      "crc": 4149276820,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_50hz_Low_1": {
+      "source_file": "spur 2_50hz_Low_1.zip",
+      "member": "spur 2_50hz_Low_1.txt",
+      "crc": 2440992368,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 2_50hz_Low_2": {
+      "source_file": "spur 2_50hz_Low_2.zip",
+      "member": "spur 2_50hz_Low_2.txt",
+      "crc": 3839145865,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_30hz_High_1": {
+      "source_file": "spur 3_30hz_High_1.zip",
+      "member": "spur 3_30hz_High_1.txt",
+      "crc": 3747685451,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_30hz_High_2": {
+      "source_file": "spur 3_30hz_High_2.zip",
+      "member": "spur 3_30hz_High_2.txt",
+      "crc": 2300412213,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_30hz_Low_1": {
+      "source_file": "spur 3_30hz_Low_1.zip",
+      "member": "spur 3_30hz_Low_1.txt",
+      "crc": 3951667677,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_30hz_Low_2": {
+      "source_file": "spur 3_30hz_Low_2.zip",
+      "member": "spur 3_30hz_Low_2.txt",
+      "crc": 603921023,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_35hz_High_1": {
+      "source_file": "spur 3_35hz_High_1.zip",
+      "member": "spur 3_35hz_High_1.txt",
+      "crc": 773891620,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_35hz_High_2": {
+      "source_file": "spur 3_35hz_High_2.zip",
+      "member": "spur 3_35hz_High_2.txt",
+      "crc": 2801418730,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_35hz_Low_1": {
+      "source_file": "spur 3_35hz_Low_1.zip",
+      "member": "spur 3_35hz_Low_1.txt",
+      "crc": 3985789231,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_35hz_Low_2": {
+      "source_file": "spur 3_35hz_Low_2.zip",
+      "member": "spur 3_35hz_Low_2.txt",
+      "crc": 730042697,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_40hz_High_1": {
+      "source_file": "spur 3_40hz_High_1.zip",
+      "member": "spur 3_40hz_High_1.txt",
+      "crc": 1133657267,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_40hz_High_2": {
+      "source_file": "spur 3_40hz_High_2.zip",
+      "member": "spur 3_40hz_High_2.txt",
+      "crc": 2050458989,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_40hz_Low_1": {
+      "source_file": "spur 3_40hz_Low_1.zip",
+      "member": "spur 3_40hz_Low_1.txt",
+      "crc": 1502246827,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_40hz_Low_2": {
+      "source_file": "spur 3_40hz_Low_2.zip",
+      "member": "spur 3_40hz_Low_2.txt",
+      "crc": 701773869,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_45hz_High_1": {
+      "source_file": "spur 3_45hz_High_1.zip",
+      "member": "spur 3_45hz_High_1.txt",
+      "crc": 1887266856,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_45hz_High_2": {
+      "source_file": "spur 3_45hz_High_2.zip",
+      "member": "spur 3_45hz_High_2.txt",
+      "crc": 3172589210,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_45hz_Low_1": {
+      "source_file": "spur 3_45hz_Low_1.zip",
+      "member": "spur 3_45hz_Low_1.txt",
+      "crc": 3134797903,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_45hz_Low_2": {
+      "source_file": "spur 3_45hz_Low_2.zip",
+      "member": "spur 3_45hz_Low_2.txt",
+      "crc": 1325523843,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_50hz_High_1": {
+      "source_file": "spur 3_50hz_High_1.zip",
+      "member": "spur 3_50hz_High_1.txt",
+      "crc": 1689213064,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_50hz_High_2": {
+      "source_file": "spur 3_50hz_High_2.zip",
+      "member": "spur 3_50hz_High_2.txt",
+      "crc": 663349021,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_50hz_Low_1": {
+      "source_file": "spur 3_50hz_Low_1.zip",
+      "member": "spur 3_50hz_Low_1.txt",
+      "crc": 3373898649,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 3_50hz_Low_2": {
+      "source_file": "spur 3_50hz_Low_2.zip",
+      "member": "spur 3_50hz_Low_2.txt",
+      "crc": 4291540615,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_30hz_High_1": {
+      "source_file": "spur 4_30hz_High_1.zip",
+      "member": "spur 4_30hz_High_1.txt",
+      "crc": 3988856801,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_30hz_High_2": {
+      "source_file": "spur 4_30hz_High_2.zip",
+      "member": "spur 4_30hz_High_2.txt",
+      "crc": 829266863,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_30hz_Low_1": {
+      "source_file": "spur 4_30hz_Low_1.zip",
+      "member": "spur 4_30hz_Low_1.txt",
+      "crc": 1513310493,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_30hz_Low_2": {
+      "source_file": "spur 4_30hz_Low_2.zip",
+      "member": "spur 4_30hz_Low_2.txt",
+      "crc": 3614437964,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_35hz_High_1": {
+      "source_file": "spur 4_35hz_High_1.zip",
+      "member": "spur 4_35hz_High_1.txt",
+      "crc": 940066019,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_35hz_High_2": {
+      "source_file": "spur 4_35hz_High_2.zip",
+      "member": "spur 4_35hz_High_2.txt",
+      "crc": 2994167813,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_35hz_Low_1": {
+      "source_file": "spur 4_35hz_Low_1.zip",
+      "member": "spur 4_35hz_Low_1.txt",
+      "crc": 212467273,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_35hz_Low_2": {
+      "source_file": "spur 4_35hz_Low_2.zip",
+      "member": "spur 4_35hz_Low_2.txt",
+      "crc": 3205282018,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_40hz_High_1": {
+      "source_file": "spur 4_40hz_High_1.zip",
+      "member": "spur 4_40hz_High_1.txt",
+      "crc": 3120035973,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_40hz_High_2": {
+      "source_file": "spur 4_40hz_High_2.zip",
+      "member": "spur 4_40hz_High_2.txt",
+      "crc": 1755258601,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_40hz_Low_1": {
+      "source_file": "spur 4_40hz_Low_1.zip",
+      "member": "spur 4_40hz_Low_1.txt",
+      "crc": 3083259852,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_40hz_Low_2": {
+      "source_file": "spur 4_40hz_Low_2.zip",
+      "member": "spur 4_40hz_Low_2.txt",
+      "crc": 2987687619,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_45hz_High_1": {
+      "source_file": "spur 4_45hz_High_1.zip",
+      "member": "spur 4_45hz_High_1.txt",
+      "crc": 2593902647,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_45hz_High_2": {
+      "source_file": "spur 4_45hz_High_2.zip",
+      "member": "spur 4_45hz_High_2.txt",
+      "crc": 2189660029,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_45hz_Low_1": {
+      "source_file": "spur 4_45hz_Low_1.zip",
+      "member": "spur 4_45hz_Low_1.txt",
+      "crc": 3878154539,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_45hz_Low_2": {
+      "source_file": "spur 4_45hz_Low_2.zip",
+      "member": "spur 4_45hz_Low_2.txt",
+      "crc": 1203905161,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_50hz_High_1": {
+      "source_file": "spur 4_50hz_High_1.zip",
+      "member": "spur 4_50hz_High_1.txt",
+      "crc": 1872723464,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_50hz_High_2": {
+      "source_file": "spur 4_50hz_High_2.zip",
+      "member": "spur 4_50hz_High_2.txt",
+      "crc": 1780299751,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_50hz_Low_1": {
+      "source_file": "spur 4_50hz_Low_1.zip",
+      "member": "spur 4_50hz_Low_1.txt",
+      "crc": 3823286720,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 4_50hz_Low_2": {
+      "source_file": "spur 4_50hz_Low_2.zip",
+      "member": "spur 4_50hz_Low_2.txt",
+      "crc": 3400834484,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_30hz_High_1": {
+      "source_file": "spur 5_30hz_High_1.zip",
+      "member": "spur 5_30hz_High_1.txt",
+      "crc": 749383262,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_30hz_High_2": {
+      "source_file": "spur 5_30hz_High_2.zip",
+      "member": "spur 5_30hz_High_2.txt",
+      "crc": 2599184518,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_30hz_Low_1": {
+      "source_file": "spur 5_30hz_Low_1.zip",
+      "member": "spur 5_30hz_Low_1.txt",
+      "crc": 1195230192,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_30hz_Low_2": {
+      "source_file": "spur 5_30hz_Low_2.zip",
+      "member": "spur 5_30hz_Low_2.txt",
+      "crc": 2203307081,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_35hz_High_1": {
+      "source_file": "spur 5_35hz_High_1.zip",
+      "member": "spur 5_35hz_High_1.txt",
+      "crc": 2793014725,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_35hz_High_2": {
+      "source_file": "spur 5_35hz_High_2.zip",
+      "member": "spur 5_35hz_High_2.txt",
+      "crc": 161425301,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_35hz_Low_1": {
+      "source_file": "spur 5_35hz_Low_1.zip",
+      "member": "spur 5_35hz_Low_1.txt",
+      "crc": 1925070410,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_35hz_Low_2": {
+      "source_file": "spur 5_35hz_Low_2.zip",
+      "member": "spur 5_35hz_Low_2.txt",
+      "crc": 3228569508,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_40hz_High_1": {
+      "source_file": "spur 5_40hz_High_1.zip",
+      "member": "spur 5_40hz_High_1.txt",
+      "crc": 2653631877,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_40hz_High_2": {
+      "source_file": "spur 5_40hz_High_2.zip",
+      "member": "spur 5_40hz_High_2.txt",
+      "crc": 2484370620,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_40hz_Low_1": {
+      "source_file": "spur 5_40hz_Low_1.zip",
+      "member": "spur 5_40hz_Low_1.txt",
+      "crc": 3348120266,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_40hz_Low_2": {
+      "source_file": "spur 5_40hz_Low_2.zip",
+      "member": "spur 5_40hz_Low_2.txt",
+      "crc": 3882163665,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_45hz_High_1": {
+      "source_file": "spur 5_45hz_High_1.zip",
+      "member": "spur 5_45hz_High_1.txt",
+      "crc": 2932219362,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_45hz_High_2": {
+      "source_file": "spur 5_45hz_High_2.zip",
+      "member": "spur 5_45hz_High_2.txt",
+      "crc": 552330053,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_45hz_Low_1": {
+      "source_file": "spur 5_45hz_Low_1.zip",
+      "member": "spur 5_45hz_Low_1.txt",
+      "crc": 4174712603,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_45hz_Low_2": {
+      "source_file": "spur 5_45hz_Low_2.zip",
+      "member": "spur 5_45hz_Low_2.txt",
+      "crc": 332092279,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_50hz_High_1": {
+      "source_file": "spur 5_50hz_High_1.zip",
+      "member": "spur 5_50hz_High_1.txt",
+      "crc": 865568803,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_50hz_High_2": {
+      "source_file": "spur 5_50hz_High_2.zip",
+      "member": "spur 5_50hz_High_2.txt",
+      "crc": 2350017896,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_50hz_Low_1": {
+      "source_file": "spur 5_50hz_Low_1.zip",
+      "member": "spur 5_50hz_Low_1.txt",
+      "crc": 3575286408,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 5_50hz_Low_2": {
+      "source_file": "spur 5_50hz_Low_2.zip",
+      "member": "spur 5_50hz_Low_2.txt",
+      "crc": 4238103230,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_30hz_High_1": {
+      "source_file": "spur 6_30hz_High_1.zip",
+      "member": "spur 6_30hz_High_1.txt",
+      "crc": 2048662893,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_30hz_High_2": {
+      "source_file": "spur 6_30hz_High_2.zip",
+      "member": "spur 6_30hz_High_2.txt",
+      "crc": 2051156152,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_30hz_Low_1": {
+      "source_file": "spur 6_30hz_Low_1.zip",
+      "member": "spur 6_30hz_Low_1.txt",
+      "crc": 637113084,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_30hz_Low_2": {
+      "source_file": "spur 6_30hz_Low_2.zip",
+      "member": "spur 6_30hz_Low_2.txt",
+      "crc": 2533084478,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_35hz_High_1": {
+      "source_file": "spur 6_35hz_High_1.zip",
+      "member": "spur 6_35hz_High_1.txt",
+      "crc": 2258302652,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_35hz_High_2": {
+      "source_file": "spur 6_35hz_High_2.zip",
+      "member": "spur 6_35hz_High_2.txt",
+      "crc": 2656496103,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_35hz_Low_1": {
+      "source_file": "spur 6_35hz_Low_1.zip",
+      "member": "spur 6_35hz_Low_1.txt",
+      "crc": 1470646636,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_35hz_Low_2": {
+      "source_file": "spur 6_35hz_Low_2.zip",
+      "member": "spur 6_35hz_Low_2.txt",
+      "crc": 3287820273,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_40hz_High_1": {
+      "source_file": "spur 6_40hz_High_1.zip",
+      "member": "spur 6_40hz_High_1.txt",
+      "crc": 538386388,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_40hz_High_2": {
+      "source_file": "spur 6_40hz_High_2.zip",
+      "member": "spur 6_40hz_High_2.txt",
+      "crc": 2397369546,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_40hz_Low_1": {
+      "source_file": "spur 6_40hz_Low_1.zip",
+      "member": "spur 6_40hz_Low_1.txt",
+      "crc": 2146476875,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_40hz_Low_2": {
+      "source_file": "spur 6_40hz_Low_2.zip",
+      "member": "spur 6_40hz_Low_2.txt",
+      "crc": 2417563074,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_45hz_High_1": {
+      "source_file": "spur 6_45hz_High_1.zip",
+      "member": "spur 6_45hz_High_1.txt",
+      "crc": 1270021298,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_45hz_High_2": {
+      "source_file": "spur 6_45hz_High_2.zip",
+      "member": "spur 6_45hz_High_2.txt",
+      "crc": 3208895533,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_45hz_Low_1": {
+      "source_file": "spur 6_45hz_Low_1.zip",
+      "member": "spur 6_45hz_Low_1.txt",
+      "crc": 1525526526,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_45hz_Low_2": {
+      "source_file": "spur 6_45hz_Low_2.zip",
+      "member": "spur 6_45hz_Low_2.txt",
+      "crc": 3473308734,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_50hz_High_1": {
+      "source_file": "spur 6_50hz_High_1.zip",
+      "member": "spur 6_50hz_High_1.txt",
+      "crc": 2865216112,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_50hz_High_2": {
+      "source_file": "spur 6_50hz_High_2.zip",
+      "member": "spur 6_50hz_High_2.txt",
+      "crc": 1117510706,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_50hz_Low_1": {
+      "source_file": "spur 6_50hz_Low_1.zip",
+      "member": "spur 6_50hz_Low_1.txt",
+      "crc": 471245416,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 6_50hz_Low_2": {
+      "source_file": "spur 6_50hz_Low_2.zip",
+      "member": "spur 6_50hz_Low_2.txt",
+      "crc": 3799312471,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_30hz_High_1": {
+      "source_file": "spur 7_30hz_High_1.zip",
+      "member": "spur 7_30hz_High_1.txt",
+      "crc": 666044022,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_30hz_High_2": {
+      "source_file": "spur 7_30hz_High_2.zip",
+      "member": "spur 7_30hz_High_2.txt",
+      "crc": 2740867912,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_30hz_Low_1": {
+      "source_file": "spur 7_30hz_Low_1.zip",
+      "member": "spur 7_30hz_Low_1.txt",
+      "crc": 3902240311,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_30hz_Low_2": {
+      "source_file": "spur 7_30hz_Low_2.zip",
+      "member": "spur 7_30hz_Low_2.txt",
+      "crc": 2527767735,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_35hz_High_1": {
+      "source_file": "spur 7_35hz_High_1.zip",
+      "member": "spur 7_35hz_High_1.txt",
+      "crc": 2812018509,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_35hz_High_2": {
+      "source_file": "spur 7_35hz_High_2.zip",
+      "member": "spur 7_35hz_High_2.txt",
+      "crc": 2744294228,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_35hz_Low_1": {
+      "source_file": "spur 7_35hz_Low_1.zip",
+      "member": "spur 7_35hz_Low_1.txt",
+      "crc": 3260087542,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_35hz_Low_2": {
+      "source_file": "spur 7_35hz_Low_2.zip",
+      "member": "spur 7_35hz_Low_2.txt",
+      "crc": 1084427477,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_40hz_High_1": {
+      "source_file": "spur 7_40hz_High_1.zip",
+      "member": "spur 7_40hz_High_1.txt",
+      "crc": 2699686271,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_40hz_High_2": {
+      "source_file": "spur 7_40hz_High_2.zip",
+      "member": "spur 7_40hz_High_2.txt",
+      "crc": 2599614401,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_40hz_Low_1": {
+      "source_file": "spur 7_40hz_Low_1.zip",
+      "member": "spur 7_40hz_Low_1.txt",
+      "crc": 2178607050,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_40hz_Low_2": {
+      "source_file": "spur 7_40hz_Low_2.zip",
+      "member": "spur 7_40hz_Low_2.txt",
+      "crc": 4076335467,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_45hz_High_1": {
+      "source_file": "spur 7_45hz_High_1.zip",
+      "member": "spur 7_45hz_High_1.txt",
+      "crc": 2004454185,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_45hz_High_2": {
+      "source_file": "spur 7_45hz_High_2.zip",
+      "member": "spur 7_45hz_High_2.txt",
+      "crc": 1051326295,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_45hz_Low_1": {
+      "source_file": "spur 7_45hz_Low_1.zip",
+      "member": "spur 7_45hz_Low_1.txt",
+      "crc": 146079288,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_45hz_Low_2": {
+      "source_file": "spur 7_45hz_Low_2.zip",
+      "member": "spur 7_45hz_Low_2.txt",
+      "crc": 4071339766,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_50hz_High_1": {
+      "source_file": "spur 7_50hz_High_1.zip",
+      "member": "spur 7_50hz_High_1.txt",
+      "crc": 2694636027,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_50hz_High_2": {
+      "source_file": "spur 7_50hz_High_2.zip",
+      "member": "spur 7_50hz_High_2.txt",
+      "crc": 10530870,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_50hz_Low_1": {
+      "source_file": "spur 7_50hz_Low_1.zip",
+      "member": "spur 7_50hz_Low_1.txt",
+      "crc": 4238815688,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 7_50hz_Low_2": {
+      "source_file": "spur 7_50hz_Low_2.zip",
+      "member": "spur 7_50hz_Low_2.txt",
+      "crc": 1160028338,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_30hz_High_1": {
+      "source_file": "spur 8_30hz_High_1.zip",
+      "member": "spur 8_30hz_High_1.txt",
+      "crc": 2195429730,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_30hz_High_2": {
+      "source_file": "spur 8_30hz_High_2.zip",
+      "member": "spur 8_30hz_High_2.txt",
+      "crc": 949858494,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_30hz_Low_1": {
+      "source_file": "spur 8_30hz_Low_1.zip",
+      "member": "spur 8_30hz_Low_1.txt",
+      "crc": 3679347252,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_30hz_Low_2": {
+      "source_file": "spur 8_30hz_Low_2.zip",
+      "member": "spur 8_30hz_Low_2.txt",
+      "crc": 3444839552,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_35hz_High_1": {
+      "source_file": "spur 8_35hz_High_1.zip",
+      "member": "spur 8_35hz_High_1.txt",
+      "crc": 1199044845,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_35hz_High_2": {
+      "source_file": "spur 8_35hz_High_2.zip",
+      "member": "spur 8_35hz_High_2.txt",
+      "crc": 3015298923,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_35hz_Low_1": {
+      "source_file": "spur 8_35hz_Low_1.zip",
+      "member": "spur 8_35hz_Low_1.txt",
+      "crc": 2372859498,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_35hz_Low_2": {
+      "source_file": "spur 8_35hz_Low_2.zip",
+      "member": "spur 8_35hz_Low_2.txt",
+      "crc": 2302285744,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_40hz_High_1": {
+      "source_file": "spur 8_40hz_High_1.zip",
+      "member": "spur 8_40hz_High_1.txt",
+      "crc": 3228662366,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_40hz_High_2": {
+      "source_file": "spur 8_40hz_High_2.zip",
+      "member": "spur 8_40hz_High_2.txt",
+      "crc": 3385736741,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_40hz_Low_1": {
+      "source_file": "spur 8_40hz_Low_1.zip",
+      "member": "spur 8_40hz_Low_1.txt",
+      "crc": 4242128208,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_40hz_Low_2": {
+      "source_file": "spur 8_40hz_Low_2.zip",
+      "member": "spur 8_40hz_Low_2.txt",
+      "crc": 3760869871,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_45hz_High_1": {
+      "source_file": "spur 8_45hz_High_1.zip",
+      "member": "spur 8_45hz_High_1.txt",
+      "crc": 790234203,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_45hz_High_2": {
+      "source_file": "spur 8_45hz_High_2.zip",
+      "member": "spur 8_45hz_High_2.txt",
+      "crc": 3830655683,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_45hz_Low_1": {
+      "source_file": "spur 8_45hz_Low_1.zip",
+      "member": "spur 8_45hz_Low_1.txt",
+      "crc": 1086668252,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_45hz_Low_2": {
+      "source_file": "spur 8_45hz_Low_2.zip",
+      "member": "spur 8_45hz_Low_2.txt",
+      "crc": 1594355668,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_50hz_High_1": {
+      "source_file": "spur 8_50hz_High_1.zip",
+      "member": "spur 8_50hz_High_1.txt",
+      "crc": 3104659279,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_50hz_High_2": {
+      "source_file": "spur 8_50hz_High_2.zip",
+      "member": "spur 8_50hz_High_2.txt",
+      "crc": 2190098275,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_50hz_Low_1": {
+      "source_file": "spur 8_50hz_Low_1.zip",
+      "member": "spur 8_50hz_Low_1.txt",
+      "crc": 2981874759,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    },
+    "spur 8_50hz_Low_2": {
+      "source_file": "spur 8_50hz_Low_2.zip",
+      "member": "spur 8_50hz_Low_2.txt",
+      "crc": 2871797205,
+      "native_fs": 66666.66666666667,
+      "up": 24,
+      "down": 25,
+      "channel": 0
+    }
+  }
+}

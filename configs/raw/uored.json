@@ -1,0 +1,113 @@
+{
+  "dataset": "uored",
+  "records": {
+    "H_10_0": {
+      "source_file": "H_10_0.mat",
+      "channel": "H_10_0",
+      "native_fs": 42000,
+      "source_sha256": "e3421cb9553f9900cf7a71edb5b46ebceba2838220ad548d680660a445c0bc60"
+    },
+    "H_1_0": {
+      "source_file": "H_1_0.mat",
+      "channel": "H_1_0",
+      "native_fs": 42000,
+      "source_sha256": "fdf4bec5b066f2edf7773b58c6eb4738306f40ff9918002123db0b79bee7edb4"
+    },
+    "H_2_0": {
+      "source_file": "H_2_0.mat",
+      "channel": "H_2_0",
+      "native_fs": 42000,
+      "source_sha256": "4ed5ad60c70a4a2e28918a1f454ad9646b7248f9b461f000c2993c46c5bbe4f5"
+    },
+    "H_3_0": {
+      "source_file": "H_3_0.mat",
+      "channel": "H_3_0",
+      "native_fs": 42000,
+      "source_sha256": "ed0f4ae24bb7f81411585f5ac5a1e3109fae5be7ad9e08d8ece5a23b7679bd2b"
+    },
+    "H_4_0": {
+      "source_file": "H_4_0.mat",
+      "channel": "H_4_0",
+      "native_fs": 42000,
+      "source_sha256": "de0ca170c6d434a039a271ac4952f603f7fd42a65c3d3a29154f4b129b7b366c"
+    },
+    "H_5_0": {
+      "source_file": "H_5_0.mat",
+      "channel": "H_5_0",
+      "native_fs": 42000,
+      "source_sha256": "1a44b9b9ba4cd9f70e59d970c3ef522c51760dba6158964c3a5353229e2c8a87"
+    },
+    "H_6_0": {
+      "source_file": "H_6_0.mat",
+      "channel": "H_6_0",
+      "native_fs": 42000,
+      "source_sha256": "09dbaf7edb17dfea0101dbec17bc40f48ee2b566c8fd11369c69b24dd8bf7a62"
+    },
+    "H_7_0": {
+      "source_file": "H_7_0.mat",
+      "channel": "H_7_0",
+      "native_fs": 42000,
+      "source_sha256": "9e52532743b5c9b8912f35807f11361290fdcf686a9400d75d6b26cf28bf144a"
+    },
+    "H_9_0": {
+      "source_file": "H_9_0.mat",
+      "channel": "H_9_0",
+      "native_fs": 42000,
+      "source_sha256": "cafc3455676186b13fbe6fb2679c0b9745b13ea9dbafeb3e896d775c25df0eb1"
+    },
+    "I_1_2": {
+      "source_file": "I_1_2.mat",
+      "channel": "I_1_2",
+      "native_fs": 42000,
+      "source_sha256": "a184840c4543020ed6cbc27f260bb4b58b284bfa344a13de830717bd8625a4a4"
+    },
+    "I_2_2": {
+      "source_file": "I_2_2.mat",
+      "channel": "I_2_2",
+      "native_fs": 42000,
+      "source_sha256": "8b3a772f147f2357ed6a64a7f044c25099fff8b5651894121a341116942795e4"
+    },
+    "I_4_2": {
+      "source_file": "I_4_2.mat",
+      "channel": "I_4_2",
+      "native_fs": 42000,
+      "source_sha256": "a261dd8e6eea000987d8d9e0c9491839cce98ae72334e43b5b5e7bb385d5f9bf"
+    },
+    "I_5_2": {
+      "source_file": "I_5_2.mat",
+      "channel": "I_5_2",
+      "native_fs": 42000,
+      "source_sha256": "200e1f045cabc7ac239c874d7d2ce26cf9c8db88219a3efe9a1a48c04cd467d9"
+    },
+    "O_10_2": {
+      "source_file": "O_10_2.mat",
+      "channel": "O_10_2",
+      "native_fs": 42000,
+      "source_sha256": "5e058db02a2be6664e73f62808abbd1f56b169529b5b984b6a558529be7c66bf"
+    },
+    "O_6_2": {
+      "source_file": "O_6_2.mat",
+      "channel": "O_6_2",
+      "native_fs": 42000,
+      "source_sha256": "c4bf0c1a8677c88e52a99e920358d99487df6c0700355e9d73426d93992aa947"
+    },
+    "O_7_2": {
+      "source_file": "O_7_2.mat",
+      "channel": "O_7_2",
+      "native_fs": 42000,
+      "source_sha256": "cd271ac36e421404343d1f35e6b5f182b3ae1dc3897e44ba32916316f4aac4d3"
+    },
+    "O_8_2": {
+      "source_file": "O_8_2.mat",
+      "channel": "O_8_2",
+      "native_fs": 42000,
+      "source_sha256": "2c84c4ca32b8315ab1dad6f20978265a9532848f3369f3b8525782933c02feaf"
+    },
+    "O_9_2": {
+      "source_file": "O_9_2.mat",
+      "channel": "O_9_2",
+      "native_fs": 42000,
+      "source_sha256": "49badc23e740bd2b999894d51d038e006198b36c9ecfd002873b118a06801a0e"
+    }
+  }
+}

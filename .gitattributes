@@ -1,0 +1,3 @@
+# Keep the original file bytes on all platforms for CHECKSUMS.json.
+* -text
+*.py diff=python

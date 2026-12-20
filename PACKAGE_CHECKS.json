@@ -1,0 +1,82 @@
+{
+  "original_release": {
+    "manifests": 14,
+    "raw_maps": 8,
+    "cli_help": [
+      "train",
+      "evaluate",
+      "prepare",
+      "upstream",
+      "benchmark"
+    ],
+    "unit_tests_passed": 7,
+    "source_converter_checks": "docs/preparation_checks.json",
+    "cuda_adapter_checks": "docs/adapter_checks.json",
+    "upstream_fetch": "5 pinned clean repositories fetched successfully",
+    "training_launched": true,
+    "target_evaluation_launched": true,
+    "full_campaign_reproduced": false,
+    "reference_excerpts": "Historical ablation/profiling excerpts remain inspection-only",
+    "training_scope": "two-update software smoke only; one MiniRocket fit",
+    "evaluation_scope": "one CWRU recording; not benchmark evidence",
+    "end_to_end_smoke": "docs/smoke_checks.json"
+  },
+  "revision_release": {
+    "benchmark_methods": 12,
+    "controlled_comparisons": 5,
+    "base_manifests": 14,
+    "diagnostic_manifests": 5,
+    "raw_maps": 8,
+    "software_checks": "docs/revision_checks.json",
+    "optimizer_updates": 0,
+    "benchmark_runs": 0,
+    "cli_entry_points": 7
+  },
+  "full_campaign_reproduced": true,
+  "paper_protocol_alignment": {
+    "checks": "docs/package_alignment_checks.json",
+    "diagnostic_seed": 41,
+    "base_manifests": 14,
+    "allocation_manifests": 2,
+    "diagnostic_manifests": 5,
+    "unique_jobs": 788,
+    "cpu_unit_tests_passed": 11,
+    "optimizer_updates": 0,
+    "target_evaluations": 0
+  },
+  "duration_pilot_release": {
+    "checks": "docs/duration_pilot_checks.json",
+    "manifest": "configs/diagnostics/duration_pilot.json",
+    "diagnostic_manifests": 6,
+    "cpu_unit_tests_passed": 15,
+    "optimizer_updates": 0,
+    "target_evaluations": 0
+  },
+  "motion_preparation_release": {
+    "checks": "docs/motion_preparation_checks.json",
+    "manifests_checked": 22,
+    "cpu_unit_tests_passed": 21,
+    "preparation_unit_tests_passed": 6,
+    "added_recordings_per_motion_manifest": 36,
+    "optimizer_updates": 0,
+    "target_evaluations": 0
+  },
+  "figure7_seed_alignment": {
+    "checks": "docs/figure7_seed_checks.json",
+    "unique_jobs": 938,
+    "added_job_definitions": 150,
+    "mcc5_budgets": 7,
+    "repeated_methods": 11,
+    "seeds": [
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "deterministic_method": "spectral_svm",
+    "cpu_unit_tests_passed": 22,
+    "optimizer_updates": 0,
+    "target_evaluations": 0
+  }
+}

@@ -1,0 +1,4010 @@
+{
+  "dataset": "paderborn",
+  "records": {
+    "N09_M07_F10_K002_1": {
+      "source_file": "N09_M07_F10_K002_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_10": {
+      "source_file": "N09_M07_F10_K002_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_11": {
+      "source_file": "N09_M07_F10_K002_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_12": {
+      "source_file": "N09_M07_F10_K002_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_13": {
+      "source_file": "N09_M07_F10_K002_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_14": {
+      "source_file": "N09_M07_F10_K002_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_15": {
+      "source_file": "N09_M07_F10_K002_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_16": {
+      "source_file": "N09_M07_F10_K002_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_17": {
+      "source_file": "N09_M07_F10_K002_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_18": {
+      "source_file": "N09_M07_F10_K002_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_19": {
+      "source_file": "N09_M07_F10_K002_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_2": {
+      "source_file": "N09_M07_F10_K002_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_20": {
+      "source_file": "N09_M07_F10_K002_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_3": {
+      "source_file": "N09_M07_F10_K002_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_4": {
+      "source_file": "N09_M07_F10_K002_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_5": {
+      "source_file": "N09_M07_F10_K002_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_6": {
+      "source_file": "N09_M07_F10_K002_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_7": {
+      "source_file": "N09_M07_F10_K002_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_8": {
+      "source_file": "N09_M07_F10_K002_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K002_9": {
+      "source_file": "N09_M07_F10_K002_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_1": {
+      "source_file": "N09_M07_F10_K003_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_10": {
+      "source_file": "N09_M07_F10_K003_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_11": {
+      "source_file": "N09_M07_F10_K003_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_12": {
+      "source_file": "N09_M07_F10_K003_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_13": {
+      "source_file": "N09_M07_F10_K003_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_14": {
+      "source_file": "N09_M07_F10_K003_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_15": {
+      "source_file": "N09_M07_F10_K003_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_16": {
+      "source_file": "N09_M07_F10_K003_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_17": {
+      "source_file": "N09_M07_F10_K003_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_18": {
+      "source_file": "N09_M07_F10_K003_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_19": {
+      "source_file": "N09_M07_F10_K003_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_2": {
+      "source_file": "N09_M07_F10_K003_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_20": {
+      "source_file": "N09_M07_F10_K003_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_3": {
+      "source_file": "N09_M07_F10_K003_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_4": {
+      "source_file": "N09_M07_F10_K003_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_5": {
+      "source_file": "N09_M07_F10_K003_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_6": {
+      "source_file": "N09_M07_F10_K003_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_7": {
+      "source_file": "N09_M07_F10_K003_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_8": {
+      "source_file": "N09_M07_F10_K003_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_K003_9": {
+      "source_file": "N09_M07_F10_K003_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_1": {
+      "source_file": "N09_M07_F10_KA04_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_10": {
+      "source_file": "N09_M07_F10_KA04_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_11": {
+      "source_file": "N09_M07_F10_KA04_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_12": {
+      "source_file": "N09_M07_F10_KA04_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_13": {
+      "source_file": "N09_M07_F10_KA04_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_14": {
+      "source_file": "N09_M07_F10_KA04_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_15": {
+      "source_file": "N09_M07_F10_KA04_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_16": {
+      "source_file": "N09_M07_F10_KA04_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_17": {
+      "source_file": "N09_M07_F10_KA04_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_18": {
+      "source_file": "N09_M07_F10_KA04_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_19": {
+      "source_file": "N09_M07_F10_KA04_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_2": {
+      "source_file": "N09_M07_F10_KA04_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_20": {
+      "source_file": "N09_M07_F10_KA04_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_3": {
+      "source_file": "N09_M07_F10_KA04_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_4": {
+      "source_file": "N09_M07_F10_KA04_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_5": {
+      "source_file": "N09_M07_F10_KA04_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_6": {
+      "source_file": "N09_M07_F10_KA04_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_7": {
+      "source_file": "N09_M07_F10_KA04_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_8": {
+      "source_file": "N09_M07_F10_KA04_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA04_9": {
+      "source_file": "N09_M07_F10_KA04_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_1": {
+      "source_file": "N09_M07_F10_KA15_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_10": {
+      "source_file": "N09_M07_F10_KA15_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_11": {
+      "source_file": "N09_M07_F10_KA15_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_12": {
+      "source_file": "N09_M07_F10_KA15_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_13": {
+      "source_file": "N09_M07_F10_KA15_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_14": {
+      "source_file": "N09_M07_F10_KA15_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_15": {
+      "source_file": "N09_M07_F10_KA15_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_16": {
+      "source_file": "N09_M07_F10_KA15_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_17": {
+      "source_file": "N09_M07_F10_KA15_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_18": {
+      "source_file": "N09_M07_F10_KA15_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_19": {
+      "source_file": "N09_M07_F10_KA15_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_2": {
+      "source_file": "N09_M07_F10_KA15_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_20": {
+      "source_file": "N09_M07_F10_KA15_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_3": {
+      "source_file": "N09_M07_F10_KA15_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_4": {
+      "source_file": "N09_M07_F10_KA15_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_5": {
+      "source_file": "N09_M07_F10_KA15_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_6": {
+      "source_file": "N09_M07_F10_KA15_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_7": {
+      "source_file": "N09_M07_F10_KA15_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_8": {
+      "source_file": "N09_M07_F10_KA15_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA15_9": {
+      "source_file": "N09_M07_F10_KA15_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_1": {
+      "source_file": "N09_M07_F10_KA16_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_10": {
+      "source_file": "N09_M07_F10_KA16_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_11": {
+      "source_file": "N09_M07_F10_KA16_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_12": {
+      "source_file": "N09_M07_F10_KA16_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_13": {
+      "source_file": "N09_M07_F10_KA16_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_14": {
+      "source_file": "N09_M07_F10_KA16_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_15": {
+      "source_file": "N09_M07_F10_KA16_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_16": {
+      "source_file": "N09_M07_F10_KA16_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_17": {
+      "source_file": "N09_M07_F10_KA16_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_18": {
+      "source_file": "N09_M07_F10_KA16_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_19": {
+      "source_file": "N09_M07_F10_KA16_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_2": {
+      "source_file": "N09_M07_F10_KA16_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_20": {
+      "source_file": "N09_M07_F10_KA16_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_3": {
+      "source_file": "N09_M07_F10_KA16_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_4": {
+      "source_file": "N09_M07_F10_KA16_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_5": {
+      "source_file": "N09_M07_F10_KA16_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_6": {
+      "source_file": "N09_M07_F10_KA16_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_7": {
+      "source_file": "N09_M07_F10_KA16_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_8": {
+      "source_file": "N09_M07_F10_KA16_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA16_9": {
+      "source_file": "N09_M07_F10_KA16_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_1": {
+      "source_file": "N09_M07_F10_KA22_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_10": {
+      "source_file": "N09_M07_F10_KA22_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_11": {
+      "source_file": "N09_M07_F10_KA22_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_12": {
+      "source_file": "N09_M07_F10_KA22_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_13": {
+      "source_file": "N09_M07_F10_KA22_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_14": {
+      "source_file": "N09_M07_F10_KA22_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_15": {
+      "source_file": "N09_M07_F10_KA22_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_16": {
+      "source_file": "N09_M07_F10_KA22_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_17": {
+      "source_file": "N09_M07_F10_KA22_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_18": {
+      "source_file": "N09_M07_F10_KA22_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_19": {
+      "source_file": "N09_M07_F10_KA22_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_2": {
+      "source_file": "N09_M07_F10_KA22_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_20": {
+      "source_file": "N09_M07_F10_KA22_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_3": {
+      "source_file": "N09_M07_F10_KA22_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_4": {
+      "source_file": "N09_M07_F10_KA22_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_5": {
+      "source_file": "N09_M07_F10_KA22_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_6": {
+      "source_file": "N09_M07_F10_KA22_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_7": {
+      "source_file": "N09_M07_F10_KA22_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_8": {
+      "source_file": "N09_M07_F10_KA22_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KA22_9": {
+      "source_file": "N09_M07_F10_KA22_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_1": {
+      "source_file": "N09_M07_F10_KI04_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_10": {
+      "source_file": "N09_M07_F10_KI04_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_11": {
+      "source_file": "N09_M07_F10_KI04_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_12": {
+      "source_file": "N09_M07_F10_KI04_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_13": {
+      "source_file": "N09_M07_F10_KI04_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_14": {
+      "source_file": "N09_M07_F10_KI04_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_15": {
+      "source_file": "N09_M07_F10_KI04_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_16": {
+      "source_file": "N09_M07_F10_KI04_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_17": {
+      "source_file": "N09_M07_F10_KI04_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_18": {
+      "source_file": "N09_M07_F10_KI04_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_19": {
+      "source_file": "N09_M07_F10_KI04_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_2": {
+      "source_file": "N09_M07_F10_KI04_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_20": {
+      "source_file": "N09_M07_F10_KI04_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_3": {
+      "source_file": "N09_M07_F10_KI04_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_4": {
+      "source_file": "N09_M07_F10_KI04_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_5": {
+      "source_file": "N09_M07_F10_KI04_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_6": {
+      "source_file": "N09_M07_F10_KI04_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_7": {
+      "source_file": "N09_M07_F10_KI04_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_8": {
+      "source_file": "N09_M07_F10_KI04_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI04_9": {
+      "source_file": "N09_M07_F10_KI04_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_1": {
+      "source_file": "N09_M07_F10_KI14_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_10": {
+      "source_file": "N09_M07_F10_KI14_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_11": {
+      "source_file": "N09_M07_F10_KI14_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_12": {
+      "source_file": "N09_M07_F10_KI14_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_13": {
+      "source_file": "N09_M07_F10_KI14_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_14": {
+      "source_file": "N09_M07_F10_KI14_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_15": {
+      "source_file": "N09_M07_F10_KI14_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_16": {
+      "source_file": "N09_M07_F10_KI14_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_17": {
+      "source_file": "N09_M07_F10_KI14_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_18": {
+      "source_file": "N09_M07_F10_KI14_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_19": {
+      "source_file": "N09_M07_F10_KI14_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_2": {
+      "source_file": "N09_M07_F10_KI14_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_20": {
+      "source_file": "N09_M07_F10_KI14_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_3": {
+      "source_file": "N09_M07_F10_KI14_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_4": {
+      "source_file": "N09_M07_F10_KI14_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_5": {
+      "source_file": "N09_M07_F10_KI14_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_6": {
+      "source_file": "N09_M07_F10_KI14_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_7": {
+      "source_file": "N09_M07_F10_KI14_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_8": {
+      "source_file": "N09_M07_F10_KI14_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI14_9": {
+      "source_file": "N09_M07_F10_KI14_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_1": {
+      "source_file": "N09_M07_F10_KI16_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_10": {
+      "source_file": "N09_M07_F10_KI16_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_11": {
+      "source_file": "N09_M07_F10_KI16_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_12": {
+      "source_file": "N09_M07_F10_KI16_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_13": {
+      "source_file": "N09_M07_F10_KI16_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_14": {
+      "source_file": "N09_M07_F10_KI16_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_15": {
+      "source_file": "N09_M07_F10_KI16_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_16": {
+      "source_file": "N09_M07_F10_KI16_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_17": {
+      "source_file": "N09_M07_F10_KI16_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_18": {
+      "source_file": "N09_M07_F10_KI16_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_19": {
+      "source_file": "N09_M07_F10_KI16_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_2": {
+      "source_file": "N09_M07_F10_KI16_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_20": {
+      "source_file": "N09_M07_F10_KI16_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_3": {
+      "source_file": "N09_M07_F10_KI16_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_4": {
+      "source_file": "N09_M07_F10_KI16_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_5": {
+      "source_file": "N09_M07_F10_KI16_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_6": {
+      "source_file": "N09_M07_F10_KI16_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_7": {
+      "source_file": "N09_M07_F10_KI16_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_8": {
+      "source_file": "N09_M07_F10_KI16_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI16_9": {
+      "source_file": "N09_M07_F10_KI16_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI17_5": {
+      "source_file": "N09_M07_F10_KI17_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_1": {
+      "source_file": "N09_M07_F10_KI18_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_10": {
+      "source_file": "N09_M07_F10_KI18_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_11": {
+      "source_file": "N09_M07_F10_KI18_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_12": {
+      "source_file": "N09_M07_F10_KI18_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_13": {
+      "source_file": "N09_M07_F10_KI18_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_14": {
+      "source_file": "N09_M07_F10_KI18_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_15": {
+      "source_file": "N09_M07_F10_KI18_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_16": {
+      "source_file": "N09_M07_F10_KI18_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_17": {
+      "source_file": "N09_M07_F10_KI18_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_18": {
+      "source_file": "N09_M07_F10_KI18_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_19": {
+      "source_file": "N09_M07_F10_KI18_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_2": {
+      "source_file": "N09_M07_F10_KI18_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_20": {
+      "source_file": "N09_M07_F10_KI18_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_3": {
+      "source_file": "N09_M07_F10_KI18_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_4": {
+      "source_file": "N09_M07_F10_KI18_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_5": {
+      "source_file": "N09_M07_F10_KI18_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_6": {
+      "source_file": "N09_M07_F10_KI18_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_7": {
+      "source_file": "N09_M07_F10_KI18_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_8": {
+      "source_file": "N09_M07_F10_KI18_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N09_M07_F10_KI18_9": {
+      "source_file": "N09_M07_F10_KI18_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_1": {
+      "source_file": "N15_M01_F10_K002_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_10": {
+      "source_file": "N15_M01_F10_K002_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_11": {
+      "source_file": "N15_M01_F10_K002_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_12": {
+      "source_file": "N15_M01_F10_K002_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_13": {
+      "source_file": "N15_M01_F10_K002_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_14": {
+      "source_file": "N15_M01_F10_K002_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_15": {
+      "source_file": "N15_M01_F10_K002_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_16": {
+      "source_file": "N15_M01_F10_K002_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_17": {
+      "source_file": "N15_M01_F10_K002_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_18": {
+      "source_file": "N15_M01_F10_K002_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_19": {
+      "source_file": "N15_M01_F10_K002_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_2": {
+      "source_file": "N15_M01_F10_K002_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_20": {
+      "source_file": "N15_M01_F10_K002_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_3": {
+      "source_file": "N15_M01_F10_K002_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_4": {
+      "source_file": "N15_M01_F10_K002_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_5": {
+      "source_file": "N15_M01_F10_K002_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_6": {
+      "source_file": "N15_M01_F10_K002_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_7": {
+      "source_file": "N15_M01_F10_K002_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_8": {
+      "source_file": "N15_M01_F10_K002_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K002_9": {
+      "source_file": "N15_M01_F10_K002_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_1": {
+      "source_file": "N15_M01_F10_K003_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_10": {
+      "source_file": "N15_M01_F10_K003_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_11": {
+      "source_file": "N15_M01_F10_K003_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_12": {
+      "source_file": "N15_M01_F10_K003_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_13": {
+      "source_file": "N15_M01_F10_K003_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_14": {
+      "source_file": "N15_M01_F10_K003_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_15": {
+      "source_file": "N15_M01_F10_K003_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_16": {
+      "source_file": "N15_M01_F10_K003_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_17": {
+      "source_file": "N15_M01_F10_K003_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_18": {
+      "source_file": "N15_M01_F10_K003_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_19": {
+      "source_file": "N15_M01_F10_K003_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_2": {
+      "source_file": "N15_M01_F10_K003_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_20": {
+      "source_file": "N15_M01_F10_K003_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_3": {
+      "source_file": "N15_M01_F10_K003_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_4": {
+      "source_file": "N15_M01_F10_K003_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_5": {
+      "source_file": "N15_M01_F10_K003_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_6": {
+      "source_file": "N15_M01_F10_K003_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_7": {
+      "source_file": "N15_M01_F10_K003_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_8": {
+      "source_file": "N15_M01_F10_K003_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_K003_9": {
+      "source_file": "N15_M01_F10_K003_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_1": {
+      "source_file": "N15_M01_F10_KA04_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_10": {
+      "source_file": "N15_M01_F10_KA04_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_11": {
+      "source_file": "N15_M01_F10_KA04_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_12": {
+      "source_file": "N15_M01_F10_KA04_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_13": {
+      "source_file": "N15_M01_F10_KA04_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_14": {
+      "source_file": "N15_M01_F10_KA04_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_15": {
+      "source_file": "N15_M01_F10_KA04_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_16": {
+      "source_file": "N15_M01_F10_KA04_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_17": {
+      "source_file": "N15_M01_F10_KA04_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_18": {
+      "source_file": "N15_M01_F10_KA04_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_19": {
+      "source_file": "N15_M01_F10_KA04_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_2": {
+      "source_file": "N15_M01_F10_KA04_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_20": {
+      "source_file": "N15_M01_F10_KA04_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_3": {
+      "source_file": "N15_M01_F10_KA04_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_4": {
+      "source_file": "N15_M01_F10_KA04_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_5": {
+      "source_file": "N15_M01_F10_KA04_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_6": {
+      "source_file": "N15_M01_F10_KA04_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_7": {
+      "source_file": "N15_M01_F10_KA04_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_8": {
+      "source_file": "N15_M01_F10_KA04_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA04_9": {
+      "source_file": "N15_M01_F10_KA04_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_1": {
+      "source_file": "N15_M01_F10_KA15_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_10": {
+      "source_file": "N15_M01_F10_KA15_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_11": {
+      "source_file": "N15_M01_F10_KA15_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_12": {
+      "source_file": "N15_M01_F10_KA15_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_13": {
+      "source_file": "N15_M01_F10_KA15_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_14": {
+      "source_file": "N15_M01_F10_KA15_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_15": {
+      "source_file": "N15_M01_F10_KA15_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_16": {
+      "source_file": "N15_M01_F10_KA15_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_17": {
+      "source_file": "N15_M01_F10_KA15_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_18": {
+      "source_file": "N15_M01_F10_KA15_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_19": {
+      "source_file": "N15_M01_F10_KA15_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_2": {
+      "source_file": "N15_M01_F10_KA15_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_20": {
+      "source_file": "N15_M01_F10_KA15_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_3": {
+      "source_file": "N15_M01_F10_KA15_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_4": {
+      "source_file": "N15_M01_F10_KA15_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_5": {
+      "source_file": "N15_M01_F10_KA15_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_6": {
+      "source_file": "N15_M01_F10_KA15_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_7": {
+      "source_file": "N15_M01_F10_KA15_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_8": {
+      "source_file": "N15_M01_F10_KA15_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA15_9": {
+      "source_file": "N15_M01_F10_KA15_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_1": {
+      "source_file": "N15_M01_F10_KA16_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_10": {
+      "source_file": "N15_M01_F10_KA16_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_11": {
+      "source_file": "N15_M01_F10_KA16_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_12": {
+      "source_file": "N15_M01_F10_KA16_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_13": {
+      "source_file": "N15_M01_F10_KA16_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_14": {
+      "source_file": "N15_M01_F10_KA16_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_15": {
+      "source_file": "N15_M01_F10_KA16_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_16": {
+      "source_file": "N15_M01_F10_KA16_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_17": {
+      "source_file": "N15_M01_F10_KA16_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_18": {
+      "source_file": "N15_M01_F10_KA16_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_19": {
+      "source_file": "N15_M01_F10_KA16_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_2": {
+      "source_file": "N15_M01_F10_KA16_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_20": {
+      "source_file": "N15_M01_F10_KA16_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_3": {
+      "source_file": "N15_M01_F10_KA16_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_4": {
+      "source_file": "N15_M01_F10_KA16_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_5": {
+      "source_file": "N15_M01_F10_KA16_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_6": {
+      "source_file": "N15_M01_F10_KA16_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_7": {
+      "source_file": "N15_M01_F10_KA16_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_8": {
+      "source_file": "N15_M01_F10_KA16_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA16_9": {
+      "source_file": "N15_M01_F10_KA16_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_1": {
+      "source_file": "N15_M01_F10_KA22_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_10": {
+      "source_file": "N15_M01_F10_KA22_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_11": {
+      "source_file": "N15_M01_F10_KA22_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_12": {
+      "source_file": "N15_M01_F10_KA22_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_13": {
+      "source_file": "N15_M01_F10_KA22_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_14": {
+      "source_file": "N15_M01_F10_KA22_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_15": {
+      "source_file": "N15_M01_F10_KA22_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_16": {
+      "source_file": "N15_M01_F10_KA22_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_17": {
+      "source_file": "N15_M01_F10_KA22_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_18": {
+      "source_file": "N15_M01_F10_KA22_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_19": {
+      "source_file": "N15_M01_F10_KA22_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_2": {
+      "source_file": "N15_M01_F10_KA22_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_20": {
+      "source_file": "N15_M01_F10_KA22_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_3": {
+      "source_file": "N15_M01_F10_KA22_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_4": {
+      "source_file": "N15_M01_F10_KA22_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_5": {
+      "source_file": "N15_M01_F10_KA22_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_6": {
+      "source_file": "N15_M01_F10_KA22_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_7": {
+      "source_file": "N15_M01_F10_KA22_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_8": {
+      "source_file": "N15_M01_F10_KA22_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KA22_9": {
+      "source_file": "N15_M01_F10_KA22_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_1": {
+      "source_file": "N15_M01_F10_KI04_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_10": {
+      "source_file": "N15_M01_F10_KI04_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_11": {
+      "source_file": "N15_M01_F10_KI04_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_12": {
+      "source_file": "N15_M01_F10_KI04_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_13": {
+      "source_file": "N15_M01_F10_KI04_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_14": {
+      "source_file": "N15_M01_F10_KI04_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_15": {
+      "source_file": "N15_M01_F10_KI04_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_16": {
+      "source_file": "N15_M01_F10_KI04_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_17": {
+      "source_file": "N15_M01_F10_KI04_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_18": {
+      "source_file": "N15_M01_F10_KI04_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_19": {
+      "source_file": "N15_M01_F10_KI04_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_2": {
+      "source_file": "N15_M01_F10_KI04_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_20": {
+      "source_file": "N15_M01_F10_KI04_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_3": {
+      "source_file": "N15_M01_F10_KI04_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_4": {
+      "source_file": "N15_M01_F10_KI04_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_5": {
+      "source_file": "N15_M01_F10_KI04_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_6": {
+      "source_file": "N15_M01_F10_KI04_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_7": {
+      "source_file": "N15_M01_F10_KI04_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_8": {
+      "source_file": "N15_M01_F10_KI04_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI04_9": {
+      "source_file": "N15_M01_F10_KI04_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_1": {
+      "source_file": "N15_M01_F10_KI14_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_10": {
+      "source_file": "N15_M01_F10_KI14_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_11": {
+      "source_file": "N15_M01_F10_KI14_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_12": {
+      "source_file": "N15_M01_F10_KI14_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_13": {
+      "source_file": "N15_M01_F10_KI14_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_14": {
+      "source_file": "N15_M01_F10_KI14_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_15": {
+      "source_file": "N15_M01_F10_KI14_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_16": {
+      "source_file": "N15_M01_F10_KI14_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_17": {
+      "source_file": "N15_M01_F10_KI14_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_18": {
+      "source_file": "N15_M01_F10_KI14_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_19": {
+      "source_file": "N15_M01_F10_KI14_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_2": {
+      "source_file": "N15_M01_F10_KI14_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_20": {
+      "source_file": "N15_M01_F10_KI14_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_3": {
+      "source_file": "N15_M01_F10_KI14_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_4": {
+      "source_file": "N15_M01_F10_KI14_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_5": {
+      "source_file": "N15_M01_F10_KI14_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_6": {
+      "source_file": "N15_M01_F10_KI14_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_7": {
+      "source_file": "N15_M01_F10_KI14_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_8": {
+      "source_file": "N15_M01_F10_KI14_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI14_9": {
+      "source_file": "N15_M01_F10_KI14_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_1": {
+      "source_file": "N15_M01_F10_KI16_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_10": {
+      "source_file": "N15_M01_F10_KI16_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_11": {
+      "source_file": "N15_M01_F10_KI16_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_12": {
+      "source_file": "N15_M01_F10_KI16_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_13": {
+      "source_file": "N15_M01_F10_KI16_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_14": {
+      "source_file": "N15_M01_F10_KI16_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_15": {
+      "source_file": "N15_M01_F10_KI16_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_16": {
+      "source_file": "N15_M01_F10_KI16_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_17": {
+      "source_file": "N15_M01_F10_KI16_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_18": {
+      "source_file": "N15_M01_F10_KI16_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_19": {
+      "source_file": "N15_M01_F10_KI16_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_2": {
+      "source_file": "N15_M01_F10_KI16_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_20": {
+      "source_file": "N15_M01_F10_KI16_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_3": {
+      "source_file": "N15_M01_F10_KI16_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_4": {
+      "source_file": "N15_M01_F10_KI16_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_5": {
+      "source_file": "N15_M01_F10_KI16_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_6": {
+      "source_file": "N15_M01_F10_KI16_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_7": {
+      "source_file": "N15_M01_F10_KI16_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_8": {
+      "source_file": "N15_M01_F10_KI16_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI16_9": {
+      "source_file": "N15_M01_F10_KI16_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_1": {
+      "source_file": "N15_M01_F10_KI18_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_10": {
+      "source_file": "N15_M01_F10_KI18_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_11": {
+      "source_file": "N15_M01_F10_KI18_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_12": {
+      "source_file": "N15_M01_F10_KI18_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_13": {
+      "source_file": "N15_M01_F10_KI18_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_14": {
+      "source_file": "N15_M01_F10_KI18_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_15": {
+      "source_file": "N15_M01_F10_KI18_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_16": {
+      "source_file": "N15_M01_F10_KI18_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_17": {
+      "source_file": "N15_M01_F10_KI18_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_18": {
+      "source_file": "N15_M01_F10_KI18_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_19": {
+      "source_file": "N15_M01_F10_KI18_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_2": {
+      "source_file": "N15_M01_F10_KI18_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_20": {
+      "source_file": "N15_M01_F10_KI18_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_3": {
+      "source_file": "N15_M01_F10_KI18_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_4": {
+      "source_file": "N15_M01_F10_KI18_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_5": {
+      "source_file": "N15_M01_F10_KI18_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_6": {
+      "source_file": "N15_M01_F10_KI18_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_7": {
+      "source_file": "N15_M01_F10_KI18_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_8": {
+      "source_file": "N15_M01_F10_KI18_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M01_F10_KI18_9": {
+      "source_file": "N15_M01_F10_KI18_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_1": {
+      "source_file": "N15_M07_F04_K002_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_10": {
+      "source_file": "N15_M07_F04_K002_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_11": {
+      "source_file": "N15_M07_F04_K002_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_12": {
+      "source_file": "N15_M07_F04_K002_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_13": {
+      "source_file": "N15_M07_F04_K002_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_14": {
+      "source_file": "N15_M07_F04_K002_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_15": {
+      "source_file": "N15_M07_F04_K002_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_16": {
+      "source_file": "N15_M07_F04_K002_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_17": {
+      "source_file": "N15_M07_F04_K002_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_18": {
+      "source_file": "N15_M07_F04_K002_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_19": {
+      "source_file": "N15_M07_F04_K002_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_2": {
+      "source_file": "N15_M07_F04_K002_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_20": {
+      "source_file": "N15_M07_F04_K002_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_3": {
+      "source_file": "N15_M07_F04_K002_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_4": {
+      "source_file": "N15_M07_F04_K002_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_5": {
+      "source_file": "N15_M07_F04_K002_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_6": {
+      "source_file": "N15_M07_F04_K002_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_7": {
+      "source_file": "N15_M07_F04_K002_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_8": {
+      "source_file": "N15_M07_F04_K002_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K002_9": {
+      "source_file": "N15_M07_F04_K002_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_1": {
+      "source_file": "N15_M07_F04_K003_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_10": {
+      "source_file": "N15_M07_F04_K003_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_11": {
+      "source_file": "N15_M07_F04_K003_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_12": {
+      "source_file": "N15_M07_F04_K003_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_13": {
+      "source_file": "N15_M07_F04_K003_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_14": {
+      "source_file": "N15_M07_F04_K003_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_15": {
+      "source_file": "N15_M07_F04_K003_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_16": {
+      "source_file": "N15_M07_F04_K003_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_17": {
+      "source_file": "N15_M07_F04_K003_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_18": {
+      "source_file": "N15_M07_F04_K003_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_19": {
+      "source_file": "N15_M07_F04_K003_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_2": {
+      "source_file": "N15_M07_F04_K003_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_20": {
+      "source_file": "N15_M07_F04_K003_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_3": {
+      "source_file": "N15_M07_F04_K003_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_4": {
+      "source_file": "N15_M07_F04_K003_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_5": {
+      "source_file": "N15_M07_F04_K003_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_6": {
+      "source_file": "N15_M07_F04_K003_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_7": {
+      "source_file": "N15_M07_F04_K003_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_8": {
+      "source_file": "N15_M07_F04_K003_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_K003_9": {
+      "source_file": "N15_M07_F04_K003_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_1": {
+      "source_file": "N15_M07_F04_KA04_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_10": {
+      "source_file": "N15_M07_F04_KA04_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_11": {
+      "source_file": "N15_M07_F04_KA04_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_12": {
+      "source_file": "N15_M07_F04_KA04_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_13": {
+      "source_file": "N15_M07_F04_KA04_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_14": {
+      "source_file": "N15_M07_F04_KA04_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_15": {
+      "source_file": "N15_M07_F04_KA04_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_16": {
+      "source_file": "N15_M07_F04_KA04_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_17": {
+      "source_file": "N15_M07_F04_KA04_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_18": {
+      "source_file": "N15_M07_F04_KA04_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_19": {
+      "source_file": "N15_M07_F04_KA04_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_2": {
+      "source_file": "N15_M07_F04_KA04_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_20": {
+      "source_file": "N15_M07_F04_KA04_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_3": {
+      "source_file": "N15_M07_F04_KA04_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_4": {
+      "source_file": "N15_M07_F04_KA04_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_5": {
+      "source_file": "N15_M07_F04_KA04_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_6": {
+      "source_file": "N15_M07_F04_KA04_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_7": {
+      "source_file": "N15_M07_F04_KA04_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_8": {
+      "source_file": "N15_M07_F04_KA04_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA04_9": {
+      "source_file": "N15_M07_F04_KA04_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_1": {
+      "source_file": "N15_M07_F04_KA15_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_10": {
+      "source_file": "N15_M07_F04_KA15_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_11": {
+      "source_file": "N15_M07_F04_KA15_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_12": {
+      "source_file": "N15_M07_F04_KA15_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_13": {
+      "source_file": "N15_M07_F04_KA15_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_14": {
+      "source_file": "N15_M07_F04_KA15_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_15": {
+      "source_file": "N15_M07_F04_KA15_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_16": {
+      "source_file": "N15_M07_F04_KA15_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_17": {
+      "source_file": "N15_M07_F04_KA15_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_18": {
+      "source_file": "N15_M07_F04_KA15_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_19": {
+      "source_file": "N15_M07_F04_KA15_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_2": {
+      "source_file": "N15_M07_F04_KA15_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_20": {
+      "source_file": "N15_M07_F04_KA15_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_3": {
+      "source_file": "N15_M07_F04_KA15_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_4": {
+      "source_file": "N15_M07_F04_KA15_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_5": {
+      "source_file": "N15_M07_F04_KA15_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_6": {
+      "source_file": "N15_M07_F04_KA15_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_7": {
+      "source_file": "N15_M07_F04_KA15_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_8": {
+      "source_file": "N15_M07_F04_KA15_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA15_9": {
+      "source_file": "N15_M07_F04_KA15_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_1": {
+      "source_file": "N15_M07_F04_KA16_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_10": {
+      "source_file": "N15_M07_F04_KA16_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_11": {
+      "source_file": "N15_M07_F04_KA16_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_12": {
+      "source_file": "N15_M07_F04_KA16_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_13": {
+      "source_file": "N15_M07_F04_KA16_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_14": {
+      "source_file": "N15_M07_F04_KA16_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_15": {
+      "source_file": "N15_M07_F04_KA16_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_16": {
+      "source_file": "N15_M07_F04_KA16_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_17": {
+      "source_file": "N15_M07_F04_KA16_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_18": {
+      "source_file": "N15_M07_F04_KA16_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_19": {
+      "source_file": "N15_M07_F04_KA16_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_2": {
+      "source_file": "N15_M07_F04_KA16_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_20": {
+      "source_file": "N15_M07_F04_KA16_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_3": {
+      "source_file": "N15_M07_F04_KA16_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_4": {
+      "source_file": "N15_M07_F04_KA16_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_5": {
+      "source_file": "N15_M07_F04_KA16_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_6": {
+      "source_file": "N15_M07_F04_KA16_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_7": {
+      "source_file": "N15_M07_F04_KA16_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_8": {
+      "source_file": "N15_M07_F04_KA16_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA16_9": {
+      "source_file": "N15_M07_F04_KA16_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_1": {
+      "source_file": "N15_M07_F04_KA22_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_10": {
+      "source_file": "N15_M07_F04_KA22_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_11": {
+      "source_file": "N15_M07_F04_KA22_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_12": {
+      "source_file": "N15_M07_F04_KA22_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_13": {
+      "source_file": "N15_M07_F04_KA22_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_14": {
+      "source_file": "N15_M07_F04_KA22_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_15": {
+      "source_file": "N15_M07_F04_KA22_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_16": {
+      "source_file": "N15_M07_F04_KA22_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_17": {
+      "source_file": "N15_M07_F04_KA22_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_18": {
+      "source_file": "N15_M07_F04_KA22_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_19": {
+      "source_file": "N15_M07_F04_KA22_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_2": {
+      "source_file": "N15_M07_F04_KA22_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_20": {
+      "source_file": "N15_M07_F04_KA22_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_3": {
+      "source_file": "N15_M07_F04_KA22_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_4": {
+      "source_file": "N15_M07_F04_KA22_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_5": {
+      "source_file": "N15_M07_F04_KA22_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_6": {
+      "source_file": "N15_M07_F04_KA22_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_7": {
+      "source_file": "N15_M07_F04_KA22_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_8": {
+      "source_file": "N15_M07_F04_KA22_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KA22_9": {
+      "source_file": "N15_M07_F04_KA22_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_1": {
+      "source_file": "N15_M07_F04_KI04_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_10": {
+      "source_file": "N15_M07_F04_KI04_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_11": {
+      "source_file": "N15_M07_F04_KI04_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_12": {
+      "source_file": "N15_M07_F04_KI04_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_13": {
+      "source_file": "N15_M07_F04_KI04_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_14": {
+      "source_file": "N15_M07_F04_KI04_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_15": {
+      "source_file": "N15_M07_F04_KI04_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_16": {
+      "source_file": "N15_M07_F04_KI04_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_17": {
+      "source_file": "N15_M07_F04_KI04_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_18": {
+      "source_file": "N15_M07_F04_KI04_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_19": {
+      "source_file": "N15_M07_F04_KI04_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_2": {
+      "source_file": "N15_M07_F04_KI04_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_20": {
+      "source_file": "N15_M07_F04_KI04_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_3": {
+      "source_file": "N15_M07_F04_KI04_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_4": {
+      "source_file": "N15_M07_F04_KI04_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_5": {
+      "source_file": "N15_M07_F04_KI04_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_6": {
+      "source_file": "N15_M07_F04_KI04_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_7": {
+      "source_file": "N15_M07_F04_KI04_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_8": {
+      "source_file": "N15_M07_F04_KI04_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI04_9": {
+      "source_file": "N15_M07_F04_KI04_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_1": {
+      "source_file": "N15_M07_F04_KI14_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_10": {
+      "source_file": "N15_M07_F04_KI14_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_11": {
+      "source_file": "N15_M07_F04_KI14_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_12": {
+      "source_file": "N15_M07_F04_KI14_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_13": {
+      "source_file": "N15_M07_F04_KI14_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_14": {
+      "source_file": "N15_M07_F04_KI14_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_15": {
+      "source_file": "N15_M07_F04_KI14_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_16": {
+      "source_file": "N15_M07_F04_KI14_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_17": {
+      "source_file": "N15_M07_F04_KI14_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_18": {
+      "source_file": "N15_M07_F04_KI14_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_19": {
+      "source_file": "N15_M07_F04_KI14_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_2": {
+      "source_file": "N15_M07_F04_KI14_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_20": {
+      "source_file": "N15_M07_F04_KI14_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_3": {
+      "source_file": "N15_M07_F04_KI14_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_4": {
+      "source_file": "N15_M07_F04_KI14_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_5": {
+      "source_file": "N15_M07_F04_KI14_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_6": {
+      "source_file": "N15_M07_F04_KI14_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_7": {
+      "source_file": "N15_M07_F04_KI14_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_8": {
+      "source_file": "N15_M07_F04_KI14_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI14_9": {
+      "source_file": "N15_M07_F04_KI14_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_1": {
+      "source_file": "N15_M07_F04_KI16_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_10": {
+      "source_file": "N15_M07_F04_KI16_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_11": {
+      "source_file": "N15_M07_F04_KI16_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_12": {
+      "source_file": "N15_M07_F04_KI16_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_13": {
+      "source_file": "N15_M07_F04_KI16_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_14": {
+      "source_file": "N15_M07_F04_KI16_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_15": {
+      "source_file": "N15_M07_F04_KI16_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_16": {
+      "source_file": "N15_M07_F04_KI16_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_17": {
+      "source_file": "N15_M07_F04_KI16_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_18": {
+      "source_file": "N15_M07_F04_KI16_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_19": {
+      "source_file": "N15_M07_F04_KI16_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_2": {
+      "source_file": "N15_M07_F04_KI16_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_20": {
+      "source_file": "N15_M07_F04_KI16_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_3": {
+      "source_file": "N15_M07_F04_KI16_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_4": {
+      "source_file": "N15_M07_F04_KI16_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_5": {
+      "source_file": "N15_M07_F04_KI16_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_6": {
+      "source_file": "N15_M07_F04_KI16_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_7": {
+      "source_file": "N15_M07_F04_KI16_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_8": {
+      "source_file": "N15_M07_F04_KI16_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI16_9": {
+      "source_file": "N15_M07_F04_KI16_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_1": {
+      "source_file": "N15_M07_F04_KI18_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_10": {
+      "source_file": "N15_M07_F04_KI18_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_11": {
+      "source_file": "N15_M07_F04_KI18_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_12": {
+      "source_file": "N15_M07_F04_KI18_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_13": {
+      "source_file": "N15_M07_F04_KI18_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_14": {
+      "source_file": "N15_M07_F04_KI18_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_15": {
+      "source_file": "N15_M07_F04_KI18_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_16": {
+      "source_file": "N15_M07_F04_KI18_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_17": {
+      "source_file": "N15_M07_F04_KI18_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_18": {
+      "source_file": "N15_M07_F04_KI18_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_19": {
+      "source_file": "N15_M07_F04_KI18_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_2": {
+      "source_file": "N15_M07_F04_KI18_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_20": {
+      "source_file": "N15_M07_F04_KI18_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_3": {
+      "source_file": "N15_M07_F04_KI18_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_4": {
+      "source_file": "N15_M07_F04_KI18_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_5": {
+      "source_file": "N15_M07_F04_KI18_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_6": {
+      "source_file": "N15_M07_F04_KI18_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_7": {
+      "source_file": "N15_M07_F04_KI18_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_8": {
+      "source_file": "N15_M07_F04_KI18_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F04_KI18_9": {
+      "source_file": "N15_M07_F04_KI18_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_1": {
+      "source_file": "N15_M07_F10_K002_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_10": {
+      "source_file": "N15_M07_F10_K002_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_11": {
+      "source_file": "N15_M07_F10_K002_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_12": {
+      "source_file": "N15_M07_F10_K002_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_13": {
+      "source_file": "N15_M07_F10_K002_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_14": {
+      "source_file": "N15_M07_F10_K002_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_15": {
+      "source_file": "N15_M07_F10_K002_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_16": {
+      "source_file": "N15_M07_F10_K002_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_17": {
+      "source_file": "N15_M07_F10_K002_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_18": {
+      "source_file": "N15_M07_F10_K002_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_19": {
+      "source_file": "N15_M07_F10_K002_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_2": {
+      "source_file": "N15_M07_F10_K002_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_20": {
+      "source_file": "N15_M07_F10_K002_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_3": {
+      "source_file": "N15_M07_F10_K002_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_4": {
+      "source_file": "N15_M07_F10_K002_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_5": {
+      "source_file": "N15_M07_F10_K002_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_6": {
+      "source_file": "N15_M07_F10_K002_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_7": {
+      "source_file": "N15_M07_F10_K002_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_8": {
+      "source_file": "N15_M07_F10_K002_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K002_9": {
+      "source_file": "N15_M07_F10_K002_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_1": {
+      "source_file": "N15_M07_F10_K003_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_10": {
+      "source_file": "N15_M07_F10_K003_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_11": {
+      "source_file": "N15_M07_F10_K003_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_12": {
+      "source_file": "N15_M07_F10_K003_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_13": {
+      "source_file": "N15_M07_F10_K003_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_14": {
+      "source_file": "N15_M07_F10_K003_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_15": {
+      "source_file": "N15_M07_F10_K003_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_16": {
+      "source_file": "N15_M07_F10_K003_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_17": {
+      "source_file": "N15_M07_F10_K003_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_18": {
+      "source_file": "N15_M07_F10_K003_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_19": {
+      "source_file": "N15_M07_F10_K003_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_2": {
+      "source_file": "N15_M07_F10_K003_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_20": {
+      "source_file": "N15_M07_F10_K003_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_3": {
+      "source_file": "N15_M07_F10_K003_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_4": {
+      "source_file": "N15_M07_F10_K003_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_5": {
+      "source_file": "N15_M07_F10_K003_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_6": {
+      "source_file": "N15_M07_F10_K003_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_7": {
+      "source_file": "N15_M07_F10_K003_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_8": {
+      "source_file": "N15_M07_F10_K003_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_K003_9": {
+      "source_file": "N15_M07_F10_K003_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_1": {
+      "source_file": "N15_M07_F10_KA04_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_10": {
+      "source_file": "N15_M07_F10_KA04_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_11": {
+      "source_file": "N15_M07_F10_KA04_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_12": {
+      "source_file": "N15_M07_F10_KA04_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_13": {
+      "source_file": "N15_M07_F10_KA04_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_14": {
+      "source_file": "N15_M07_F10_KA04_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_15": {
+      "source_file": "N15_M07_F10_KA04_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_16": {
+      "source_file": "N15_M07_F10_KA04_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_17": {
+      "source_file": "N15_M07_F10_KA04_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_18": {
+      "source_file": "N15_M07_F10_KA04_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_19": {
+      "source_file": "N15_M07_F10_KA04_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_2": {
+      "source_file": "N15_M07_F10_KA04_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_20": {
+      "source_file": "N15_M07_F10_KA04_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_3": {
+      "source_file": "N15_M07_F10_KA04_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_4": {
+      "source_file": "N15_M07_F10_KA04_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_5": {
+      "source_file": "N15_M07_F10_KA04_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_6": {
+      "source_file": "N15_M07_F10_KA04_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_7": {
+      "source_file": "N15_M07_F10_KA04_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_8": {
+      "source_file": "N15_M07_F10_KA04_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA04_9": {
+      "source_file": "N15_M07_F10_KA04_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_1": {
+      "source_file": "N15_M07_F10_KA15_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_10": {
+      "source_file": "N15_M07_F10_KA15_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_11": {
+      "source_file": "N15_M07_F10_KA15_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_12": {
+      "source_file": "N15_M07_F10_KA15_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_13": {
+      "source_file": "N15_M07_F10_KA15_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_14": {
+      "source_file": "N15_M07_F10_KA15_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_15": {
+      "source_file": "N15_M07_F10_KA15_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_16": {
+      "source_file": "N15_M07_F10_KA15_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_17": {
+      "source_file": "N15_M07_F10_KA15_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_18": {
+      "source_file": "N15_M07_F10_KA15_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_19": {
+      "source_file": "N15_M07_F10_KA15_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_2": {
+      "source_file": "N15_M07_F10_KA15_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_20": {
+      "source_file": "N15_M07_F10_KA15_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_3": {
+      "source_file": "N15_M07_F10_KA15_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_4": {
+      "source_file": "N15_M07_F10_KA15_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_5": {
+      "source_file": "N15_M07_F10_KA15_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_6": {
+      "source_file": "N15_M07_F10_KA15_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_7": {
+      "source_file": "N15_M07_F10_KA15_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_8": {
+      "source_file": "N15_M07_F10_KA15_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA15_9": {
+      "source_file": "N15_M07_F10_KA15_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_1": {
+      "source_file": "N15_M07_F10_KA16_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_10": {
+      "source_file": "N15_M07_F10_KA16_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_11": {
+      "source_file": "N15_M07_F10_KA16_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_12": {
+      "source_file": "N15_M07_F10_KA16_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_13": {
+      "source_file": "N15_M07_F10_KA16_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_14": {
+      "source_file": "N15_M07_F10_KA16_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_15": {
+      "source_file": "N15_M07_F10_KA16_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_16": {
+      "source_file": "N15_M07_F10_KA16_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_17": {
+      "source_file": "N15_M07_F10_KA16_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_18": {
+      "source_file": "N15_M07_F10_KA16_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_19": {
+      "source_file": "N15_M07_F10_KA16_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_2": {
+      "source_file": "N15_M07_F10_KA16_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_20": {
+      "source_file": "N15_M07_F10_KA16_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_3": {
+      "source_file": "N15_M07_F10_KA16_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_4": {
+      "source_file": "N15_M07_F10_KA16_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_5": {
+      "source_file": "N15_M07_F10_KA16_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_6": {
+      "source_file": "N15_M07_F10_KA16_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_7": {
+      "source_file": "N15_M07_F10_KA16_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_8": {
+      "source_file": "N15_M07_F10_KA16_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA16_9": {
+      "source_file": "N15_M07_F10_KA16_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_1": {
+      "source_file": "N15_M07_F10_KA22_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_10": {
+      "source_file": "N15_M07_F10_KA22_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_11": {
+      "source_file": "N15_M07_F10_KA22_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_12": {
+      "source_file": "N15_M07_F10_KA22_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_13": {
+      "source_file": "N15_M07_F10_KA22_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_14": {
+      "source_file": "N15_M07_F10_KA22_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_15": {
+      "source_file": "N15_M07_F10_KA22_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_16": {
+      "source_file": "N15_M07_F10_KA22_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_17": {
+      "source_file": "N15_M07_F10_KA22_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_18": {
+      "source_file": "N15_M07_F10_KA22_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_19": {
+      "source_file": "N15_M07_F10_KA22_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_2": {
+      "source_file": "N15_M07_F10_KA22_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_20": {
+      "source_file": "N15_M07_F10_KA22_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_3": {
+      "source_file": "N15_M07_F10_KA22_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_4": {
+      "source_file": "N15_M07_F10_KA22_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_5": {
+      "source_file": "N15_M07_F10_KA22_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_6": {
+      "source_file": "N15_M07_F10_KA22_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_7": {
+      "source_file": "N15_M07_F10_KA22_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_8": {
+      "source_file": "N15_M07_F10_KA22_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KA22_9": {
+      "source_file": "N15_M07_F10_KA22_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_1": {
+      "source_file": "N15_M07_F10_KI04_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_10": {
+      "source_file": "N15_M07_F10_KI04_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_11": {
+      "source_file": "N15_M07_F10_KI04_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_12": {
+      "source_file": "N15_M07_F10_KI04_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_13": {
+      "source_file": "N15_M07_F10_KI04_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_14": {
+      "source_file": "N15_M07_F10_KI04_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_15": {
+      "source_file": "N15_M07_F10_KI04_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_16": {
+      "source_file": "N15_M07_F10_KI04_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_17": {
+      "source_file": "N15_M07_F10_KI04_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_18": {
+      "source_file": "N15_M07_F10_KI04_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_19": {
+      "source_file": "N15_M07_F10_KI04_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_2": {
+      "source_file": "N15_M07_F10_KI04_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_20": {
+      "source_file": "N15_M07_F10_KI04_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_3": {
+      "source_file": "N15_M07_F10_KI04_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_4": {
+      "source_file": "N15_M07_F10_KI04_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_5": {
+      "source_file": "N15_M07_F10_KI04_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_6": {
+      "source_file": "N15_M07_F10_KI04_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_7": {
+      "source_file": "N15_M07_F10_KI04_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_8": {
+      "source_file": "N15_M07_F10_KI04_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI04_9": {
+      "source_file": "N15_M07_F10_KI04_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_1": {
+      "source_file": "N15_M07_F10_KI14_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_10": {
+      "source_file": "N15_M07_F10_KI14_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_11": {
+      "source_file": "N15_M07_F10_KI14_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_12": {
+      "source_file": "N15_M07_F10_KI14_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_13": {
+      "source_file": "N15_M07_F10_KI14_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_14": {
+      "source_file": "N15_M07_F10_KI14_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_15": {
+      "source_file": "N15_M07_F10_KI14_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_16": {
+      "source_file": "N15_M07_F10_KI14_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_17": {
+      "source_file": "N15_M07_F10_KI14_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_18": {
+      "source_file": "N15_M07_F10_KI14_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_19": {
+      "source_file": "N15_M07_F10_KI14_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_2": {
+      "source_file": "N15_M07_F10_KI14_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_20": {
+      "source_file": "N15_M07_F10_KI14_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_3": {
+      "source_file": "N15_M07_F10_KI14_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_4": {
+      "source_file": "N15_M07_F10_KI14_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_5": {
+      "source_file": "N15_M07_F10_KI14_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_6": {
+      "source_file": "N15_M07_F10_KI14_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_7": {
+      "source_file": "N15_M07_F10_KI14_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_8": {
+      "source_file": "N15_M07_F10_KI14_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI14_9": {
+      "source_file": "N15_M07_F10_KI14_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_1": {
+      "source_file": "N15_M07_F10_KI16_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_10": {
+      "source_file": "N15_M07_F10_KI16_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_11": {
+      "source_file": "N15_M07_F10_KI16_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_12": {
+      "source_file": "N15_M07_F10_KI16_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_13": {
+      "source_file": "N15_M07_F10_KI16_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_14": {
+      "source_file": "N15_M07_F10_KI16_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_15": {
+      "source_file": "N15_M07_F10_KI16_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_16": {
+      "source_file": "N15_M07_F10_KI16_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_17": {
+      "source_file": "N15_M07_F10_KI16_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_18": {
+      "source_file": "N15_M07_F10_KI16_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_19": {
+      "source_file": "N15_M07_F10_KI16_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_2": {
+      "source_file": "N15_M07_F10_KI16_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_20": {
+      "source_file": "N15_M07_F10_KI16_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_3": {
+      "source_file": "N15_M07_F10_KI16_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_4": {
+      "source_file": "N15_M07_F10_KI16_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_5": {
+      "source_file": "N15_M07_F10_KI16_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_6": {
+      "source_file": "N15_M07_F10_KI16_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_7": {
+      "source_file": "N15_M07_F10_KI16_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_8": {
+      "source_file": "N15_M07_F10_KI16_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI16_9": {
+      "source_file": "N15_M07_F10_KI16_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_1": {
+      "source_file": "N15_M07_F10_KI18_1.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_10": {
+      "source_file": "N15_M07_F10_KI18_10.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_11": {
+      "source_file": "N15_M07_F10_KI18_11.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_12": {
+      "source_file": "N15_M07_F10_KI18_12.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_13": {
+      "source_file": "N15_M07_F10_KI18_13.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_14": {
+      "source_file": "N15_M07_F10_KI18_14.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_15": {
+      "source_file": "N15_M07_F10_KI18_15.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_16": {
+      "source_file": "N15_M07_F10_KI18_16.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_17": {
+      "source_file": "N15_M07_F10_KI18_17.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_18": {
+      "source_file": "N15_M07_F10_KI18_18.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_19": {
+      "source_file": "N15_M07_F10_KI18_19.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_2": {
+      "source_file": "N15_M07_F10_KI18_2.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_20": {
+      "source_file": "N15_M07_F10_KI18_20.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_3": {
+      "source_file": "N15_M07_F10_KI18_3.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_4": {
+      "source_file": "N15_M07_F10_KI18_4.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_5": {
+      "source_file": "N15_M07_F10_KI18_5.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_6": {
+      "source_file": "N15_M07_F10_KI18_6.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_7": {
+      "source_file": "N15_M07_F10_KI18_7.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_8": {
+      "source_file": "N15_M07_F10_KI18_8.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    },
+    "N15_M07_F10_KI18_9": {
+      "source_file": "N15_M07_F10_KI18_9.mat",
+      "channel": "vibration_1",
+      "native_fs": 64000
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "purpose": "software smoke test; not accuracy evidence",
+  "dataset": "CWRU",
+  "fold": "A",
+  "support_recordings": 4,
+  "support_windows": 12,
+  "evaluation_recordings": 1,
+  "seed": 41,
+  "neural_updates": 2,
+  "classical": "one source-only feature/scaler/ridge fit",
+  "source_zip_sha256": "42653b8d1bc1760db9950824533dff71a5a5c1761869028b6dbc62869b82faa2",
+  "rows": [
+    {
+      "method": "dualres",
+      "status": "PASS",
+      "saved_checkpoint": true,
+      "fresh_process_evaluation": true,
+      "finite_record_scores": true,
+      "fit_seconds": 2.8709871920000296,
+      "updates": 2,
+      "losses": [
+        1.5159674882888794,
+        1.3949806690216064
+      ],
+      "checkpoint_finite": true,
+      "elapsed_seconds": 32.19356466100726,
+      "changed_parameter_tensors": 22
+    },
+    {
+      "method": "mambasl",
+      "status": "PASS",
+      "saved_checkpoint": true,
+      "fresh_process_evaluation": true,
+      "finite_record_scores": true,
+      "fit_seconds": 1.07272086199373,
+      "updates": 2,
+      "losses": [
+        1.4112659692764282,
+        1.389569252729416
+      ],
+      "checkpoint_finite": true,
+      "elapsed_seconds": 26.961872579006013,
+      "changed_parameter_tensors": 15
+    },
+    {
+      "method": "patchtst",
+      "status": "PASS",
+      "saved_checkpoint": true,
+      "fresh_process_evaluation": true,
+      "finite_record_scores": true,
+      "fit_seconds": 0.4470182830118574,
+      "updates": 2,
+      "losses": [
+        1.520733505487442,
+        0.837722510099411
+      ],
+      "checkpoint_finite": true,
+      "elapsed_seconds": 22.58413442200981,
+      "changed_parameter_tensors": 37
+    },
+    {
+      "method": "itransformer",
+      "status": "PASS",
+      "saved_checkpoint": true,
+      "fresh_process_evaluation": true,
+      "finite_record_scores": true,
+      "fit_seconds": 0.31883070000912994,
+      "updates": 2,
+      "losses": [
+        1.502350240945816,
+        0.8374866247177124
+      ],
+      "checkpoint_finite": true,
+      "elapsed_seconds": 21.77178604299843,
+      "changed_parameter_tensors": 30
+    },
+    {
+      "method": "crossformer",
+      "status": "PASS",
+      "saved_checkpoint": true,
+      "fresh_process_evaluation": true,
+      "finite_record_scores": true,
+      "fit_seconds": 0.19097376699210145,
+      "updates": 2,
+      "losses": [
+        1.351926028728485,
+        1.1256884634494781
+      ],
+      "checkpoint_finite": true,
+      "elapsed_seconds": 22.257226079993416,
+      "changed_parameter_tensors": 42
+    },
+    {
+      "method": "medformer",
+      "status": "PASS",
+      "saved_checkpoint": true,
+      "fresh_process_evaluation": true,
+      "finite_record_scores": true,
+      "fit_seconds": 0.8985419349919539,
+      "updates": 2,
+      "losses": [
+        1.5064879953861237,
+        1.998956173658371
+      ],
+      "checkpoint_finite": true,
+      "elapsed_seconds": 22.9884996030014,
+      "changed_parameter_tensors": 250
+    },
+    {
+      "method": "moderntcn",
+      "status": "PASS",
+      "saved_checkpoint": true,
+      "fresh_process_evaluation": true,
+      "finite_record_scores": true,
+      "fit_seconds": 0.3510117029945832,
+      "updates": 2,
+      "losses": [
+        1.4486049115657806,
+        1.0285037457942963
+      ],
+      "checkpoint_finite": true,
+      "elapsed_seconds": 16.650554079009453,
+      "changed_parameter_tensors": 62
+    },
+    {
+      "method": "tscmamba",
+      "status": "PASS",
+      "saved_checkpoint": true,
+      "fresh_process_evaluation": true,
+      "finite_record_scores": true,
+      "fit_seconds": 0.6929352089937311,
+      "updates": 2,
+      "losses": [
+        1.4795320332050323,
+        0.010061795241199434
+      ],
+      "checkpoint_finite": true,
+      "elapsed_seconds": 28.86889489699388,
+      "changed_parameter_tensors": 30
+    },
+    {
+      "method": "minirocket",
+      "status": "PASS",
+      "saved_checkpoint": true,
+      "fresh_process_evaluation": true,
+      "finite_record_scores": true,
+      "fit_seconds": 2.6818515670020133,
+      "elapsed_seconds": 38.11593875699327
+    }
+  ],
+  "accuracy_claim": false,
+  "environment": "isolated package installation sharing preinstalled CUDA/dependency libraries; pinned public author checkouts",
+  "install_note": "old setuptools in the isolated environment was upgraded to 84.0.0; then editable installation and console entry points succeeded",
+  "full_campaign_reproduced": false
+}

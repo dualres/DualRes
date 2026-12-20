@@ -1,0 +1,884 @@
+[
+  {
+    "file": "src/dualres_ossm/data.py",
+    "source": "DualRes_OSSM/src/dualres_ossm/data.py",
+    "source_sha256": "b7c7f9bb9542676983b2b506f6a8c4acb1dd9dada3e6bba93edcd80cd9b735c3",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": true,
+    "delivered_sha256": "9134f13a0bb4b998fa224d0cc358b0f5c87c93b8a1d7bc7f7da0d57b67224377"
+  },
+  {
+    "file": "src/dualres_ossm/evaluate.py",
+    "source": "DualRes_OSSM/src/dualres_ossm/evaluate.py",
+    "source_sha256": "5f08267d1eeeaaac124bcc6878ed9e46a7cffc871ab4056d8ef780c1f40e8bdb",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "5f08267d1eeeaaac124bcc6878ed9e46a7cffc871ab4056d8ef780c1f40e8bdb"
+  },
+  {
+    "file": "src/dualres_ossm/model.py",
+    "source": "DualRes_OSSM/src/dualres_ossm/model.py",
+    "source_sha256": "67e2dff9bc6a2278cd1e24096e582c52898881238e440545fb987c2ca839729d",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "67e2dff9bc6a2278cd1e24096e582c52898881238e440545fb987c2ca839729d"
+  },
+  {
+    "file": "src/dualres_ossm/train.py",
+    "source": "DualRes_OSSM/src/dualres_ossm/train.py",
+    "source_sha256": "726bbf094b5bc73cf3a9181ec67f97c5345ef90e6c3fc2ec3def42372f4a8fa4",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "726bbf094b5bc73cf3a9181ec67f97c5345ef90e6c3fc2ec3def42372f4a8fa4"
+  },
+  {
+    "file": "src/dualres_ossm/__init__.py",
+    "source": "DualRes_OSSM/src/dualres_ossm/__init__.py",
+    "source_sha256": "4f7fec1982a544ccb7d3a1234f9a5c61f5f7262d236869699dcd02c3db3f41d1",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": true,
+    "delivered_sha256": "5059e52b4be562c46070fca8245c7c6ca806697e775a59383428972b68068b95",
+    "public_release_note": "Aligned the module version with pyproject.toml."
+  },
+  {
+    "file": "configs/INDEX.json",
+    "source": "DualRes_OSSM/configs/INDEX.json",
+    "source_sha256": "962268ebce4368f6490479d6c685617e7ba8b5b75fd6fad55669d0bfd7a38fa5",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "d3116cc2aa40731ac23afe5ef5c56ddf9fe7916327f71ec7124e960f76fec813"
+  },
+  {
+    "file": "configs/manifests/cwru.json",
+    "source": "DualRes_OSSM/configs/manifests/cwru.json",
+    "source_sha256": "fe9c63e5015af994276cacd0a0ead37912eca54cdff4b254f51b7cd06f98ea67",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "ac6f091f3503e47fc36a9606cab1cf076d5473ef84d56ba78d149b395916af2e"
+  },
+  {
+    "file": "configs/manifests/hust.json",
+    "source": "DualRes_OSSM/configs/manifests/hust.json",
+    "source_sha256": "5521996bf3cc424ba05dcc20281386c5e29297b2ad651ba5350cf09bc348972c",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "6a31136449d6b4a04f8a01e5262746b7fe289927b0c78649d215067e2f748f2b"
+  },
+  {
+    "file": "configs/manifests/kaist.json",
+    "source": "DualRes_OSSM/configs/manifests/kaist.json",
+    "source_sha256": "094aba9bf09db6eb7ab8254f3dc92fc8cff3362f2d30a1297217de055b0915d8",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "941a90dd534543b90dc48d6f982ccbff0a6c3e4d34f430da928017719aa3b9c6"
+  },
+  {
+    "file": "configs/manifests/mcc5_r1_w4.json",
+    "source": "DualRes_OSSM/configs/manifests/mcc5_r1_w4.json",
+    "source_sha256": "533bdcd39bd9245cfbfede3d3da53ee1021dad311ed8584efaad1230dd0a9fa1",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "52b5f917d2e962cf2f753f1895270185bf4b34a901c13296d7581f9e40e7b790"
+  },
+  {
+    "file": "configs/manifests/mcc5_r2_w4.json",
+    "source": "DualRes_OSSM/configs/manifests/mcc5_r2_w4.json",
+    "source_sha256": "a3dbab0c32b136df3b7f85080ee37d4b0d0c44de33b4683de1ab4a47f15c21a0",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "0f37fde0967b08f97e1486d40a740843f3531500357d64b4a639b5e9cfd5a57a"
+  },
+  {
+    "file": "configs/manifests/mcc5_r3_w4.json",
+    "source": "DualRes_OSSM/configs/manifests/mcc5_r3_w4.json",
+    "source_sha256": "0f7ac6784028731faa3ce018bd8d986e595206903da76619ae4e0771c0a7f91f",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "ec22c004844c5bb8744314822c810df17e4354a2e8a054670e780b1bb4f2e9c6"
+  },
+  {
+    "file": "configs/manifests/mcc5_r4_w4.json",
+    "source": "DualRes_OSSM/configs/manifests/mcc5_r4_w4.json",
+    "source_sha256": "463204e49a226714e37be3078eea2ac4d60a6f914da2c2df444ccb13afbdc360",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "8867a421863d1aa3304a854712179346a4cd62ed7a4a3c5d253c4fe1940621e1"
+  },
+  {
+    "file": "configs/manifests/mcc5_r6_w12.json",
+    "source": "DualRes_OSSM/configs/manifests/mcc5_r6_w12.json",
+    "source_sha256": "92aa77e0c19105a221085e57fe4fe6c3ab53997c8c65a11c1b26efc052f7fdb0",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "a85268640f296e1563f6e6ee1b4479a3b2c7291a05e3a4cd4d5fcc1d7a69b0ad"
+  },
+  {
+    "file": "configs/manifests/mcc5_r6_w4.json",
+    "source": "DualRes_OSSM/configs/manifests/mcc5_r6_w4.json",
+    "source_sha256": "2ee997ea2fcd4870a089e028b6fc15f11f0ce730fbad9fc20cc72de83958873b",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "0d50585e16ef6acf10e24dddf35e84678bc533418eee8f3da204be8b2380bd87"
+  },
+  {
+    "file": "configs/manifests/mcc5_r6_w8.json",
+    "source": "DualRes_OSSM/configs/manifests/mcc5_r6_w8.json",
+    "source_sha256": "d511e6e725d925f23c28700013edf03acb25b871513c77fb95c520251c2dedb5",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "f1b22afef445c5a6f6fb326b12e678881d0704575eab6771e7d5711497748c44"
+  },
+  {
+    "file": "configs/manifests/ottawa.json",
+    "source": "DualRes_OSSM/configs/manifests/ottawa.json",
+    "source_sha256": "d1b6c48d006f5182b1538a029517192248aeb3fe076d3d3fa608f212e05c394c",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "3f158d7c45989e2c1de8223719f30cccdccc4e06fb5b68507f5fba428a383bc4"
+  },
+  {
+    "file": "configs/manifests/paderborn.json",
+    "source": "DualRes_OSSM/configs/manifests/paderborn.json",
+    "source_sha256": "c44b4bb3cd89e5fdc164fa41d7f99f459eeb871a40f2fa0ce4a6779d611de7e3",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "782765ca8f1cdb9fe432b79fc2f577c6b4b1383616c1267484bec95ad25e8f30"
+  },
+  {
+    "file": "configs/manifests/uored.json",
+    "source": "DualRes_OSSM/configs/manifests/uored.json",
+    "source_sha256": "7b0bf05ef309f920d3b9c1247aa96b1c58c8f9574c501a7b577b4f805f6d0e95",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "18e0726e99d7a9c938aa6b8d9e783e09cb0f146f07f6713ceb132a5e2791ad5f"
+  },
+  {
+    "file": "tests/test_core.py",
+    "source": "DualRes_OSSM/tests/test_core.py",
+    "source_sha256": "1ba00f17ec6b7f11ed5729b8ef1f635818b63b882514ed4b0944dab2b2a06d13",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "1ba00f17ec6b7f11ed5729b8ef1f635818b63b882514ed4b0944dab2b2a06d13"
+  },
+  {
+    "file": "pyproject.toml",
+    "source": "DualRes_OSSM/pyproject.toml",
+    "source_sha256": "83c46de42d073f5cdbff83587bdc29cfc61a30e76aa7013cf6831535ddb70e5a",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": true,
+    "delivered_sha256": "e4cc13c7f8380b54e00148cf26927558922ea1b901978d226d259e70b8dc36fb"
+  },
+  {
+    "file": "docs/ARCHITECTURE.md",
+    "source": "DualRes_OSSM/docs/ARCHITECTURE.md",
+    "source_sha256": "eb63bca15d0ef53a3ed5d6e5c4afe65eb04a2ceb6c2d019d58aab93a03e8b90d",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "eb63bca15d0ef53a3ed5d6e5c4afe65eb04a2ceb6c2d019d58aab93a03e8b90d"
+  },
+  {
+    "file": "docs/DATA.md",
+    "source": "DualRes_OSSM/docs/DATA.md",
+    "source_sha256": "90955ba896a634ce94921ccd21b00191b0ee45b032f1d75881e776e5a7f6502e",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "55c693fc56e2d7f3b08f58d791503696f8dcb4f97c01bf753ef4b850c057f911"
+  },
+  {
+    "file": "docs/ENVIRONMENT.md",
+    "source": "DualRes_OSSM/docs/ENVIRONMENT.md",
+    "source_sha256": "b4c149a9c295822dedc6bff438653fb65313f9a2f45c46b61a21790558601889",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "b4c149a9c295822dedc6bff438653fb65313f9a2f45c46b61a21790558601889"
+  },
+  {
+    "file": "docs/PROTOCOL.md",
+    "source": "DualRes_OSSM/docs/PROTOCOL.md",
+    "source_sha256": "c1bead8cab87cebba13a3e3fd4dcab521887439221a81893bf2c9ae3c00efe4e",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": true,
+    "delivered_sha256": "0b176267611afdc06633f75c97d6d10cd4cb4df57566c064622c0b95edb1704c",
+    "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations"
+  },
+  {
+    "file": "docs/VERIFICATION.md",
+    "source": "DualRes_OSSM/docs/VERIFICATION.md",
+    "source_sha256": "68275fcf7605a4cc902c5045c86144bfe7a16fbbe1a102161a6be57dc0a235fa",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": true,
+    "delivered_sha256": "65648e79ee5d095a74d3b758357c9f610a9683578a464b9b9b1cfcfa24035aa9",
+    "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations",
+    "duration_pilot_release": "Original source roles, windows and checkpoint selection",
+    "motion_preparation_release": "All supported roles and required window lengths",
+    "figure7_seed_alignment": "Five seeds at all seven MCC5 label budgets"
+  },
+  {
+    "file": "docs/verification.json",
+    "source": "DualRes_OSSM/docs/verification.json",
+    "source_sha256": "62ab5857f3c09b6f5ecaca04b53dcf8f16a7d031968c821f8a5d1d878cbc6c82",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "62ab5857f3c09b6f5ecaca04b53dcf8f16a7d031968c821f8a5d1d878cbc6c82"
+  },
+  {
+    "file": "reference_code/research/author_protocol_comparison/models.py",
+    "source": "research/author_protocol_comparison/models.py",
+    "source_sha256": "f613b99d1faf67e721139084f2535825b26c7acd24ac02ab4a41ba56afe584c6",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "36952d8450bb17af4dd4f50a4520ef95afbe73a75023f5c2d3d42991f75dea10"
+  },
+  {
+    "file": "reference_code/research/supervised_classification/models.py",
+    "source": "research/supervised_classification/models.py",
+    "source_sha256": "ed67ae6c65798bad25ae5d714e668ccbc797dacaed7d8e9f80122c1b5a2baa73",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "b078de7c7131354aef6a26038c910f35d1d3b48e008c2641a4a9b681626b9ca0"
+  },
+  {
+    "file": "reference_code/research/remaining_author_comparators/tscmamba_adapter.py",
+    "source": "research/remaining_author_comparators/tscmamba_adapter.py",
+    "source_sha256": "9852b113a82a5653ca89f8524e031ca7de1751e3cb8b31c9bd464d13e99aa71d",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "e128e0e7fd0abd7771367c65c3f636085d0da730eb378015b4cd66e0f78c7c18"
+  },
+  {
+    "file": "reference_code/research/nonbearing_campaign/models.py",
+    "source": "research/nonbearing_campaign/models.py",
+    "source_sha256": "773853c5015d7b0a4fde22cf39b81cbe7929ff1c10dfcdc666ebc54b62e716ef",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "1803fa981e830bd4a58995b9cc653b982c9158d25eaaa9d84b2e85eaf6bb52a9"
+  },
+  {
+    "file": "reference_code/research/nonbearing_campaign/data.py",
+    "source": "research/nonbearing_campaign/data.py",
+    "source_sha256": "0b28d7d8a78c9bff13bd7e813bfc8651aa6b7ed47808441e9572fb816f6df798",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "976f4f65c8f35e6579eed68521f41723dee53ca1dd5c4345532f8dc1692bc42d"
+  },
+  {
+    "file": "reference_code/research/mcc5_all13_scaling/models.py",
+    "source": "research/mcc5_all13_scaling/models.py",
+    "source_sha256": "1510e9aeb9690dfb597426cc8ac824f37ad53e322b177d9111f6f8fb102bcb57",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "7b86908cc9fb13355ab4d0d2cf909cb31594b1521e75a2391411da98fd213763"
+  },
+  {
+    "file": "reference_code/research/mcc5_all13_scaling/common.py",
+    "source": "research/mcc5_all13_scaling/common.py",
+    "source_sha256": "0b07624d9606e385469bd5086cf48ccc45c87d984aae770255d9d0a6c9c9021a",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "bd1be10bbce83a826538466a0c7c937a903ec591050089d9063d3a12d4a8085f"
+  },
+  {
+    "file": "reference_code/research/mcc5_all13_scaling/run_neural.py",
+    "source": "research/mcc5_all13_scaling/run_neural.py",
+    "source_sha256": "2772ff9bc8c46fd5aefe16e1c1c66058d0bbf74f3bdfbe56303bc7dfdc313c53",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "4fe326cf3bd7065e5e394fc515711010101b563171f59267099a0e3d354feb04"
+  },
+  {
+    "file": "reference_code/research/mcc5_all13_scaling/run_tscmamba.py",
+    "source": "research/mcc5_all13_scaling/run_tscmamba.py",
+    "source_sha256": "3115f67cf9025307c70f5e6415bdc6c9f7957440ec103e04edc0657e0f9872ff",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "1793cecf6e39fff9d03cfc5a0f143cc4b3347cc410a863a0baa7fb8e9bfc3016"
+  },
+  {
+    "file": "reference_code/research/mcc5_all13_scaling/run_minirocket.py",
+    "source": "research/mcc5_all13_scaling/run_minirocket.py",
+    "source_sha256": "6deacb8f563d74213c7abe8494849a3f3ab1e6a56f801db0bbb29ea609fece76",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "85b6c24d9b35bbd889ca071421c941aa976da503fb338169c43bc05d751414ae"
+  },
+  {
+    "file": "reference_code/research/mcc5_all13_scaling/tscmamba_compat.py",
+    "source": "research/mcc5_all13_scaling/tscmamba_compat.py",
+    "source_sha256": "19144134bd91956137a1383b9b137a29d41cc2bae9052d3ee8ff55f2d2e70678",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "f9d5c9dcde4d449b6c8470d7532f5cb22ed4d61c6f1952215522ce361ac14966"
+  },
+  {
+    "file": "reference_code/research/mcc5_extended_exposure/windows8/models.py",
+    "source": "research/mcc5_extended_exposure/windows8/models.py",
+    "source_sha256": "aa48642d43330862f539c3b77e134d309112d8b825b55e6c39f1abb717c21c92",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "aa48642d43330862f539c3b77e134d309112d8b825b55e6c39f1abb717c21c92"
+  },
+  {
+    "file": "reference_code/research/mcc5_extended_exposure/windows8/common.py",
+    "source": "research/mcc5_extended_exposure/windows8/common.py",
+    "source_sha256": "d6a9845573b49673bcb2b2d24a1267ebec30b802accb9a33018c18aab33602c8",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "25d8ec094c13480d4bd2a91c93ae91f87a1ca76d6efa3854051d45bd364dd27a"
+  },
+  {
+    "file": "reference_code/research/mcc5_extended_exposure/windows8/run_neural.py",
+    "source": "research/mcc5_extended_exposure/windows8/run_neural.py",
+    "source_sha256": "0f5eacfb5773b50432338b76a3cbb93b34e7ce5f2b6e6509729a4c4be9bcb6f0",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "77f0df9671ee4b234902ad25d7c4e28aa3d0b7070e2f3fce5fb544ccd7c13905"
+  },
+  {
+    "file": "reference_code/research/mcc5_extended_exposure/windows8/run_tscmamba.py",
+    "source": "research/mcc5_extended_exposure/windows8/run_tscmamba.py",
+    "source_sha256": "761a809e70e1f39d9cf47b30a2931097356cc6a75307acd91abbd4b073e419de",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "63147f7fa0c3759fe6428406152cb67394cd27b5fffc8a5abfdd7b848f3f1c81"
+  },
+  {
+    "file": "reference_code/research/mcc5_extended_exposure/windows8/run_minirocket.py",
+    "source": "research/mcc5_extended_exposure/windows8/run_minirocket.py",
+    "source_sha256": "440a4cd4b7bcf1cb0718d5909346d703a714169295439ac62087d6dea0e8e993",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "5758e65c157290eac9ffa1327213b46283fa4c927b3991063eb818eab85a6b80"
+  },
+  {
+    "file": "reference_code/research/mcc5_extended_exposure/windows12/models.py",
+    "source": "research/mcc5_extended_exposure/windows12/models.py",
+    "source_sha256": "aa48642d43330862f539c3b77e134d309112d8b825b55e6c39f1abb717c21c92",
+    "path_redaction": false,
+    "paper_scope_edit": false,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "aa48642d43330862f539c3b77e134d309112d8b825b55e6c39f1abb717c21c92"
+  },
+  {
+    "file": "reference_code/research/mcc5_extended_exposure/windows12/common.py",
+    "source": "research/mcc5_extended_exposure/windows12/common.py",
+    "source_sha256": "c83393f4abee52da91a39b55da86854333cf5f1a0e08d2c568c72129c7b8a75f",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "6df61b9cf148c03b427b640c9241dd146fa57a5be34243de6b04a18b5ccfe5b1"
+  },
+  {
+    "file": "reference_code/research/mcc5_extended_exposure/windows12/run_neural.py",
+    "source": "research/mcc5_extended_exposure/windows12/run_neural.py",
+    "source_sha256": "e9339bb6c274400458a53f64aa8d3881b049fe8e58d5cad70cbf5e57df358057",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "cc726d74fde744da5307f95e123fba8742445465f997e33e28e263687e8ce76c"
+  },
+  {
+    "file": "reference_code/research/mcc5_extended_exposure/windows12/run_tscmamba.py",
+    "source": "research/mcc5_extended_exposure/windows12/run_tscmamba.py",
+    "source_sha256": "0ce05a3d47b407a45d7bde3d84c230e421a5d1f6060e07f5905f4cea39d45cae",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "e071bc36fab0d93108a114f5d07b6ba184f4f7b96e729045387314c5268d8549"
+  },
+  {
+    "file": "reference_code/research/mcc5_extended_exposure/windows12/run_minirocket.py",
+    "source": "research/mcc5_extended_exposure/windows12/run_minirocket.py",
+    "source_sha256": "8663620430c202884a07b970b822d375dc0a66c727314e43b2f291c752bdc94f",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "2c1c9266859cd7c9dd9d2c82dc7577d10d6fbb80a4587ac30d85574e8a965b1a"
+  },
+  {
+    "file": "reference_code/research/bearing_top3_seeds/run.py",
+    "source": "research/bearing_top3_seeds/run.py",
+    "source_sha256": "3c5f6b5ee64bf270736d4ba01c78fac930156704891f57601c87d68f8476c7ea",
+    "path_redaction": true,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "299e85d708e730f43f27e9e626d23c703f236f5a1076353b867bf32edb2ba41f"
+  },
+  {
+    "file": "reference_code/research/mcc5_top3_seeds/run.py",
+    "source": "research/mcc5_top3_seeds/run.py",
+    "source_sha256": "3ee22098b173429d83ac1442e2be9ca02c5ae0c572ec9b2e126d29fde73638f4",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "6013b412ad3b9f77dddfb24743e86d85aa90e1dcb3a0023fbbd63eca31994207"
+  },
+  {
+    "file": "reference_code/research/phm2009_pilot/run.py",
+    "source": "research/phm2009_pilot/run.py",
+    "source_sha256": "cc4141fa47ab14330639068e2fc4dd0b270c4d8555cf11d54ce3ae1b5a3aa5be",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "7c2def260f18faf550af0bdbaa2688abc7e6fb5f0a02f98caf188718fb4c9c42"
+  },
+  {
+    "file": "reference_code/research/phm2009_pilot/prepare_3x4.py",
+    "source": "research/phm2009_pilot/prepare_3x4.py",
+    "source_sha256": "5df49a5bb1ba2b6ba32a830f268ee6fbeab0c1e6279789da2576b6147537c790",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "5367d02b0fcbf95f66279fa327902752c09bd62e5149999896a3fccb5eac7fde"
+  },
+  {
+    "file": "reference_code/research/dualres_final_ablations/model.py",
+    "source": "research/dualres_final_ablations/model.py",
+    "source_sha256": "2cac7081e51f386b2ff26cc2615fb358d354fc0be56b92c4e3e9932f3faf2342",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "fb58d5ed409eec7b81aa7162ec3f21fd0382df2fa77bf1361c58b0150a788ffe"
+  },
+  {
+    "file": "reference_code/research/dualres_final_ablations/common.py",
+    "source": "research/dualres_final_ablations/common.py",
+    "source_sha256": "d0bf7ca277e9e79e89a596e444e63d21bc80061bcfc712e224fada1e215784ed",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "4cfc63227c85301f83e2d2bd1f3f7620a3fa6e0873c15558e777dda870b20d8e"
+  },
+  {
+    "file": "reference_code/research/dualres_final_ablations/run.py",
+    "source": "research/dualres_final_ablations/run.py",
+    "source_sha256": "baa815f104423df4a679815b471662e0f944c690caa137c2473223b5c331ba96",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "1a7d59d9691a7f145771500676a7d9c722fe1d01b8a2a18cf9c833c4ba172e1c"
+  },
+  {
+    "file": "reference_code/research/dualres_desktop_costs/run.py",
+    "source": "research/dualres_desktop_costs/run.py",
+    "source_sha256": "c38d27e7315701cb037f1f8f1f51a415dc888f0c460e86a01e39a034511bb5c6",
+    "path_redaction": true,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "862d1379e48f3901a8728d6c91ae643f208664e8921cdfd18a7070ac038545fc"
+  },
+  {
+    "file": "reference_code/research/dualres_desktop_costs/prepare.py",
+    "source": "research/dualres_desktop_costs/prepare.py",
+    "source_sha256": "077b7ecc74ae0f346837c2217cc6e7de9c12c90749a2988201f9ddef328b23e4",
+    "path_redaction": false,
+    "paper_scope_edit": true,
+    "modified_since_initial_package": false,
+    "delivered_sha256": "e419514c6172780cb08621f7cbe66ddd84939c00e17df90c2f4040740ac9f708"
+  },
+  {
+    "file": "README.md",
+    "source": "portable review export",
+    "delivered_sha256": "3cb83efc4fdd0216b7e56e3c128e96a2d23fe473c8f6cb253f1e8a804f1980fd",
+    "modified_since_initial_package": true,
+    "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations",
+    "duration_pilot_release": "Original source roles, windows and checkpoint selection",
+    "public_release_note": "Added installation, CPU example, benchmark instructions and citation."
+  },
+  {
+    "file": "requirements-comparators.txt",
+    "source": "portable review export",
+    "delivered_sha256": "cd5164f0bf7084a494652a16fea63d68ca0eb288f6f6b931d8850325faf6329b",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "configs/experiments.json",
+    "source": "portable review export",
+    "delivered_sha256": "9bdea15dddbd12d9b0213a8b3e56f0cd40de40e064acbfa4b0900adced39829c",
+    "modified_since_initial_package": true,
+    "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations",
+    "duration_pilot_release": "Original source roles, windows and checkpoint selection",
+    "figure7_seed_alignment": "Five seeds at all seven MCC5 label budgets"
+  },
+  {
+    "file": "configs/upstreams.json",
+    "source": "portable review export",
+    "delivered_sha256": "5c2e27b6beefaa63eb0c695d95d7ef8f281ea5deb22f6756b4947cbcff810c40",
+    "modified_since_initial_package": true
+  },
+  {
+    "file": "configs/manifests/phm2009.json",
+    "source": "portable review export",
+    "delivered_sha256": "5e4ee35ac56eeb3b39b284b7a349bdeecd910d6ee46c18e2c30afd07652147a3",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "configs/raw/cwru.json",
+    "source": "portable review export",
+    "delivered_sha256": "b7fa2087c1d869c0ab6ee20db42cc53dcf3faed7452a45936e7d9921a8713cdd",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "configs/raw/hust.json",
+    "source": "portable review export",
+    "delivered_sha256": "a5dd54afd702e33f8f9f478ff7c5a8473eb3909aa055d4a0bad1b9a7b9ca3ff4",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "configs/raw/kaist.json",
+    "source": "portable review export",
+    "delivered_sha256": "ffd3d5d1fd73681d145c2115f9e89dbced9f3f0c30ce0981195f500ca1d8e999",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "configs/raw/mcc5.json",
+    "source": "portable review export",
+    "delivered_sha256": "e83ea78966c4a41be60841f55dd138cf0f9e1458eb29361f057bb5d3fb0f7781",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "configs/raw/ottawa.json",
+    "source": "portable review export",
+    "delivered_sha256": "88ee2270b78e6ceb43295d68725d5d1da52b5100b2020ee76934bb10419f5840",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "configs/raw/paderborn.json",
+    "source": "portable review export",
+    "delivered_sha256": "658756dacf71308e4dbe7b1a5adbb4e9ca2b6274f67a15d7be468dbc1970b2f3",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "configs/raw/phm2009.json",
+    "source": "portable review export",
+    "delivered_sha256": "7aa6d4b2d1b4aff73f36d52f5d06cea8765b6e22448263782b72fa3e24bb6173",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "configs/raw/uored.json",
+    "source": "portable review export",
+    "delivered_sha256": "2c6e503f7ddfc07580e9b7f06bbbc090fb092352ba2c17d2e5e4e99a3d766c34",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "docs/adapter_checks.json",
+    "source": "portable review export",
+    "delivered_sha256": "77e86c42f5330097ba7f95afaa648d1117d1a430b7454de37ceafe75bbb0a865",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "docs/preparation_checks.json",
+    "source": "portable review export",
+    "delivered_sha256": "d7796231e197df2643becc881dbdf9476dff9193b7c0199d0e44e0f44aa672b9",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "docs/RUNS.md",
+    "source": "portable review export",
+    "delivered_sha256": "7f72f094b32b5e4da7a796f7024fc3491fedad291e1df91d0010fa5b6aced3dd",
+    "modified_since_initial_package": true,
+    "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations",
+    "duration_pilot_release": "Original source roles, windows and checkpoint selection",
+    "figure7_seed_alignment": "Five seeds at all seven MCC5 label budgets"
+  },
+  {
+    "file": "docs/THIRD_PARTY.md",
+    "source": "portable review export",
+    "delivered_sha256": "6085e25b382dc4aa82814069932e5b2a3889ef159aefb9ab8fa7e8e5cb58a99e",
+    "modified_since_initial_package": true
+  },
+  {
+    "file": "reference_code/README.md",
+    "source": "portable review export",
+    "delivered_sha256": "9e42e993fce502ca8d84b21532a527e86c394f89e4787d39ccbe04127bd1d43d",
+    "modified_since_initial_package": true
+  },
+  {
+    "file": "src/dualres_ossm/benchmark.py",
+    "source": "portable review export",
+    "delivered_sha256": "203f0d919010a7330f52bcf278808bd2d6003efbdfc3df9c85ac59a04422fb65",
+    "modified_since_initial_package": true
+  },
+  {
+    "file": "src/dualres_ossm/comparators.py",
+    "source": "portable review export",
+    "delivered_sha256": "0aee5399fc618070b0d0ac7c924fbeed2167df1f0b31b2c4328e69ad7c2aaa61",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "src/dualres_ossm/prepare.py",
+    "source": "portable review export",
+    "delivered_sha256": "c5b707d00673b504322d51e4ca97a07157983e9ebb3e1f046ad7f4a9a7c7020c",
+    "modified_since_initial_package": true,
+    "motion_preparation_release": "All supported roles and required window lengths"
+  },
+  {
+    "file": "src/dualres_ossm/tscmamba.py",
+    "source": "portable review export",
+    "delivered_sha256": "0f0acb34da9a02ee1a8b95490983e9423e242cadfc1804e0006f0caa311ef15f",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "src/dualres_ossm/upstream.py",
+    "source": "portable review export",
+    "delivered_sha256": "201ed8ec18418f05385cac3d52b4a97d9b21c0e68606b7ea91310db89b441f8f",
+    "modified_since_initial_package": true
+  },
+  {
+    "file": "tests/test_package.py",
+    "source": "portable review export",
+    "delivered_sha256": "bd62c30f2e76c54fce27ceeac9d56c75669268141d0dafb094981a8618b85305",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "docs/smoke_checks.json",
+    "source": "portable review export",
+    "delivered_sha256": "ab77adb3f26d7f63c852884871987b1c1e9008d16469461bff304d2ca89d159f",
+    "modified_since_initial_package": false
+  },
+  {
+    "file": "configs/diagnostics/motion_largest.json",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "3bfb0836cfd2e3ea8739c242f049ba96313b518b5239abb5612fbc3c7aadfbc1"
+  },
+  {
+    "file": "configs/diagnostics/motion_primary.json",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "cf3e063ebb57b2760c31dbacc9afc9b0095dab87f7e2a79c52feffc049bec4a9"
+  },
+  {
+    "file": "configs/diagnostics/tuning_full.json",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "62c40603f74b954b50213f98bd29b11c5f48fa5c2f99c30aaa379e63b2345ac5"
+  },
+  {
+    "file": "configs/diagnostics/tuning_largest.json",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "6f360e605ddf1e963a16c2342d05a7634182887b277d2d09af3656b5d9ab30f9"
+  },
+  {
+    "file": "configs/diagnostics/tuning_primary.json",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "72b439ee01a2e7a2e4a56e78e0f4f56d6cfb0f70ccaa2d17837c990dfc810967"
+  },
+  {
+    "file": "docs/ADAPTATIONS.md",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "7d1d976be0203678a28460d5b84c9fcdd5846fedc1f6c187f7690d3c148150f9",
+    "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations",
+    "figure7_seed_alignment": "Five seeds at all seven MCC5 label budgets"
+  },
+  {
+    "file": "docs/revision_checks.json",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "2a41130494f56fbaf8318f14c084af6141014a02e2249928f27aa7963ca399e8"
+  },
+  {
+    "file": "PACKAGE_CHECKS.json",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "f3e2357174bc06515a69d58e6bc63b7153346ed71ee631c8d1ac57f77bd48bd1",
+    "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations",
+    "duration_pilot_release": "Original source roles, windows and checkpoint selection",
+    "motion_preparation_release": "All supported roles and required window lengths",
+    "figure7_seed_alignment": "Five seeds at all seven MCC5 label budgets"
+  },
+  {
+    "file": "src/dualres_ossm/aggregate.py",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "f6a857ea36d5ac8447e6511a0b00e42989dc44fb1cb20bc5f548e0e6fc1a0294"
+  },
+  {
+    "file": "src/dualres_ossm/controls.py",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "6de83cf0853ed970fd6a8bc3218b865866a58aca2861ddcf9b885f95dcbccd24",
+    "research_sources": [
+      {
+        "path": "research/dualres_final_ablations/model.py",
+        "sha256": "2cac7081e51f386b2ff26cc2615fb358d354fc0be56b92c4e3e9932f3faf2342"
+      },
+      {
+        "path": "research/dualres_paper_evidence/run.py",
+        "sha256": "8253e45a87a3e4d5b6366295be099e31692da38b8be0c5cac66d2d0ce4ef4322"
+      }
+    ]
+  },
+  {
+    "file": "src/dualres_ossm/diagnosis.py",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "29837a66959d27e0ba8b123364f7d12fa365e348fbecfb2fe062c66f599934eb",
+    "research_sources": [
+      {
+        "path": "research/iclr_revision_2026/diagnosis/models.py",
+        "sha256": "94ec989a9003e3cdd7c374ac771bbc0cd76d7685a72342c6ecf069c9e2bc549e"
+      }
+    ]
+  },
+  {
+    "file": "src/dualres_ossm/diagnostics.py",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "c4bebb271467e94fd885f6801d0f58637119c300cd1829238322210e6a85c931",
+    "research_sources": [
+      {
+        "path": "research/iclr_revision_2026/diagnostics/run.py",
+        "sha256": "4935ed12e28d04ec6a4dc9f0cb1c5b2d7d295f77cd099737296c35de8b4b5e18"
+      }
+    ],
+    "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations"
+  },
+  {
+    "file": "src/dualres_ossm/spectral_features.py",
+    "source": "revision supplement packaging",
+    "modified_since_initial_package": true,
+    "delivered_sha256": "b6ab987859f2b56da8872c218582bfca52615674f2512f39726a8873e44a79d5",
+    "research_sources": [
+      {
+        "path": "research/iclr_revision_2026/spectral_svm/features.py",
+        "sha256": "0892994092112f5c927162501d1ef26765619fbccdce76c9c759e1484f509b7c"
+      }
+    ]
+  },
+  {
+    "file": "configs/allocations/mcc5_r1_w12.json",
+    "source": "Paper-protocol package alignment",
+    "delivered_sha256": "f7110e56df7c863603d016800eea3df863d3874ab35cea617ec766ea0a0b2b72",
+    "modified_since_initial_package": true,
+    "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations",
+    "recording_roles_sha256": "1461cc4dd8e872da91278c72b60bf61d019d1a69de46022350cc2bb9386906b2"
+  },
+  {
+    "file": "configs/allocations/mcc5_r6_w2.json",
+    "source": "Paper-protocol package alignment",
+    "delivered_sha256": "9d3521d3e266d0ba8b8babd73e67c5bb75a4a988359eea64c20198ed676bb7c7",
+    "modified_since_initial_package": true,
+    "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations",
+    "recording_roles_sha256": "1461cc4dd8e872da91278c72b60bf61d019d1a69de46022350cc2bb9386906b2"
+  },
+  {
+    "file": "docs/package_alignment_checks.json",
+    "source": "Paper-protocol package alignment",
+    "delivered_sha256": "27f1c8781ddaabfe1075c34c94f00093bc56f60291a7d8e088c4030616329f73",
+    "modified_since_initial_package": true,
+    "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations"
+  },
+  {
+    "file": "tests/test_paper_protocol.py",
+    "source": "Paper-protocol package alignment",
+    "delivered_sha256": "43fba5ccc8304e065a7090117b16d5f0f99f19370242340db1e4baf43b9b99f4",
+    "modified_since_initial_package": true,
+    "package_alignment": "Seed 41, published repetition coverage and fixed-duration allocations",
+    "figure7_seed_alignment": "Five seeds at all seven MCC5 label budgets"
+  },
+  {
+    "file": "configs/diagnostics/duration_pilot.json",
+    "source": "Appendix G.2 source-validation duration pilot",
+    "delivered_sha256": "19cb0d2656066c079f09c7e7b6897321e5e2dd6cc819931ae1a4ea5d9b0a9786",
+    "modified_since_initial_package": true,
+    "duration_pilot_release": "Original source roles, windows and checkpoint selection"
+  },
+  {
+    "file": "docs/duration_pilot_checks.json",
+    "source": "Appendix G.2 source-validation duration pilot",
+    "delivered_sha256": "4eb2b29b5ca6297ce5f4789c07400b5ffe78866666175d2df14a86977d7beb96",
+    "modified_since_initial_package": true,
+    "duration_pilot_release": "Original source roles, windows and checkpoint selection"
+  },
+  {
+    "file": "src/dualres_ossm/duration_pilot.py",
+    "source": "Appendix G.2 source-validation duration pilot",
+    "delivered_sha256": "a6e93b3f445467663b1dce4abc4af9ea9941ecc104134091df40bda057652e72",
+    "modified_since_initial_package": true,
+    "duration_pilot_release": "Original source roles, windows and checkpoint selection"
+  },
+  {
+    "file": "tests/test_duration_pilot.py",
+    "source": "Appendix G.2 source-validation duration pilot",
+    "delivered_sha256": "f157690c7601a25ae704724a86a1e8614a2fd50c6de76187f754e1257dc776ba",
+    "modified_since_initial_package": true,
+    "duration_pilot_release": "Original source roles, windows and checkpoint selection"
+  },
+  {
+    "file": "docs/motion_preparation_checks.json",
+    "source": "Diagnostic recording-preparation checks",
+    "delivered_sha256": "169e13bf105c8deccf245dc65b2a41bbcb55889f43c5ece9e903fff48cac8913",
+    "modified_since_initial_package": true,
+    "motion_preparation_release": "All supported roles and required window lengths"
+  },
+  {
+    "file": "tests/test_preparation.py",
+    "source": "Diagnostic recording-preparation checks",
+    "delivered_sha256": "1a2026bde69aee2f7cab9b4f9a1e3565687f493c091299a9911ecd4c22e6d65c",
+    "modified_since_initial_package": true,
+    "motion_preparation_release": "All supported roles and required window lengths"
+  },
+  {
+    "file": "docs/figure7_seed_checks.json",
+    "source": "Figure 7 seed-coverage release check",
+    "delivered_sha256": "24a7edf7a39e0d2bfe53f89cd53e41e39ef905d20f9e9692cd4311ecae6cd803",
+    "modified_since_initial_package": true,
+    "figure7_seed_alignment": "Five seeds at all seven MCC5 label budgets"
+  },
+  {
+    "file": ".gitattributes",
+    "source": "Public GitHub release",
+    "delivered_sha256": "06f9a3564011ab310b8a65c1c56e341974a0944819836be0debb90b9c743eed6"
+  },
+  {
+    "file": ".gitignore",
+    "source": "Public GitHub release",
+    "delivered_sha256": "3d48210e124607f6133afc65c4983a55609008c60ca9433b268072872da67bd6"
+  }
+]

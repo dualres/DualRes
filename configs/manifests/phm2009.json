@@ -1,0 +1,8348 @@
+{
+  "schema_version": 1,
+  "dataset": "phm2009",
+  "num_classes": 14,
+  "sample_rate": 64000,
+  "window_samples": 32768,
+  "normalization_backend": "numpy",
+  "evaluation_batch": 4,
+  "unique_labelled_seconds_per_class": 6.144,
+  "training": {
+    "updates": 300,
+    "learning_rate": 0.0005,
+    "decay": 0.99,
+    "microbatch": 4
+  },
+  "source_manifest_sha256": "28ae67f70fca645f6e5a3813496029c996915adb329bbf4986041e9bd9d25622",
+  "records": {
+    "helical 1_30hz_High_1": {
+      "file": "phm2009/helical 1_30hz_High_1.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 1_30hz_High_2": {
+      "file": "phm2009/helical 1_30hz_High_2.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 1_30hz_Low_1": {
+      "file": "phm2009/helical 1_30hz_Low_1.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 1_30hz_Low_2": {
+      "file": "phm2009/helical 1_30hz_Low_2.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 1_35hz_High_1": {
+      "file": "phm2009/helical 1_35hz_High_1.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 1_35hz_High_2": {
+      "file": "phm2009/helical 1_35hz_High_2.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 1_35hz_Low_1": {
+      "file": "phm2009/helical 1_35hz_Low_1.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 1_35hz_Low_2": {
+      "file": "phm2009/helical 1_35hz_Low_2.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 1_40hz_High_1": {
+      "file": "phm2009/helical 1_40hz_High_1.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 1_40hz_High_2": {
+      "file": "phm2009/helical 1_40hz_High_2.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 1_40hz_Low_1": {
+      "file": "phm2009/helical 1_40hz_Low_1.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 1_40hz_Low_2": {
+      "file": "phm2009/helical 1_40hz_Low_2.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 1_45hz_High_1": {
+      "file": "phm2009/helical 1_45hz_High_1.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 1_45hz_High_2": {
+      "file": "phm2009/helical 1_45hz_High_2.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 1_45hz_Low_1": {
+      "file": "phm2009/helical 1_45hz_Low_1.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 1_45hz_Low_2": {
+      "file": "phm2009/helical 1_45hz_Low_2.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 1_50hz_High_1": {
+      "file": "phm2009/helical 1_50hz_High_1.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 1_50hz_High_2": {
+      "file": "phm2009/helical 1_50hz_High_2.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 1_50hz_Low_1": {
+      "file": "phm2009/helical 1_50hz_Low_1.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 1_50hz_Low_2": {
+      "file": "phm2009/helical 1_50hz_Low_2.npy",
+      "label": 0,
+      "case": "helical 1",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 2_30hz_High_1": {
+      "file": "phm2009/helical 2_30hz_High_1.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 2_30hz_High_2": {
+      "file": "phm2009/helical 2_30hz_High_2.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 2_30hz_Low_1": {
+      "file": "phm2009/helical 2_30hz_Low_1.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 2_30hz_Low_2": {
+      "file": "phm2009/helical 2_30hz_Low_2.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 2_35hz_High_1": {
+      "file": "phm2009/helical 2_35hz_High_1.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 2_35hz_High_2": {
+      "file": "phm2009/helical 2_35hz_High_2.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 2_35hz_Low_1": {
+      "file": "phm2009/helical 2_35hz_Low_1.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 2_35hz_Low_2": {
+      "file": "phm2009/helical 2_35hz_Low_2.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 2_40hz_High_1": {
+      "file": "phm2009/helical 2_40hz_High_1.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 2_40hz_High_2": {
+      "file": "phm2009/helical 2_40hz_High_2.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 2_40hz_Low_1": {
+      "file": "phm2009/helical 2_40hz_Low_1.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 2_40hz_Low_2": {
+      "file": "phm2009/helical 2_40hz_Low_2.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 2_45hz_High_1": {
+      "file": "phm2009/helical 2_45hz_High_1.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 2_45hz_High_2": {
+      "file": "phm2009/helical 2_45hz_High_2.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 2_45hz_Low_1": {
+      "file": "phm2009/helical 2_45hz_Low_1.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 2_45hz_Low_2": {
+      "file": "phm2009/helical 2_45hz_Low_2.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 2_50hz_High_1": {
+      "file": "phm2009/helical 2_50hz_High_1.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 2_50hz_High_2": {
+      "file": "phm2009/helical 2_50hz_High_2.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 2_50hz_Low_1": {
+      "file": "phm2009/helical 2_50hz_Low_1.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 2_50hz_Low_2": {
+      "file": "phm2009/helical 2_50hz_Low_2.npy",
+      "label": 1,
+      "case": "helical 2",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 3_30hz_High_1": {
+      "file": "phm2009/helical 3_30hz_High_1.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 3_30hz_High_2": {
+      "file": "phm2009/helical 3_30hz_High_2.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 3_30hz_Low_1": {
+      "file": "phm2009/helical 3_30hz_Low_1.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 3_30hz_Low_2": {
+      "file": "phm2009/helical 3_30hz_Low_2.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 3_35hz_High_1": {
+      "file": "phm2009/helical 3_35hz_High_1.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 3_35hz_High_2": {
+      "file": "phm2009/helical 3_35hz_High_2.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 3_35hz_Low_1": {
+      "file": "phm2009/helical 3_35hz_Low_1.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 3_35hz_Low_2": {
+      "file": "phm2009/helical 3_35hz_Low_2.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 3_40hz_High_1": {
+      "file": "phm2009/helical 3_40hz_High_1.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 3_40hz_High_2": {
+      "file": "phm2009/helical 3_40hz_High_2.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 3_40hz_Low_1": {
+      "file": "phm2009/helical 3_40hz_Low_1.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 3_40hz_Low_2": {
+      "file": "phm2009/helical 3_40hz_Low_2.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 3_45hz_High_1": {
+      "file": "phm2009/helical 3_45hz_High_1.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 3_45hz_High_2": {
+      "file": "phm2009/helical 3_45hz_High_2.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 3_45hz_Low_1": {
+      "file": "phm2009/helical 3_45hz_Low_1.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 3_45hz_Low_2": {
+      "file": "phm2009/helical 3_45hz_Low_2.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 3_50hz_High_1": {
+      "file": "phm2009/helical 3_50hz_High_1.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 3_50hz_High_2": {
+      "file": "phm2009/helical 3_50hz_High_2.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 3_50hz_Low_1": {
+      "file": "phm2009/helical 3_50hz_Low_1.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 3_50hz_Low_2": {
+      "file": "phm2009/helical 3_50hz_Low_2.npy",
+      "label": 2,
+      "case": "helical 3",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 4_30hz_High_1": {
+      "file": "phm2009/helical 4_30hz_High_1.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 4_30hz_High_2": {
+      "file": "phm2009/helical 4_30hz_High_2.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 4_30hz_Low_1": {
+      "file": "phm2009/helical 4_30hz_Low_1.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 4_30hz_Low_2": {
+      "file": "phm2009/helical 4_30hz_Low_2.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 4_35hz_High_1": {
+      "file": "phm2009/helical 4_35hz_High_1.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 4_35hz_High_2": {
+      "file": "phm2009/helical 4_35hz_High_2.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 4_35hz_Low_1": {
+      "file": "phm2009/helical 4_35hz_Low_1.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 4_35hz_Low_2": {
+      "file": "phm2009/helical 4_35hz_Low_2.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 4_40hz_High_1": {
+      "file": "phm2009/helical 4_40hz_High_1.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 4_40hz_High_2": {
+      "file": "phm2009/helical 4_40hz_High_2.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 4_40hz_Low_1": {
+      "file": "phm2009/helical 4_40hz_Low_1.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 4_40hz_Low_2": {
+      "file": "phm2009/helical 4_40hz_Low_2.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 4_45hz_High_1": {
+      "file": "phm2009/helical 4_45hz_High_1.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 4_45hz_High_2": {
+      "file": "phm2009/helical 4_45hz_High_2.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 4_45hz_Low_1": {
+      "file": "phm2009/helical 4_45hz_Low_1.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 4_45hz_Low_2": {
+      "file": "phm2009/helical 4_45hz_Low_2.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 4_50hz_High_1": {
+      "file": "phm2009/helical 4_50hz_High_1.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 4_50hz_High_2": {
+      "file": "phm2009/helical 4_50hz_High_2.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 4_50hz_Low_1": {
+      "file": "phm2009/helical 4_50hz_Low_1.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 4_50hz_Low_2": {
+      "file": "phm2009/helical 4_50hz_Low_2.npy",
+      "label": 3,
+      "case": "helical 4",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 5_30hz_High_1": {
+      "file": "phm2009/helical 5_30hz_High_1.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 5_30hz_High_2": {
+      "file": "phm2009/helical 5_30hz_High_2.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 5_30hz_Low_1": {
+      "file": "phm2009/helical 5_30hz_Low_1.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 5_30hz_Low_2": {
+      "file": "phm2009/helical 5_30hz_Low_2.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 5_35hz_High_1": {
+      "file": "phm2009/helical 5_35hz_High_1.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 5_35hz_High_2": {
+      "file": "phm2009/helical 5_35hz_High_2.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 5_35hz_Low_1": {
+      "file": "phm2009/helical 5_35hz_Low_1.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 5_35hz_Low_2": {
+      "file": "phm2009/helical 5_35hz_Low_2.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 5_40hz_High_1": {
+      "file": "phm2009/helical 5_40hz_High_1.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 5_40hz_High_2": {
+      "file": "phm2009/helical 5_40hz_High_2.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 5_40hz_Low_1": {
+      "file": "phm2009/helical 5_40hz_Low_1.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 5_40hz_Low_2": {
+      "file": "phm2009/helical 5_40hz_Low_2.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 5_45hz_High_1": {
+      "file": "phm2009/helical 5_45hz_High_1.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 5_45hz_High_2": {
+      "file": "phm2009/helical 5_45hz_High_2.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 5_45hz_Low_1": {
+      "file": "phm2009/helical 5_45hz_Low_1.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 5_45hz_Low_2": {
+      "file": "phm2009/helical 5_45hz_Low_2.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 5_50hz_High_1": {
+      "file": "phm2009/helical 5_50hz_High_1.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 5_50hz_High_2": {
+      "file": "phm2009/helical 5_50hz_High_2.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 5_50hz_Low_1": {
+      "file": "phm2009/helical 5_50hz_Low_1.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 5_50hz_Low_2": {
+      "file": "phm2009/helical 5_50hz_Low_2.npy",
+      "label": 4,
+      "case": "helical 5",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 6_30hz_High_1": {
+      "file": "phm2009/helical 6_30hz_High_1.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 6_30hz_High_2": {
+      "file": "phm2009/helical 6_30hz_High_2.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 6_30hz_Low_1": {
+      "file": "phm2009/helical 6_30hz_Low_1.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 6_30hz_Low_2": {
+      "file": "phm2009/helical 6_30hz_Low_2.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 6_35hz_High_1": {
+      "file": "phm2009/helical 6_35hz_High_1.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 6_35hz_High_2": {
+      "file": "phm2009/helical 6_35hz_High_2.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 6_35hz_Low_1": {
+      "file": "phm2009/helical 6_35hz_Low_1.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 6_35hz_Low_2": {
+      "file": "phm2009/helical 6_35hz_Low_2.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 6_40hz_High_1": {
+      "file": "phm2009/helical 6_40hz_High_1.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 6_40hz_High_2": {
+      "file": "phm2009/helical 6_40hz_High_2.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 6_40hz_Low_1": {
+      "file": "phm2009/helical 6_40hz_Low_1.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 6_40hz_Low_2": {
+      "file": "phm2009/helical 6_40hz_Low_2.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 6_45hz_High_1": {
+      "file": "phm2009/helical 6_45hz_High_1.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 6_45hz_High_2": {
+      "file": "phm2009/helical 6_45hz_High_2.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 6_45hz_Low_1": {
+      "file": "phm2009/helical 6_45hz_Low_1.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 6_45hz_Low_2": {
+      "file": "phm2009/helical 6_45hz_Low_2.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "helical 6_50hz_High_1": {
+      "file": "phm2009/helical 6_50hz_High_1.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "helical 6_50hz_High_2": {
+      "file": "phm2009/helical 6_50hz_High_2.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "helical 6_50hz_Low_1": {
+      "file": "phm2009/helical 6_50hz_Low_1.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "helical 6_50hz_Low_2": {
+      "file": "phm2009/helical 6_50hz_Low_2.npy",
+      "label": 5,
+      "case": "helical 6",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 1_30hz_High_1": {
+      "file": "phm2009/spur 1_30hz_High_1.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 1_30hz_High_2": {
+      "file": "phm2009/spur 1_30hz_High_2.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 1_30hz_Low_1": {
+      "file": "phm2009/spur 1_30hz_Low_1.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 1_30hz_Low_2": {
+      "file": "phm2009/spur 1_30hz_Low_2.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 1_35hz_High_1": {
+      "file": "phm2009/spur 1_35hz_High_1.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 1_35hz_High_2": {
+      "file": "phm2009/spur 1_35hz_High_2.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 1_35hz_Low_1": {
+      "file": "phm2009/spur 1_35hz_Low_1.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 1_35hz_Low_2": {
+      "file": "phm2009/spur 1_35hz_Low_2.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 1_40hz_High_1": {
+      "file": "phm2009/spur 1_40hz_High_1.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 1_40hz_High_2": {
+      "file": "phm2009/spur 1_40hz_High_2.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 1_40hz_Low_1": {
+      "file": "phm2009/spur 1_40hz_Low_1.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 1_40hz_Low_2": {
+      "file": "phm2009/spur 1_40hz_Low_2.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 1_45hz_High_1": {
+      "file": "phm2009/spur 1_45hz_High_1.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 1_45hz_High_2": {
+      "file": "phm2009/spur 1_45hz_High_2.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 1_45hz_Low_1": {
+      "file": "phm2009/spur 1_45hz_Low_1.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 1_45hz_Low_2": {
+      "file": "phm2009/spur 1_45hz_Low_2.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 1_50hz_High_1": {
+      "file": "phm2009/spur 1_50hz_High_1.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 1_50hz_High_2": {
+      "file": "phm2009/spur 1_50hz_High_2.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 1_50hz_Low_1": {
+      "file": "phm2009/spur 1_50hz_Low_1.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 1_50hz_Low_2": {
+      "file": "phm2009/spur 1_50hz_Low_2.npy",
+      "label": 6,
+      "case": "spur 1",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 2_30hz_High_1": {
+      "file": "phm2009/spur 2_30hz_High_1.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 2_30hz_High_2": {
+      "file": "phm2009/spur 2_30hz_High_2.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 2_30hz_Low_1": {
+      "file": "phm2009/spur 2_30hz_Low_1.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 2_30hz_Low_2": {
+      "file": "phm2009/spur 2_30hz_Low_2.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 2_35hz_High_1": {
+      "file": "phm2009/spur 2_35hz_High_1.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 2_35hz_High_2": {
+      "file": "phm2009/spur 2_35hz_High_2.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 2_35hz_Low_1": {
+      "file": "phm2009/spur 2_35hz_Low_1.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 2_35hz_Low_2": {
+      "file": "phm2009/spur 2_35hz_Low_2.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 2_40hz_High_1": {
+      "file": "phm2009/spur 2_40hz_High_1.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 2_40hz_High_2": {
+      "file": "phm2009/spur 2_40hz_High_2.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 2_40hz_Low_1": {
+      "file": "phm2009/spur 2_40hz_Low_1.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 2_40hz_Low_2": {
+      "file": "phm2009/spur 2_40hz_Low_2.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 2_45hz_High_1": {
+      "file": "phm2009/spur 2_45hz_High_1.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 2_45hz_High_2": {
+      "file": "phm2009/spur 2_45hz_High_2.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 2_45hz_Low_1": {
+      "file": "phm2009/spur 2_45hz_Low_1.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 2_45hz_Low_2": {
+      "file": "phm2009/spur 2_45hz_Low_2.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 2_50hz_High_1": {
+      "file": "phm2009/spur 2_50hz_High_1.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 2_50hz_High_2": {
+      "file": "phm2009/spur 2_50hz_High_2.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 2_50hz_Low_1": {
+      "file": "phm2009/spur 2_50hz_Low_1.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 2_50hz_Low_2": {
+      "file": "phm2009/spur 2_50hz_Low_2.npy",
+      "label": 7,
+      "case": "spur 2",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 3_30hz_High_1": {
+      "file": "phm2009/spur 3_30hz_High_1.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 3_30hz_High_2": {
+      "file": "phm2009/spur 3_30hz_High_2.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 3_30hz_Low_1": {
+      "file": "phm2009/spur 3_30hz_Low_1.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 3_30hz_Low_2": {
+      "file": "phm2009/spur 3_30hz_Low_2.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 3_35hz_High_1": {
+      "file": "phm2009/spur 3_35hz_High_1.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 3_35hz_High_2": {
+      "file": "phm2009/spur 3_35hz_High_2.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 3_35hz_Low_1": {
+      "file": "phm2009/spur 3_35hz_Low_1.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 3_35hz_Low_2": {
+      "file": "phm2009/spur 3_35hz_Low_2.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 3_40hz_High_1": {
+      "file": "phm2009/spur 3_40hz_High_1.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 3_40hz_High_2": {
+      "file": "phm2009/spur 3_40hz_High_2.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 3_40hz_Low_1": {
+      "file": "phm2009/spur 3_40hz_Low_1.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 3_40hz_Low_2": {
+      "file": "phm2009/spur 3_40hz_Low_2.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 3_45hz_High_1": {
+      "file": "phm2009/spur 3_45hz_High_1.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 3_45hz_High_2": {
+      "file": "phm2009/spur 3_45hz_High_2.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 3_45hz_Low_1": {
+      "file": "phm2009/spur 3_45hz_Low_1.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 3_45hz_Low_2": {
+      "file": "phm2009/spur 3_45hz_Low_2.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 3_50hz_High_1": {
+      "file": "phm2009/spur 3_50hz_High_1.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 3_50hz_High_2": {
+      "file": "phm2009/spur 3_50hz_High_2.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 3_50hz_Low_1": {
+      "file": "phm2009/spur 3_50hz_Low_1.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 3_50hz_Low_2": {
+      "file": "phm2009/spur 3_50hz_Low_2.npy",
+      "label": 8,
+      "case": "spur 3",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 4_30hz_High_1": {
+      "file": "phm2009/spur 4_30hz_High_1.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 4_30hz_High_2": {
+      "file": "phm2009/spur 4_30hz_High_2.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 4_30hz_Low_1": {
+      "file": "phm2009/spur 4_30hz_Low_1.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 4_30hz_Low_2": {
+      "file": "phm2009/spur 4_30hz_Low_2.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 4_35hz_High_1": {
+      "file": "phm2009/spur 4_35hz_High_1.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 4_35hz_High_2": {
+      "file": "phm2009/spur 4_35hz_High_2.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 4_35hz_Low_1": {
+      "file": "phm2009/spur 4_35hz_Low_1.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 4_35hz_Low_2": {
+      "file": "phm2009/spur 4_35hz_Low_2.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 4_40hz_High_1": {
+      "file": "phm2009/spur 4_40hz_High_1.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 4_40hz_High_2": {
+      "file": "phm2009/spur 4_40hz_High_2.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 4_40hz_Low_1": {
+      "file": "phm2009/spur 4_40hz_Low_1.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 4_40hz_Low_2": {
+      "file": "phm2009/spur 4_40hz_Low_2.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 4_45hz_High_1": {
+      "file": "phm2009/spur 4_45hz_High_1.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 4_45hz_High_2": {
+      "file": "phm2009/spur 4_45hz_High_2.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 4_45hz_Low_1": {
+      "file": "phm2009/spur 4_45hz_Low_1.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 4_45hz_Low_2": {
+      "file": "phm2009/spur 4_45hz_Low_2.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 4_50hz_High_1": {
+      "file": "phm2009/spur 4_50hz_High_1.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 4_50hz_High_2": {
+      "file": "phm2009/spur 4_50hz_High_2.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 4_50hz_Low_1": {
+      "file": "phm2009/spur 4_50hz_Low_1.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 4_50hz_Low_2": {
+      "file": "phm2009/spur 4_50hz_Low_2.npy",
+      "label": 9,
+      "case": "spur 4",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 5_30hz_High_1": {
+      "file": "phm2009/spur 5_30hz_High_1.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 5_30hz_High_2": {
+      "file": "phm2009/spur 5_30hz_High_2.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 5_30hz_Low_1": {
+      "file": "phm2009/spur 5_30hz_Low_1.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 5_30hz_Low_2": {
+      "file": "phm2009/spur 5_30hz_Low_2.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 5_35hz_High_1": {
+      "file": "phm2009/spur 5_35hz_High_1.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 5_35hz_High_2": {
+      "file": "phm2009/spur 5_35hz_High_2.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 5_35hz_Low_1": {
+      "file": "phm2009/spur 5_35hz_Low_1.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 5_35hz_Low_2": {
+      "file": "phm2009/spur 5_35hz_Low_2.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 5_40hz_High_1": {
+      "file": "phm2009/spur 5_40hz_High_1.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 5_40hz_High_2": {
+      "file": "phm2009/spur 5_40hz_High_2.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 5_40hz_Low_1": {
+      "file": "phm2009/spur 5_40hz_Low_1.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 5_40hz_Low_2": {
+      "file": "phm2009/spur 5_40hz_Low_2.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 5_45hz_High_1": {
+      "file": "phm2009/spur 5_45hz_High_1.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 5_45hz_High_2": {
+      "file": "phm2009/spur 5_45hz_High_2.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 5_45hz_Low_1": {
+      "file": "phm2009/spur 5_45hz_Low_1.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 5_45hz_Low_2": {
+      "file": "phm2009/spur 5_45hz_Low_2.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 5_50hz_High_1": {
+      "file": "phm2009/spur 5_50hz_High_1.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 5_50hz_High_2": {
+      "file": "phm2009/spur 5_50hz_High_2.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 5_50hz_Low_1": {
+      "file": "phm2009/spur 5_50hz_Low_1.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 5_50hz_Low_2": {
+      "file": "phm2009/spur 5_50hz_Low_2.npy",
+      "label": 10,
+      "case": "spur 5",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 6_30hz_High_1": {
+      "file": "phm2009/spur 6_30hz_High_1.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 6_30hz_High_2": {
+      "file": "phm2009/spur 6_30hz_High_2.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 6_30hz_Low_1": {
+      "file": "phm2009/spur 6_30hz_Low_1.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 6_30hz_Low_2": {
+      "file": "phm2009/spur 6_30hz_Low_2.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 6_35hz_High_1": {
+      "file": "phm2009/spur 6_35hz_High_1.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 6_35hz_High_2": {
+      "file": "phm2009/spur 6_35hz_High_2.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 6_35hz_Low_1": {
+      "file": "phm2009/spur 6_35hz_Low_1.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 6_35hz_Low_2": {
+      "file": "phm2009/spur 6_35hz_Low_2.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 6_40hz_High_1": {
+      "file": "phm2009/spur 6_40hz_High_1.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 6_40hz_High_2": {
+      "file": "phm2009/spur 6_40hz_High_2.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 6_40hz_Low_1": {
+      "file": "phm2009/spur 6_40hz_Low_1.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 6_40hz_Low_2": {
+      "file": "phm2009/spur 6_40hz_Low_2.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 6_45hz_High_1": {
+      "file": "phm2009/spur 6_45hz_High_1.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 6_45hz_High_2": {
+      "file": "phm2009/spur 6_45hz_High_2.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 6_45hz_Low_1": {
+      "file": "phm2009/spur 6_45hz_Low_1.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 6_45hz_Low_2": {
+      "file": "phm2009/spur 6_45hz_Low_2.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 6_50hz_High_1": {
+      "file": "phm2009/spur 6_50hz_High_1.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 6_50hz_High_2": {
+      "file": "phm2009/spur 6_50hz_High_2.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 6_50hz_Low_1": {
+      "file": "phm2009/spur 6_50hz_Low_1.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 6_50hz_Low_2": {
+      "file": "phm2009/spur 6_50hz_Low_2.npy",
+      "label": 11,
+      "case": "spur 6",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 7_30hz_High_1": {
+      "file": "phm2009/spur 7_30hz_High_1.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 7_30hz_High_2": {
+      "file": "phm2009/spur 7_30hz_High_2.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 7_30hz_Low_1": {
+      "file": "phm2009/spur 7_30hz_Low_1.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 7_30hz_Low_2": {
+      "file": "phm2009/spur 7_30hz_Low_2.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 7_35hz_High_1": {
+      "file": "phm2009/spur 7_35hz_High_1.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 7_35hz_High_2": {
+      "file": "phm2009/spur 7_35hz_High_2.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 7_35hz_Low_1": {
+      "file": "phm2009/spur 7_35hz_Low_1.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 7_35hz_Low_2": {
+      "file": "phm2009/spur 7_35hz_Low_2.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 7_40hz_High_1": {
+      "file": "phm2009/spur 7_40hz_High_1.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 7_40hz_High_2": {
+      "file": "phm2009/spur 7_40hz_High_2.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 7_40hz_Low_1": {
+      "file": "phm2009/spur 7_40hz_Low_1.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 7_40hz_Low_2": {
+      "file": "phm2009/spur 7_40hz_Low_2.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 7_45hz_High_1": {
+      "file": "phm2009/spur 7_45hz_High_1.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 7_45hz_High_2": {
+      "file": "phm2009/spur 7_45hz_High_2.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 7_45hz_Low_1": {
+      "file": "phm2009/spur 7_45hz_Low_1.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 7_45hz_Low_2": {
+      "file": "phm2009/spur 7_45hz_Low_2.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 7_50hz_High_1": {
+      "file": "phm2009/spur 7_50hz_High_1.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 7_50hz_High_2": {
+      "file": "phm2009/spur 7_50hz_High_2.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 7_50hz_Low_1": {
+      "file": "phm2009/spur 7_50hz_Low_1.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 7_50hz_Low_2": {
+      "file": "phm2009/spur 7_50hz_Low_2.npy",
+      "label": 12,
+      "case": "spur 7",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 8_30hz_High_1": {
+      "file": "phm2009/spur 8_30hz_High_1.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 30,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 8_30hz_High_2": {
+      "file": "phm2009/spur 8_30hz_High_2.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 30,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 8_30hz_Low_1": {
+      "file": "phm2009/spur 8_30hz_Low_1.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 30,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 8_30hz_Low_2": {
+      "file": "phm2009/spur 8_30hz_Low_2.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 30,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 8_35hz_High_1": {
+      "file": "phm2009/spur 8_35hz_High_1.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 35,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 8_35hz_High_2": {
+      "file": "phm2009/spur 8_35hz_High_2.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 35,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 8_35hz_Low_1": {
+      "file": "phm2009/spur 8_35hz_Low_1.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 35,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 8_35hz_Low_2": {
+      "file": "phm2009/spur 8_35hz_Low_2.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 35,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 8_40hz_High_1": {
+      "file": "phm2009/spur 8_40hz_High_1.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 40,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 8_40hz_High_2": {
+      "file": "phm2009/spur 8_40hz_High_2.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 40,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 8_40hz_Low_1": {
+      "file": "phm2009/spur 8_40hz_Low_1.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 40,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 8_40hz_Low_2": {
+      "file": "phm2009/spur 8_40hz_Low_2.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 40,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 8_45hz_High_1": {
+      "file": "phm2009/spur 8_45hz_High_1.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 45,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 8_45hz_High_2": {
+      "file": "phm2009/spur 8_45hz_High_2.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 45,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 8_45hz_Low_1": {
+      "file": "phm2009/spur 8_45hz_Low_1.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 45,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 8_45hz_Low_2": {
+      "file": "phm2009/spur 8_45hz_Low_2.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 45,
+      "load": "low",
+      "repeat": 2
+    },
+    "spur 8_50hz_High_1": {
+      "file": "phm2009/spur 8_50hz_High_1.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 50,
+      "load": "high",
+      "repeat": 1
+    },
+    "spur 8_50hz_High_2": {
+      "file": "phm2009/spur 8_50hz_High_2.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 50,
+      "load": "high",
+      "repeat": 2
+    },
+    "spur 8_50hz_Low_1": {
+      "file": "phm2009/spur 8_50hz_Low_1.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 50,
+      "load": "low",
+      "repeat": 1
+    },
+    "spur 8_50hz_Low_2": {
+      "file": "phm2009/spur 8_50hz_Low_2.npy",
+      "label": 13,
+      "case": "spur 8",
+      "speed": 50,
+      "load": "low",
+      "repeat": 2
+    }
+  },
+  "folds": {
+    "P1": {
+      "support": [
+        {
+          "record_id": "helical 1_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 1_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 1_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 2_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 2_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 2_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 3_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 3_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 3_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 4_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 4_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 4_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 5_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 5_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 5_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 6_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 6_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 6_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 1_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 1_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 1_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 2_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 2_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 2_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 3_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 3_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 3_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 4_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 4_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 4_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 5_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 5_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 5_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 6_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 6_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 6_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 7_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 7_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 7_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 8_30hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 8_35hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 8_40hz_High_1",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        }
+      ],
+      "evaluation": [
+        {
+          "record_id": "helical 1_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608
+          ]
+        },
+        {
+          "record_id": "helical 5_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_30hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_30hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_35hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_35hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_40hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_40hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_45hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_45hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_50hz_High_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_50hz_Low_2",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        }
+      ]
+    },
+    "P2": {
+      "support": [
+        {
+          "record_id": "helical 1_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 1_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 1_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 2_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 2_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 2_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 3_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 3_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 3_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 4_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 4_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 4_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 5_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 5_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 5_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 6_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 6_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "helical 6_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 1_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 1_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 1_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 2_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 2_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 2_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 3_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 3_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 3_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 4_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 4_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 4_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 5_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 5_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 5_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 6_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 6_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 6_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 7_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 7_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 7_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 8_50hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 8_45hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        },
+        {
+          "record_id": "spur 8_40hz_Low_2",
+          "starts": [
+            64000,
+            96768,
+            129536,
+            162304
+          ]
+        }
+      ],
+      "evaluation": [
+        {
+          "record_id": "helical 1_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 1_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 2_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 3_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 4_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 5_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "helical 6_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 1_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 2_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 3_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 4_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 5_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 6_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 7_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_30hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_30hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_35hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_35hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_40hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_40hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_45hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_45hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_50hz_High_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        },
+        {
+          "record_id": "spur 8_50hz_Low_1",
+          "starts": [
+            0,
+            16384,
+            32768,
+            49152,
+            65536,
+            81920,
+            98304,
+            114688,
+            131072,
+            147456,
+            163840,
+            180224,
+            196608,
+            212992
+          ]
+        }
+      ]
+    }
+  }
+}

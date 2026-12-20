@@ -1,0 +1,26 @@
+{
+  "MambaSL": {
+    "url": "https://github.com/yoom618/MambaSL.git",
+    "commit": "ba41e4b0be1bd3909b71b3fc4fae02edf087f5f9"
+  },
+  "Medformer": {
+    "url": "https://github.com/DL4mHealth/Medformer.git",
+    "commit": "446275f27b713a9f09917a6ba0bc51a18e921597"
+  },
+  "ModernTCN": {
+    "url": "https://github.com/luodhhh/ModernTCN.git",
+    "commit": "56a9a2c018385cd5acef015378cae7f084d1b11c"
+  },
+  "MiniRocket": {
+    "url": "https://github.com/angus924/minirocket.git",
+    "commit": "0b1c245d9c9dbc50886f28bc7b32d5d45b5663d6"
+  },
+  "TSCMamba_original": {
+    "url": "https://github.com/Atik-Ahamed/TSCMamba.git",
+    "commit": "816ab099c2e4fd0fad5b8b206963c8f80dd7a457"
+  },
+  "TFN": {
+    "url": "https://github.com/ChenQian0618/TFN.git",
+    "commit": "bb8af32c380fa047631b960e6a08ed0b261f1874"
+  }
+}

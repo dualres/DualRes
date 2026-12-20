@@ -1,0 +1,130 @@
+{
+  "optimizer_updates": 0,
+  "benchmark_runs": 0,
+  "device": "CUDA, synthetic inputs",
+  "models": {
+    "mscresnet": {
+      "status": "PASS",
+      "state_initialization_exact": true,
+      "state_initialization_differences": {},
+      "eval_max_error": 0.0,
+      "train_max_error": 0.0,
+      "finite_gradients": true,
+      "checkpoint_reload_exact": true,
+      "registered_parameters": 125636,
+      "trainable_parameters": 125636
+    },
+    "tfn_sttf": {
+      "status": "PASS",
+      "state_initialization_exact": true,
+      "state_initialization_differences": {},
+      "eval_max_error": 0.0,
+      "train_max_error": 0.0,
+      "finite_gradients": true,
+      "checkpoint_reload_exact": true,
+      "registered_parameters": 196436,
+      "trainable_parameters": 196436
+    },
+    "short_only": {
+      "status": "PASS",
+      "state_initialization_exact": false,
+      "state_initialization_differences": {
+        "freq_logits": 5.513429641723633e-07,
+        "hann256": 5.960464477539063e-08,
+        "hann1024": 5.960464477539063e-08
+      },
+      "eval_max_error": 5.960464477539063e-08,
+      "train_max_error": 5.960464477539063e-08,
+      "finite_gradients": true,
+      "checkpoint_reload_exact": true,
+      "registered_parameters": 39788,
+      "trainable_parameters": 23340
+    },
+    "long_only": {
+      "status": "PASS",
+      "state_initialization_exact": false,
+      "state_initialization_differences": {
+        "freq_logits": 5.513429641723633e-07,
+        "hann256": 5.960464477539063e-08,
+        "hann1024": 5.960464477539063e-08
+      },
+      "eval_max_error": 2.384185791015625e-07,
+      "train_max_error": 2.384185791015625e-07,
+      "finite_gradients": true,
+      "checkpoint_reload_exact": true,
+      "registered_parameters": 39788,
+      "trainable_parameters": 35628
+    },
+    "no_rotation": {
+      "status": "PASS",
+      "state_initialization_exact": false,
+      "state_initialization_differences": {
+        "freq_logits": 5.513429641723633e-07,
+        "hann256": 5.960464477539063e-08,
+        "hann1024": 5.960464477539063e-08
+      },
+      "eval_max_error": 2.384185791015625e-07,
+      "train_max_error": 3.5762786865234375e-07,
+      "finite_gradients": true,
+      "checkpoint_reload_exact": true,
+      "registered_parameters": 39788,
+      "trainable_parameters": 39780
+    },
+    "no_jitter": {
+      "status": "PASS",
+      "state_initialization_exact": false,
+      "state_initialization_differences": {
+        "freq_logits": 5.513429641723633e-07,
+        "hann256": 5.960464477539063e-08,
+        "hann1024": 5.960464477539063e-08
+      },
+      "eval_max_error": 2.384185791015625e-07,
+      "train_max_error": 4.76837158203125e-07,
+      "finite_gradients": true,
+      "checkpoint_reload_exact": true,
+      "registered_parameters": 39788,
+      "trainable_parameters": 39788
+    },
+    "dual_mamba": {
+      "status": "PASS",
+      "state_initialization_exact": true,
+      "state_initialization_differences": {},
+      "eval_max_error": 0.0,
+      "train_max_error": 0.0,
+      "finite_gradients": true,
+      "checkpoint_reload_exact": true,
+      "registered_parameters": 53636,
+      "trainable_parameters": 53636
+    }
+  },
+  "checks": {
+    "spectral_features_exact": true,
+    "validated_manifests": 19,
+    "raw_svm_and_normalized_neural_windows": true,
+    "fold_seed_and_paired_aggregation": true,
+    "new_cli_help": true,
+    "diagnostic_roles_match_saved_experiment": true,
+    "diagnostic_fold_aggregation": true,
+    "unique_benchmark_configurations": 664
+  },
+  "status": "PASS",
+  "source_sha256": {
+    "src/dualres_ossm/aggregate.py": "f6a857ea36d5ac8447e6511a0b00e42989dc44fb1cb20bc5f548e0e6fc1a0294",
+    "src/dualres_ossm/benchmark.py": "203f0d919010a7330f52bcf278808bd2d6003efbdfc3df9c85ac59a04422fb65",
+    "src/dualres_ossm/comparators.py": "0aee5399fc618070b0d0ac7c924fbeed2167df1f0b31b2c4328e69ad7c2aaa61",
+    "src/dualres_ossm/controls.py": "6de83cf0853ed970fd6a8bc3218b865866a58aca2861ddcf9b885f95dcbccd24",
+    "src/dualres_ossm/data.py": "9134f13a0bb4b998fa224d0cc358b0f5c87c93b8a1d7bc7f7da0d57b67224377",
+    "src/dualres_ossm/diagnosis.py": "29837a66959d27e0ba8b123364f7d12fa365e348fbecfb2fe062c66f599934eb",
+    "src/dualres_ossm/diagnostics.py": "86bf24ae1c8c5327137368a4d65e7aeaf5cf3be23106aacc161116ec3762f888",
+    "src/dualres_ossm/evaluate.py": "5f08267d1eeeaaac124bcc6878ed9e46a7cffc871ab4056d8ef780c1f40e8bdb",
+    "src/dualres_ossm/model.py": "67e2dff9bc6a2278cd1e24096e582c52898881238e440545fb987c2ca839729d",
+    "src/dualres_ossm/prepare.py": "d7da6b87aa313ad059ff70e1586d65837593a5acf51894981d635a6c9633fe11",
+    "src/dualres_ossm/spectral_features.py": "b6ab987859f2b56da8872c218582bfca52615674f2512f39726a8873e44a79d5",
+    "src/dualres_ossm/train.py": "726bbf094b5bc73cf3a9181ec67f97c5345ef90e6c3fc2ec3def42372f4a8fa4",
+    "src/dualres_ossm/tscmamba.py": "0f0acb34da9a02ee1a8b95490983e9423e242cadfc1804e0006f0caa311ef15f",
+    "src/dualres_ossm/upstream.py": "201ed8ec18418f05385cac3d52b4a97d9b21c0e68606b7ea91310db89b441f8f",
+    "src/dualres_ossm/__init__.py": "4f7fec1982a544ccb7d3a1234f9a5c61f5f7262d236869699dcd02c3db3f41d1"
+  },
+  "num_classes_for_model_checks": 4,
+  "synthetic_batch_size": 2
+}

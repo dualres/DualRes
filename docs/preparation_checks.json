@@ -1,0 +1,66 @@
+{
+  "paderborn": {
+    "source_record": "N09_M07_F10_K003_5",
+    "compared_samples": 256000,
+    "exact_equal": true,
+    "max_absolute_error": 0.0,
+    "rtol": 2e-06,
+    "atol": 2e-06
+  },
+  "cwru": {
+    "source_record": "Normal_2",
+    "compared_samples": 646751,
+    "exact_equal": true,
+    "max_absolute_error": 0.0,
+    "rtol": 2e-06,
+    "atol": 2e-06
+  },
+  "kaist": {
+    "source_record": "2Nm_Normal",
+    "compared_samples": 7680000,
+    "exact_equal": true,
+    "max_absolute_error": 0.0,
+    "rtol": 2e-06,
+    "atol": 2e-06
+  },
+  "uored": {
+    "source_record": "H_2_0",
+    "compared_samples": 589824,
+    "exact_equal": false,
+    "max_absolute_error": 3.814697265625e-06,
+    "rtol": 2e-06,
+    "atol": 2e-06
+  },
+  "hust": {
+    "source_record": "N504",
+    "compared_samples": 640000,
+    "exact_equal": true,
+    "max_absolute_error": 0.0,
+    "rtol": 2e-06,
+    "atol": 2e-06
+  },
+  "ottawa": {
+    "source_record": "H-B-1",
+    "compared_samples": 640000,
+    "exact_equal": true,
+    "max_absolute_error": 0.0,
+    "rtol": 2e-06,
+    "atol": 2e-06
+  },
+  "mcc5": {
+    "source_record": "health_torque_circulation_1000rpm_10Nm",
+    "compared_samples": 3839995,
+    "exact_equal": true,
+    "max_absolute_error": 0.0,
+    "rtol": 2e-06,
+    "atol": 2e-06
+  },
+  "phm2009": {
+    "source_record": "helical 1_30hz_High_1",
+    "compared_samples": 255990,
+    "exact_equal": true,
+    "max_absolute_error": 0.0,
+    "rtol": 2e-06,
+    "atol": 2e-06
+  }
+}

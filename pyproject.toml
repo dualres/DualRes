@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dualres-ossm"
+version = "0.2.0"
+description = "Aligned dual-resolution spectral tokens with oscillatory selective state-space memory"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "torch>=2.2", "scipy>=1.10", "scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+dualres-train = "dualres_ossm.train:main"
+dualres-evaluate = "dualres_ossm.evaluate:main"
+dualres-prepare = "dualres_ossm.prepare:main"
+dualres-fetch = "dualres_ossm.upstream:main"
+dualres-benchmark = "dualres_ossm.benchmark:main"
+dualres-diagnostic = "dualres_ossm.diagnostics:main"
+dualres-aggregate = "dualres_ossm.aggregate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

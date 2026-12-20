@@ -1,0 +1,4731 @@
+{
+  "jobs": [
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "mambasl",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "minirocket",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "tscmamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "medformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "moderntcn",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "patchtst",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "itransformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "crossformer",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "dual_mamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "dual_mamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "dual_mamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "dual_mamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "dual_mamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "short_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "short_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "short_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "short_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "short_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "long_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "long_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "long_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "long_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "long_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "no_rotation",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "no_rotation",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "no_rotation",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "no_rotation",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "no_rotation",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "no_jitter",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "no_jitter",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "no_jitter",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "no_jitter",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "no_jitter",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "dual_mamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "dual_mamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "dual_mamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "dual_mamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "dual_mamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "short_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "short_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "short_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "short_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "short_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "long_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "long_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "long_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "long_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "long_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "no_rotation",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "no_rotation",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "no_rotation",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "no_rotation",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "no_rotation",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "no_jitter",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "no_jitter",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "no_jitter",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "no_jitter",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "no_jitter",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "dual_mamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "dual_mamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "dual_mamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "dual_mamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "dual_mamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "short_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "short_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "short_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "short_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "short_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "long_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "long_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "long_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "long_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "long_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "no_rotation",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "no_rotation",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "no_rotation",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "no_rotation",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "no_rotation",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "no_jitter",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "no_jitter",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "no_jitter",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "no_jitter",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "no_jitter",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "dual_mamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "dual_mamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "dual_mamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "dual_mamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "dual_mamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "short_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "short_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "short_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "short_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "short_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "long_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "long_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "long_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "long_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "long_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "no_rotation",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "no_rotation",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "no_rotation",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "no_rotation",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "no_rotation",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "no_jitter",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "no_jitter",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "no_jitter",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "no_jitter",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "no_jitter",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "dual_mamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "dual_mamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "dual_mamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "dual_mamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "dual_mamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "short_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "short_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "short_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "short_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "short_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "long_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "long_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "long_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "long_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "long_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "no_rotation",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "no_rotation",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "no_rotation",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "no_rotation",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "no_rotation",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "no_jitter",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "no_jitter",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "no_jitter",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "no_jitter",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "no_jitter",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "dual_mamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "dual_mamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "dual_mamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "dual_mamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "dual_mamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "short_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "short_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "short_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "short_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "short_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "long_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "long_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "long_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "long_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "long_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "no_rotation",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "no_rotation",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "no_rotation",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "no_rotation",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "no_rotation",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "no_jitter",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "no_jitter",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "no_jitter",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "no_jitter",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "no_jitter",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "dual_mamba",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "dual_mamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "dual_mamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "dual_mamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "dual_mamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "short_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "short_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "short_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "short_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "short_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "long_only",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "long_only",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "long_only",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "long_only",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "long_only",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "no_rotation",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "no_rotation",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "no_rotation",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "no_rotation",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "no_rotation",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "no_jitter",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "no_jitter",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "no_jitter",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "no_jitter",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "no_jitter",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "tfn_sttf",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "spectral_svm",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/cwru.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/hust.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/kaist.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r3_w4.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/ottawa.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/paderborn.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/uored.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w4.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "mambasl",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "mambasl",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "minirocket",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "minirocket",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "minirocket",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/phm2009.json",
+      "method": "minirocket",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r1_w12.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r1_w12.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r1_w12.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r1_w12.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r1_w12.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r1_w12.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r1_w12.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r1_w12.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r1_w12.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r1_w12.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r6_w2.json",
+      "method": "dualres",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r6_w2.json",
+      "method": "dualres",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r6_w2.json",
+      "method": "dualres",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r6_w2.json",
+      "method": "dualres",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r6_w2.json",
+      "method": "dualres",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r6_w2.json",
+      "method": "mscresnet",
+      "seed": 41
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r6_w2.json",
+      "method": "mscresnet",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r6_w2.json",
+      "method": "mscresnet",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r6_w2.json",
+      "method": "mscresnet",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/allocations/mcc5_r6_w2.json",
+      "method": "mscresnet",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r1_w4.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r2_w4.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r4_w4.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w8.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "mambasl",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "mambasl",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "tscmamba",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "tscmamba",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "tscmamba",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "tscmamba",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "medformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "medformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "medformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "medformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "moderntcn",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "moderntcn",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "moderntcn",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "moderntcn",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "patchtst",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "patchtst",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "patchtst",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "patchtst",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "itransformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "itransformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "itransformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "itransformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "crossformer",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "crossformer",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "crossformer",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "crossformer",
+      "seed": 45
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "tfn_sttf",
+      "seed": 42
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "tfn_sttf",
+      "seed": 43
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "tfn_sttf",
+      "seed": 44
+    },
+    {
+      "manifest": "configs/manifests/mcc5_r6_w12.json",
+      "method": "tfn_sttf",
+      "seed": 45
+    }
+  ],
+  "diagnostics": {
+    "methods": [
+      "dualres",
+      "mambasl",
+      "patchtst",
+      "itransformer",
+      "mscresnet"
+    ],
+    "seed": 41,
+    "studies": [
+      "tuning",
+      "motion"
+    ],
+    "budgets": [
+      "primary",
+      "largest"
+    ]
+  },
+  "duration_pilot": {
+    "manifest": "configs/diagnostics/duration_pilot.json",
+    "methods": [
+      "dualres",
+      "mambasl"
+    ],
+    "seed": 41,
+    "folds": [
+      "M1",
+      "M2"
+    ],
+    "checkpoint_updates": [
+      50,
+      100,
+      200,
+      300
+    ],
+    "command": "python -m dualres_ossm.duration_pilot"
+  }
+}

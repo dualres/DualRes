@@ -1,0 +1,9 @@
+# CUDA PyTorch and mamba-ssm installed separately; author repositories pinned in configs/upstreams.json.
+einops==0.8.2
+numba==0.61.2
+pandas==2.2.3
+PyWavelets==1.6.0
+scikit-image==0.24.0
+scikit-learn==1.7.2
+psutil
+# Later classical replications and PHM use scikit-learn==1.6.1 instead; docs/RUNS.md.

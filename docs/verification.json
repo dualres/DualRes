@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "optimizer_steps": 0,
+  "data": "two Paderborn source support windows; no target waveform access",
+  "cpu_initialization_max_abs_difference": 0.0,
+  "source_logits_max_abs_difference": 0.0,
+  "source_predictions_equal": true,
+  "training_coefficients_equal": true,
+  "reference_gradients_match": true,
+  "validated_manifests": 13,
+  "scope": "CPU official scan reference versus direct complex recurrence; no latency claim",
+  "model_source_sha256": "67e2dff9bc6a2278cd1e24096e582c52898881238e440545fb987c2ca839729d",
+  "versions": {
+    "torch": "2.5.1+cu118",
+    "numpy": "2.2.6"
+  }
+}
